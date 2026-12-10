@@ -1,0 +1,431 @@
+{
+ "dati": {
+  "tr": {
+   "ticker": "^SP500TR",
+   "righe": 9808,
+   "primo": "1988-01-04",
+   "ultimo": "2026-12-09",
+   "sha256": "445381affa3165c3eab04330c26d9142f0525eccdd5f76c098d31f049351e883"
+  },
+  "put": {
+   "ticker": "^PUT",
+   "righe": 7630,
+   "primo": "1996-08-02",
+   "ultimo": "2026-12-09",
+   "sha256": "629614e1128e8893ba9b46c8118c70fe3d890305855b21899f04d36aab70e7b2"
+  },
+  "spx": {
+   "ticker": "^GSPC",
+   "righe": 10566,
+   "primo": "1985-01-02",
+   "ultimo": "2026-12-09",
+   "sha256": "9040f99df50e5438105fe3791a1c055544168ee486032bba22326e07cebb6a1a"
+  },
+  "vix": {
+   "ticker": "^VIX",
+   "righe": 9306,
+   "primo": "1990-01-02",
+   "ultimo": "2026-12-09",
+   "sha256": "74fd59393109d21da7f01d10c39bf251a396df9240c0e0113d605518c9c8bbe1"
+  },
+  "vix3m": {
+   "ticker": "^VIX3M",
+   "righe": 5133,
+   "primo": "2006-07-17",
+   "ultimo": "2026-12-09",
+   "sha256": "98c633ea89427e545c1cd9bbb8c809029c98c4e30d4677255536e64e24f6fc05"
+  },
+  "irx": {
+   "ticker": "^IRX",
+   "righe": 10520,
+   "primo": "1985-01-02",
+   "ultimo": "2026-12-09",
+   "sha256": "d2a9711eefb5a6bdc36c4b8d282a8a83696562d11b757d164ba9f39fb2b011e4"
+  },
+  "eurusd": {
+   "ticker": "EURUSD=X",
+   "righe": 5974,
+   "primo": "2003-12-01",
+   "ultimo": "2026-12-09",
+   "sha256": "f1b24548ca08d3d3666d5c6e8566e84be3e63571287faa7b052067baced0ca54"
+  }
+ },
+ "buchi": {
+  "tr": 0,
+  "put": 0,
+  "spx": 0,
+  "vix": 0,
+  "irx": 0
+ },
+ "data_esecuzione_utc": "2026-12-10T22:32:08+00:00",
+ "versioni": {
+  "pandas": "3.0.5",
+  "numpy": "2.5.3"
+ },
+ "soglie": {
+  "vix_lo": 16.0,
+  "vix_hi": 30.0,
+  "verde": 0.92,
+  "rosso": 1.0,
+  "ivrv": 3.0
+ },
+ "seed": 42,
+ "holdout_da": "2024-12-05",
+ "principale_da": "2006-07-20",
+ "stati_mancanti_principale": 0,
+ "principale_decisivo": {
+  "S0": {
+   "cagr": 7.61,
+   "mppm3": 2.02,
+   "sharpe": 0.42,
+   "sortino": 0.56,
+   "maxdd_giorn": -56.4,
+   "cvar95_mens": -13.92,
+   "peggior_mese": -28.5,
+   "mesi": 220
+  },
+  "S1": {
+   "cagr": 4.69,
+   "mppm3": 1.2,
+   "sharpe": 0.32,
+   "sortino": 0.37,
+   "maxdd_giorn": -38.5,
+   "cvar95_mens": -11.35,
+   "peggior_mese": -26.7,
+   "mesi": 220
+  },
+  "S2": {
+   "cagr": 4.47,
+   "mppm3": 0.25,
+   "sharpe": 0.28,
+   "sortino": 0.34,
+   "maxdd_giorn": -45.7,
+   "cvar95_mens": -11.9,
+   "peggior_mese": -28.5,
+   "mesi": 220
+  },
+  "S3": {
+   "cagr": 5.38,
+   "mppm3": 2.26,
+   "sharpe": 0.38,
+   "sortino": 0.5,
+   "maxdd_giorn": -40.4,
+   "cvar95_mens": -9.18,
+   "peggior_mese": -19.0,
+   "mesi": 220
+  },
+  "S4": {
+   "cagr": 6.76,
+   "mppm3": 2.23,
+   "sharpe": 0.41,
+   "sortino": 0.53,
+   "maxdd_giorn": -50.2,
+   "cvar95_mens": -12.48,
+   "peggior_mese": -25.9,
+   "mesi": 220
+  },
+  "S5": {
+   "cagr": 6.34,
+   "mppm3": 2.03,
+   "sharpe": 0.4,
+   "sortino": 0.49,
+   "maxdd_giorn": -47.4,
+   "cvar95_mens": -12.53,
+   "peggior_mese": -26.8,
+   "mesi": 220
+  },
+  "pesi_S4": [
+   0.743,
+   0.191,
+   0.066
+  ],
+  "freq_stati": {
+   "GIALLO": 149,
+   "VERDE": 42,
+   "ROSSO": 29
+  }
+ },
+ "principale_base": {
+  "S0": {
+   "cagr": 11.05,
+   "mppm3": 5.25,
+   "sharpe": 0.6,
+   "sortino": 0.81,
+   "maxdd_giorn": -55.3,
+   "cvar95_mens": -13.58,
+   "peggior_mese": -28.4,
+   "mesi": 220
+  },
+  "S1": {
+   "cagr": 7.09,
+   "mppm3": 3.53,
+   "sharpe": 0.51,
+   "sortino": 0.6,
+   "maxdd_giorn": -37.1,
+   "cvar95_mens": -11.05,
+   "peggior_mese": -26.6,
+   "mesi": 220
+  },
+  "S2": {
+   "cagr": 7.64,
+   "mppm3": 3.3,
+   "sharpe": 0.48,
+   "sortino": 0.61,
+   "maxdd_giorn": -44.3,
+   "cvar95_mens": -11.52,
+   "peggior_mese": -28.4,
+   "mesi": 220
+  },
+  "S3": {
+   "cagr": 8.06,
+   "mppm3": 4.82,
+   "sharpe": 0.6,
+   "sortino": 0.81,
+   "maxdd_giorn": -38.8,
+   "cvar95_mens": -8.87,
+   "peggior_mese": -19.0,
+   "mesi": 220
+  },
+  "S4": {
+   "cagr": 9.86,
+   "mppm3": 5.18,
+   "sharpe": 0.6,
+   "sortino": 0.79,
+   "maxdd_giorn": -48.8,
+   "cvar95_mens": -12.16,
+   "peggior_mese": -25.8,
+   "mesi": 220
+  },
+  "S5": {
+   "cagr": 9.25,
+   "mppm3": 4.8,
+   "sharpe": 0.58,
+   "sortino": 0.74,
+   "maxdd_giorn": -45.9,
+   "cvar95_mens": -12.24,
+   "peggior_mese": -26.7,
+   "mesi": 220
+  },
+  "pesi_S4": [
+   0.743,
+   0.191,
+   0.066
+  ],
+  "freq_stati": {
+   "GIALLO": 149,
+   "VERDE": 42,
+   "ROSSO": 29
+  }
+ },
+ "inferenza": {
+  "diff_mppm_S2_S1": -0.95,
+  "p_S1": 0.7312,
+  "diff_mppm_S2_S4": -1.98,
+  "p_S4": 0.9402,
+  "holm_ok": false,
+  "sensibilita": {
+   "blocco6_p": 0.9174,
+   "blocco24_p": 0.961,
+   "rho2_diff": -2.07,
+   "rho4_diff": -1.9
+  }
+ },
+ "sottoperiodi_diff_S2_S4": [
+  -0.33,
+  -4.58,
+  -1.81,
+  -0.78
+ ],
+ "griglia": {
+  "positive": 36,
+  "valide": 162
+ },
+ "fuori_campione_1996_2006": {
+  "S0": {
+   "cagr": 4.94,
+   "mppm3": -1.46,
+   "sharpe": 0.16,
+   "sortino": 0.22,
+   "maxdd_giorn": -48.9,
+   "cvar95_mens": -11.08,
+   "peggior_mese": -16.7,
+   "mesi": 118
+  },
+  "S1": {
+   "cagr": 7.32,
+   "mppm3": 2.4,
+   "sharpe": 0.41,
+   "sortino": 0.48,
+   "maxdd_giorn": -33.0,
+   "cvar95_mens": -8.55,
+   "peggior_mese": -13.7,
+   "mesi": 118
+  },
+  "S2": {
+   "cagr": 1.14,
+   "mppm3": -3.85,
+   "sharpe": -0.16,
+   "sortino": -0.2,
+   "maxdd_giorn": -42.6,
+   "cvar95_mens": -8.93,
+   "peggior_mese": -14.1,
+   "mesi": 118
+  },
+  "S4": {
+   "cagr": 5.06,
+   "mppm3": -0.05,
+   "sharpe": 0.17,
+   "sortino": 0.23,
+   "maxdd_giorn": -36.7,
+   "cvar95_mens": -8.34,
+   "peggior_mese": -12.8,
+   "mesi": 118
+  },
+  "diff_S2_S4": -3.8,
+  "freq_stati": {
+   "ROSSO": 51,
+   "GIALLO": 50,
+   "VERDE": 17
+  }
+ },
+ "holdout": {
+  "S0": {
+   "cagr": 8.95,
+   "mppm3": 2.58,
+   "sharpe": 0.39,
+   "sortino": 0.61,
+   "maxdd_giorn": -18.9,
+   "cvar95_mens": -7.36,
+   "peggior_mese": -7.4,
+   "mesi": 25
+  },
+  "S1": {
+   "cagr": 5.97,
+   "mppm3": 1.26,
+   "sharpe": 0.28,
+   "sortino": 0.33,
+   "maxdd_giorn": -15.2,
+   "cvar95_mens": -5.38,
+   "peggior_mese": -5.4,
+   "mesi": 25
+  },
+  "S2": {
+   "cagr": 3.92,
+   "mppm3": -1.42,
+   "sharpe": 0.06,
+   "sortino": 0.09,
+   "maxdd_giorn": -18.9,
+   "cvar95_mens": -7.11,
+   "peggior_mese": -7.4,
+   "mesi": 25
+  },
+  "S4": {
+   "cagr": 7.82,
+   "mppm3": 2.31,
+   "sharpe": 0.37,
+   "sortino": 0.54,
+   "maxdd_giorn": -16.5,
+   "cvar95_mens": -6.28,
+   "peggior_mese": -6.3,
+   "mesi": 25
+  },
+  "diff_S2_S4": -3.73,
+  "freq_stati": {
+   "GIALLO": 15,
+   "VERDE": 6,
+   "ROSSO": 4
+  }
+ },
+ "stato_prima_delle_crisi": {
+  "2008-09": [
+   "2008-09-18:ROSSO"
+  ],
+  "2008-10": [
+   "2008-10-16:ROSSO"
+  ],
+  "2011-07": [
+   "2011-07-14:GIALLO"
+  ],
+  "2011-08": [
+   "2011-08-18:ROSSO"
+  ],
+  "2015-08": [
+   "2015-08-20:ROSSO"
+  ],
+  "2018-01": [
+   "2018-01-18:GIALLO"
+  ],
+  "2018-02": [
+   "2018-02-15:ROSSO"
+  ],
+  "2020-01": [
+   "2020-01-16:GIALLO"
+  ],
+  "2020-02": [
+   "2020-02-20:GIALLO"
+  ],
+  "2020-03": [
+   "2020-03-19:ROSSO"
+  ],
+  "2022-01": [
+   "2022-01-20:GIALLO"
+  ],
+  "2022-05": [
+   "2022-05-19:GIALLO"
+  ],
+  "2022-09": [
+   "2022-09-15:GIALLO"
+  ]
+ },
+ "tre_mesi_migliori_S2": {
+  "2022-07-14": 13.1,
+  "2020-05-14": 9.3,
+  "2008-11-20": 8.9
+ },
+ "senza_2008_09_diff_S2_S4": -2.65,
+ "segnale_t_meno_1_diff_S2_S4": -1.07,
+ "H2_dopo_picco": {
+  "h21": {
+   "episodi": 38,
+   "media_ep": 1.5,
+   "media_incond": 0.68,
+   "t": 2.19,
+   "episodi_holdout": 4
+  },
+  "h63": {
+   "episodi": 38,
+   "media_ep": 1.27,
+   "media_incond": 2.04,
+   "t": -0.73,
+   "episodi_holdout": 4
+  }
+ },
+ "eur_non_coperto": {
+  "S0": {
+   "cagr": 8.67,
+   "peggior_mese": -29.5
+  },
+  "S1": {
+   "cagr": 5.71,
+   "peggior_mese": -27.7
+  },
+  "S2": {
+   "cagr": 5.49,
+   "peggior_mese": -29.5
+  },
+  "S4": {
+   "cagr": 7.8,
+   "peggior_mese": -26.9
+  }
+ },
+ "criteri": {
+  "1_vs_S0": false,
+  "2_vs_S1": false,
+  "3_vs_S4": false,
+  "4_coerenza": false,
+  "5_griglia": false,
+  "6_fuori_campione": false,
+  "7_holdout": false
+ },
+ "esito": "SPENTO"
+}

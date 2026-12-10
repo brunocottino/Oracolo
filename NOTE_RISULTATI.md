@@ -67,3 +67,14 @@ ETF paese, settori, a 45 e 90 giorni. Anno peggiore (crisi): 33-65%. In app: sch
 ### 2026-10-26: RSI (`PREREG_RSI.md`): indici ipervenduti (RSI14<30) +2,2% a 1 mese (t 3,1, 72% rialzi); S&P 500 ipercomprato -0,3% a 1 settimana. Primi segnali che superano il criterio; campione indici piccolo.
 
 ### 2026-10-26: Indice di Panico (`PREREG_PANICO.md`): fuori campione su 15 indici mai usati, +1,6% sul normale a 21 sedute (t 2,9), 66% rialzi. Primo segnale validato fuori campione.
+
+## 2026-12-10 · Semaforo di volatilità ("la volatilità è buona") → SPENTO
+Protocollo: `PREREG_VOLATILITA.md` (v1, congelato prima del test, rivisto da tre revisori). Script: `lab/vol_test.py`, risultati: `lab/vol_test_risultati.json`.
+Periodo principale 2006-07 → 2024-12 (220 mesi), scenario decisivo (costi doppi, commissione 1%, tassa 26% gestito).
+- Semaforo S2: CAGR 4,5%, MPPM(ρ=3) 0,25%, max drawdown −45,7%. Benchmark S4 (mix statico con gli stessi pesi medi): 6,8%, 2,23%, −50,2%.
+  S&P 500 total return: 7,6%, 2,0%, −56,4%. Put sempre (PUT): 4,7%, 1,2%, −38,5%. Mix 65/35 azioni/T-bill: 5,4%, 2,26%, −40,4%.
+- Criteri falliti: 7 su 7. Differenza MPPM S2−S4 −1,98 punti (p 0,94), negativa in 4 sottoperiodi su 4, nel 1996-2006 (−3,8) e nell'holdout (−3,7); griglia positiva 36/162.
+- Perché: il rosso scatta DOPO il crollo (set e ott 2008, ago 2011, ago 2015, feb 2018, mar 2020) e taglia l'azionario sui minimi, perdendo il rimbalzo;
+  prima di feb-2020 il semaforo era giallo (100% azioni). Il peggior mese resta −28,5% come l'S&P.
+- Informativo (non decide, da preregistrare a parte): dopo il picco (VIX/VIX3M torna < 0,95) il PUT rende +1,5% a 21 sedute contro +0,7% medio (38 episodi, t 2,19); a 63 sedute nessun vantaggio (t −0,73).
+Conclusione: il timing della volatilità con queste regole distrugge valore; un mix statico semplice fa meglio. Nessun segnale aggiunto.
