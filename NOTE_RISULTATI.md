@@ -78,3 +78,11 @@ Periodo principale 2006-07 → 2024-12 (220 mesi), scenario decisivo (costi dopp
   prima di feb-2020 il semaforo era giallo (100% azioni). Il peggior mese resta −28,5% come l'S&P.
 - Informativo (non decide, da preregistrare a parte): dopo il picco (VIX/VIX3M torna < 0,95) il PUT rende +1,5% a 21 sedute contro +0,7% medio (38 episodi, t 2,19); a 63 sedute nessun vantaggio (t −0,73).
 Conclusione: il timing della volatilità con queste regole distrugge valore; un mix statico semplice fa meglio. Nessun segnale aggiunto.
+
+## 2026-12-12 · Momentum al contrario per tipo di discesa → SPENTO su tutti e tre i tipi
+Protocollo: `PREREG_SHOCK_PETROLIO.md` (congelato prima del test). Script: `lab/oil_shock_test.py`, risultati: `lab/oil_shock_risultati.json`.
+S&P 500 −3% in 5 sedute, 2000-2024 (holdout dal 2024-12-09), ingresso alla chiusura t+1, eccesso rispetto alla media a 21 sedute.
+- A "Hormuz" (WTI +5% in 5 sedute): 25 eventi, eccesso −0,3% (t −0,22); FTSE MIB +0,2%. Nessun rimbalzo speciale. Petrolio dopo lo shock: nessuna inversione affidabile (−1,5% a 21 sedute, t −0,43).
+- B "paura di crescita" (WTI −5%): 57 eventi, eccesso +1,3% (t 1,41, non significativo con BH), 67% positivi, peggiore −14,9%; a 63 sedute +2,8% (t 2,07). FTSE MIB +0,9%. Holdout coerente (+1,1%, 4 eventi). Pista migliore, non dimostrata.
+- C tutte: 107 eventi, eccesso +0,35% (t 0,62).
+Stato al 2026-12-11: S&P −3,2% e WTI −7,2% in 5 sedute → evento di tipo B appena scattato.
