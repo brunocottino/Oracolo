@@ -1,14 +1,14 @@
-# Oracolo: fotografia del 17/12/2026 11:48 UTC
+# Oracolo: fotografia del 18/12/2026 11:28 UTC
 
-597 strumenti · 4 in panico (livello 4-5) · 2 ipercomprati. Si aggiorna da sola dal lunedì al venerdì.
+597 strumenti · 1 in panico (livello 4-5) · 4 ipercomprati. Si aggiorna da sola dal lunedì al venerdì.
 
-## 🔴 Rosso: panico diffuso
+## 🟡 Giallo: tensione
 
-1. In panico: S&P 500 `^GSPC` livello 4 (in passato +2,7% a 1 mese, 67% rialzi), Dow Jones `^DJI` livello 4 (in passato +2,7% a 1 mese, 67% rialzi), Hang Seng `^HSI` livello 4 (in passato +2,7% a 1 mese, 67% rialzi).
-2. 2 ipercomprati (RSI sopra 70); i più tirati: TKO Group Holdings 74, F5, Inc. 70.
-3. Più vicini allo stop (indici ed ETF): SMI (Svizzera) +2,2% sopra, Europa +2,5% sopra, Cina +2,5% sopra.
+1. In panico: Hang Seng `^HSI` livello 4 (in passato +2,7% a 1 mese, 67% rialzi).
+2. 4 ipercomprati (RSI sopra 70); i più tirati: Cisco 72, F5, Inc. 71, Jabil 70.
+3. Più vicini allo stop (indici ed ETF): SMI (Svizzera) +2,2% sopra, India +2,3% sopra, Cina +2,4% sopra.
 
-Volatilità e tassi: VIX 25,4 (a 3 mesi 25,8) · Treasury 10 anni 4,84% · T-bill 3 mesi 4,28% · €STR 2,443% · Stato AAA euro 10 anni 3,15%. _Fonti: FRED e BCE, ultimo dato disponibile._
+Volatilità e tassi: VIX 23,8 (a 3 mesi 24,5) · Treasury 10 anni 4,90% · T-bill 3 mesi 4,28% · €STR 2,443% · Stato AAA euro 10 anni 3,21%. _Fonti: FRED e BCE, ultimo dato disponibile._
 
 ## Indici ed ETF azionari per livello
 
@@ -16,39 +16,41 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
-| Dow Jones `^DJI` | 4 | 47.916,42 USD | +0,4% | -6% / +7% | 18% | -12% | 31 | 46.237,81 |
-| Hang Seng `^HSI` | 4 | 21.872,67 HKD | -0,4% | -7% / +8% | 20% | -22% | 34 | 21.104,36 |
-| Pacifico ex Giappone `CSPXJ.MI` | 4 | 206,21 EUR | +0,8% | -6% / +6% | 15% | -7% | 35 | 200,18 |
-| S&P 500 `^GSPC` | 4 | 6.974,08 USD | +1,2% | -7% / +9% | 20% | -11% | 36 | 6.701,70 |
-| CAC 40 `^FCHI` | 3 | 8.040,00 EUR | +0,3% | -5% / +6% | 14% | -8% | 41 | 7.814,64 |
-| Cina `XCS6.DE` | 3 | 14,67 EUR | +1,0% | -8% / +10% | 22% | -20% | 52 | 14,31 |
-| DAX `^GDAXI` | 3 | 25.066,56 EUR | +1,0% | -6% / +7% | 16% | -6% | 42 | 24.289,70 |
-| Emergenti `EIMI.MI` | 3 | 44,20 EUR | +2,5% | -10% / +12% | 28% | -13% | 50 | 41,99 |
-| Euro Stoxx 50 `^STOXX50E` | 3 | 6.019,47 None | +1,2% | -6% / +7% | 16% | -8% | 43 | 5.838,81 |
-| Europa `SMEA.MI` | 3 | 103,60 EUR | +0,8% | -5% / +6% | 14% | -4% | 42 | 101,12 |
-| Eurozona `CSSX5E.MI` | 3 | 235,70 EUR | +1,2% | -6% / +7% | 17% | -8% | 43 | 228,98 |
-| FTSE 100 `^FTSE` | 3 | 10.536,97 GBP | +0,4% | -5% / +5% | 12% | -4% | 40 | 10.273,67 |
-| FTSE MIB `FTSEMIB.MI` | 3 | 49.027,54 EUR | +1,6% | -7% / +8% | 18% | -9% | 46 | 47.274,25 |
-| Giappone `IJPA.AS` | 3 | 71,10 EUR | +2,8% | -8% / +9% | 22% | -6% | 51 | 68,61 |
-| India `QDV5.DE` | 3 | 8,86 EUR | +0,2% | -6% / +7% | 16% | -0% | 70 | 8,63 |
-| Italia `CSMIB.MI` | 3 | 247,75 EUR | +1,7% | -7% / +8% | 18% | -7% | 47 | 239,47 |
-| Mondo + emergenti `VWCE.DE` | 3 | 164,64 EUR | +1,8% | -7% / +8% | 18% | -5% | 47 | 159,03 |
-| Mondo small cap `IUSN.DE` | 3 | 9,07 EUR | +1,2% | -6% / +7% | 16% | -3% | 48 | 8,81 |
-| Mondo sviluppati `SWDA.MI` | 3 | 126,27 EUR | +1,8% | -6% / +7% | 17% | -5% | 46 | 122,21 |
-| Nasdaq 100 `^NDX` | 3 | 26.252,68 USD | +2,0% | -10% / +13% | 29% | -16% | 44 | 24.778,31 |
-| Nikkei 225 `^N225` | 3 | 59.765,96 JPY | +3,0% | -11% / +13% | 30% | -17% | 50 | 56.207,38 |
-| Russell 2000 `^RUT` | 3 | 2.606,77 USD | +0,8% | -8% / +9% | 22% | -15% | 36 | 2.504,75 |
-| SMI (Svizzera) `^SSMI` | 3 | 14.663,86 CHF | +0,1% | -4% / +5% | 12% | -3% | 41 | 14.349,80 |
-| Sensex (India) `^BSESN` | 3 | 83.586,55 INR | +0,1% | -5% / +6% | 14% | -3% | 56 | 81.025,88 |
-| USA `CSSPX.MI` | 3 | 712,62 EUR | +1,9% | -7% / +8% | 19% | -6% | 47 | 686,06 |
-| USA tecnologia `CSNDX.MI` | 3 | 1.436,89 EUR | +3,2% | -10% / +12% | 28% | -10% | 53 | 1.358,83 |
+| Hang Seng `^HSI` | 4 | 22.006,64 HKD | +0,6% | -7% / +8% | 20% | -21% | 37 | 21.226,29 |
+| CAC 40 `^FCHI` | 3 | 8.110,17 EUR | +0,4% | -5% / +6% | 14% | -7% | 46 | 7.880,57 |
+| Cina `XCS6.DE` | 3 | 14,61 EUR | +0,3% | -8% / +9% | 22% | -20% | 50 | 14,26 |
+| DAX `^GDAXI` | 3 | 25.314,93 EUR | +0,5% | -6% / +7% | 17% | -5% | 47 | 24.548,73 |
+| Dow Jones `^DJI` | 3 | 48.973,79 USD | +2,2% | -7% / +8% | 18% | -10% | 42 | 47.219,88 |
+| Emergenti `EIMI.MI` | 3 | 44,13 EUR | -1,2% | -10% / +12% | 28% | -13% | 50 | 42,00 |
+| Euro Stoxx 50 `^STOXX50E` | 3 | 6.077,75 EUR | +0,4% | -6% / +7% | 17% | -7% | 47 | 5.896,17 |
+| Europa `SMEA.MI` | 3 | 104,26 EUR | +0,2% | -5% / +6% | 14% | -4% | 46 | 101,73 |
+| Eurozona `CSSX5E.MI` | 3 | 238,15 EUR | +0,4% | -6% / +7% | 17% | -7% | 48 | 231,33 |
+| FTSE 100 `^FTSE` | 3 | 10.631,68 GBP | +0,3% | -5% / +5% | 12% | -3% | 45 | 10.359,03 |
+| FTSE MIB `FTSEMIB.MI` | 3 | 49.384,05 EUR | +0,3% | -7% / +8% | 18% | -8% | 48 | 47.609,61 |
+| Giappone `IJPA.AS` | 3 | 71,62 EUR | +0,3% | -8% / +10% | 22% | -6% | 54 | 69,24 |
+| India `QDV5.DE` | 3 | 8,87 EUR | -0,1% | -6% / +7% | 16% | -0% | 70 | 8,66 |
+| Italia `CSMIB.MI` | 3 | 249,60 EUR | +0,3% | -7% / +8% | 18% | -7% | 50 | 241,34 |
+| Mondo + emergenti `VWCE.DE` | 3 | 166,58 EUR | +0,1% | -7% / +8% | 19% | -4% | 51 | 161,07 |
+| Mondo small cap `IUSN.DE` | 3 | 9,15 EUR | +0,1% | -6% / +7% | 17% | -2% | 52 | 8,89 |
+| Mondo sviluppati `SWDA.MI` | 3 | 127,97 EUR | +0,2% | -7% / +8% | 18% | -3% | 51 | 123,89 |
+| Nasdaq 100 `^NDX` | 3 | 27.406,29 USD | +4,4% | -11% / +13% | 31% | -12% | 53 | 25.851,86 |
+| Nikkei 225 `^N225` | 3 | 60.482,35 JPY | +1,2% | -11% / +13% | 30% | -16% | 52 | 56.964,61 |
+| Pacifico ex Giappone `CSPXJ.MI` | 3 | 207,74 EUR | +0,2% | -6% / +6% | 15% | -6% | 39 | 201,73 |
+| Russell 2000 `^RUT` | 3 | 2.667,86 USD | +2,3% | -8% / +10% | 23% | -13% | 45 | 2.563,20 |
+| S&P 500 `^GSPC` | 3 | 7.196,60 USD | +3,2% | -8% / +9% | 22% | -8% | 48 | 6.905,81 |
+| SMI (Svizzera) `^SSMI` | 3 | 14.728,42 CHF | +0,4% | -4% / +5% | 12% | -3% | 44 | 14.408,41 |
+| Sensex (India) `^BSESN` | 3 | 83.654,40 INR | +0,1% | -5% / +6% | 14% | -2% | 57 | 81.248,14 |
+| USA `CSSPX.MI` | 3 | 724,00 EUR | +0,1% | -7% / +8% | 20% | -4% | 52 | 697,27 |
+| USA tecnologia `CSNDX.MI` | 3 | 1.462,12 EUR | +0,1% | -10% / +12% | 29% | -8% | 56 | 1.384,88 |
 
-## Ipercomprati (2): RSI 14 sopra 70, meglio aspettare prima di comprare
+## Ipercomprati (4): RSI 14 sopra 70, meglio aspettare prima di comprare
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
-| TKO Group Holdings `TKO` | — | 221,29 USD | +0,2% | -11% / +15% | 31% | -0% | 74 | 205,68 |
-| F5, Inc. `FFIV` | — | 436,95 USD | +6,4% | -19% / +31% | 59% | -9% | 70 | 372,84 |
+| Cisco `CSCO` | — | 125,22 USD | +4,2% | -14% / +20% | 41% | -3% | 72 | 112,41 |
+| F5, Inc. `FFIV` | — | 441,85 USD | +1,1% | -19% / +30% | 57% | -8% | 71 | 377,11 |
+| Jabil `JBL` | — | 308,00 USD | +7,2% | -23% / +39% | 73% | -20% | 70 | 273,16 |
+| Skydance `SKYD` | — | 8,45 USD | +10,6% | -21% / +35% | 65% | -38% | 70 | 7,50 |
 
 ## Tutti gli strumenti
 
@@ -56,20 +58,20 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
-| Alibaba (ADR) `BABA` | — | 82,92 USD | +0,0% | -14% / +20% | 41% | -53% | 36 | 77,09 |
-| Baidu (ADR) `BIDU` | — | 61,44 USD | -1,4% | -15% / +24% | 47% | -62% | 37 | 55,90 |
-| HDFC Bank (ADR) `HDB` | — | 28,48 USD | -1,3% | -9% / +13% | 27% | -22% | 62 | 26,99 |
-| Infosys (ADR) `INFY` | — | 11,89 USD | -4,7% | -12% / +17% | 35% | -40% | 38 | 10,96 |
-| JD.com (ADR) `JD` | — | 26,26 USD | -1,1% | -13% / +19% | 39% | -22% | 49 | 24,51 |
-| MercadoLibre `MELI` | — | 1.418,38 USD | +1,7% | -13% / +20% | 40% | -38% | 40 | 1.292,56 |
-| PDD Holdings `PDD` | — | 86,53 USD | -1,1% | -15% / +23% | 45% | -29% | 52 | 79,20 |
-| Samsung Electronics `005930.KS` | — | 179.000,00 KRW | +2,9% | -19% / +30% | 58% | -50% | 43 | 155.357,14 |
-| SoftBank `9984.T` | — | 4.189,00 JPY | +11,2% | -27% / +49% | 87% | -51% | 62 | 3.331,14 |
-| Sony `6758.T` | — | 4.056,00 JPY | +0,9% | -11% / +16% | 32% | -10% | 42 | 3.798,50 |
-| TSMC (ADR) `TSM` | — | 333,40 USD | +5,0% | -18% / +29% | 56% | -31% | 42 | 298,67 |
-| Tencent `0700.HK` | — | 342,00 HKD | -0,1% | -11% / +16% | 32% | -45% | 39 | 317,79 |
-| Toyota `7203.T` | — | 3.273,00 JPY | -1,4% | -12% / +17% | 35% | -14% | 43 | 3.088,89 |
-| Vale (ADR) `VALE` | — | 9,44 USD | -0,7% | -12% / +18% | 36% | -46% | 31 | 8,69 |
+| Alibaba (ADR) `BABA` | — | 83,58 USD | +0,8% | -13% / +20% | 40% | -52% | 37 | 78,29 |
+| Baidu (ADR) `BIDU` | — | 61,90 USD | +0,8% | -15% / +23% | 46% | -62% | 38 | 56,43 |
+| HDFC Bank (ADR) `HDB` | — | 28,70 USD | +0,8% | -9% / +13% | 27% | -21% | 64 | 27,26 |
+| Infosys (ADR) `INFY` | — | 11,93 USD | +0,3% | -11% / +17% | 34% | -40% | 39 | 11,04 |
+| JD.com (ADR) `JD` | — | 26,36 USD | +0,4% | -13% / +19% | 39% | -22% | 50 | 24,78 |
+| MercadoLibre `MELI` | — | 1.445,32 USD | +1,9% | -13% / +20% | 40% | -37% | 44 | 1.325,49 |
+| PDD Holdings `PDD` | — | 86,29 USD | -0,3% | -15% / +23% | 45% | -30% | 52 | 79,44 |
+| Samsung Electronics `005930.KS` | — | 178.100,00 KRW | -0,5% | -18% / +30% | 57% | -50% | 43 | 155.814,29 |
+| SoftBank `9984.T` | — | 4.229,00 JPY | +0,9% | -26% / +47% | 85% | -51% | 62 | 3.372,66 |
+| Sony `6758.T` | — | 4.084,00 JPY | +0,7% | -11% / +16% | 32% | -10% | 44 | 3.827,21 |
+| TSMC (ADR) `TSM` | — | 357,07 USD | +7,1% | -19% / +30% | 58% | -26% | 50 | 320,12 |
+| Tencent `0700.HK` | — | 341,00 HKD | -0,3% | -11% / +16% | 32% | -46% | 38 | 316,71 |
+| Toyota `7203.T` | — | 3.314,00 JPY | +1,2% | -12% / +17% | 35% | -13% | 47 | 3.135,79 |
+| Vale (ADR) `VALE` | — | 9,70 USD | +2,8% | -12% / +18% | 36% | -44% | 38 | 9,03 |
 
 </details>
 
@@ -77,19 +79,19 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
-| Cina `XCS6.DE` | 3 | 14,67 EUR | +1,0% | -8% / +10% | 22% | -20% | 52 | 14,31 |
-| Emergenti `EIMI.MI` | 3 | 44,20 EUR | +2,5% | -10% / +12% | 28% | -13% | 50 | 41,99 |
-| Europa `SMEA.MI` | 3 | 103,60 EUR | +0,8% | -5% / +6% | 14% | -4% | 42 | 101,12 |
-| Eurozona `CSSX5E.MI` | 3 | 235,70 EUR | +1,2% | -6% / +7% | 17% | -8% | 43 | 228,98 |
-| Giappone `IJPA.AS` | 3 | 71,10 EUR | +2,8% | -8% / +9% | 22% | -6% | 51 | 68,61 |
-| India `QDV5.DE` | 3 | 8,86 EUR | +0,2% | -6% / +7% | 16% | -0% | 70 | 8,63 |
-| Italia `CSMIB.MI` | 3 | 247,75 EUR | +1,7% | -7% / +8% | 18% | -7% | 47 | 239,47 |
-| Mondo + emergenti `VWCE.DE` | 3 | 164,64 EUR | +1,8% | -7% / +8% | 18% | -5% | 47 | 159,03 |
-| Mondo small cap `IUSN.DE` | 3 | 9,07 EUR | +1,2% | -6% / +7% | 16% | -3% | 48 | 8,81 |
-| Mondo sviluppati `SWDA.MI` | 3 | 126,27 EUR | +1,8% | -6% / +7% | 17% | -5% | 46 | 122,21 |
-| Pacifico ex Giappone `CSPXJ.MI` | 4 | 206,21 EUR | +0,8% | -6% / +6% | 15% | -7% | 35 | 200,18 |
-| USA `CSSPX.MI` | 3 | 712,62 EUR | +1,9% | -7% / +8% | 19% | -6% | 47 | 686,06 |
-| USA tecnologia `CSNDX.MI` | 3 | 1.436,89 EUR | +3,2% | -10% / +12% | 28% | -10% | 53 | 1.358,83 |
+| Cina `XCS6.DE` | 3 | 14,61 EUR | +0,3% | -8% / +9% | 22% | -20% | 50 | 14,26 |
+| Emergenti `EIMI.MI` | 3 | 44,13 EUR | -1,2% | -10% / +12% | 28% | -13% | 50 | 42,00 |
+| Europa `SMEA.MI` | 3 | 104,26 EUR | +0,2% | -5% / +6% | 14% | -4% | 46 | 101,73 |
+| Eurozona `CSSX5E.MI` | 3 | 238,15 EUR | +0,4% | -6% / +7% | 17% | -7% | 48 | 231,33 |
+| Giappone `IJPA.AS` | 3 | 71,62 EUR | +0,3% | -8% / +10% | 22% | -6% | 54 | 69,24 |
+| India `QDV5.DE` | 3 | 8,87 EUR | -0,1% | -6% / +7% | 16% | -0% | 70 | 8,66 |
+| Italia `CSMIB.MI` | 3 | 249,60 EUR | +0,3% | -7% / +8% | 18% | -7% | 50 | 241,34 |
+| Mondo + emergenti `VWCE.DE` | 3 | 166,58 EUR | +0,1% | -7% / +8% | 19% | -4% | 51 | 161,07 |
+| Mondo small cap `IUSN.DE` | 3 | 9,15 EUR | +0,1% | -6% / +7% | 17% | -2% | 52 | 8,89 |
+| Mondo sviluppati `SWDA.MI` | 3 | 127,97 EUR | +0,2% | -7% / +8% | 18% | -3% | 51 | 123,89 |
+| Pacifico ex Giappone `CSPXJ.MI` | 3 | 207,74 EUR | +0,2% | -6% / +6% | 15% | -6% | 39 | 201,73 |
+| USA `CSSPX.MI` | 3 | 724,00 EUR | +0,1% | -7% / +8% | 20% | -4% | 52 | 697,27 |
+| USA tecnologia `CSNDX.MI` | 3 | 1.462,12 EUR | +0,1% | -10% / +12% | 29% | -8% | 56 | 1.384,88 |
 
 </details>
 
@@ -97,10 +99,10 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
-| Bassa volatilità `IQQ0.DE` | — | 72,29 EUR | +0,2% | -5% / +5% | 13% | -3% | 45 | 70,92 |
-| Momentum `IS3R.DE` | — | 92,06 EUR | +2,1% | -10% / +12% | 27% | -15% | 50 | 88,05 |
-| Quality `IS3Q.DE` | — | 78,28 EUR | +1,5% | -6% / +6% | 15% | -4% | 44 | 76,13 |
-| Value `IS3S.DE` | — | 68,93 EUR | +1,8% | -7% / +8% | 19% | -5% | 52 | 66,18 |
+| Bassa volatilità `IQQ0.DE` | — | 73,12 EUR | +0,4% | -5% / +5% | 13% | -2% | 54 | 71,71 |
+| Momentum `IS3R.DE` | — | 93,01 EUR | +0,0% | -10% / +12% | 27% | -15% | 52 | 89,28 |
+| Quality `IS3Q.DE` | — | 79,29 EUR | +0,2% | -6% / +7% | 16% | -3% | 50 | 77,13 |
+| Value `IS3S.DE` | — | 69,34 EUR | -0,3% | -7% / +8% | 20% | -4% | 53 | 66,60 |
 
 </details>
 
@@ -108,10 +110,10 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
-| Monetario euro `XEON.DE` | — | 151,15 EUR | +0,0% | -0% / +0% | 0% | +0% | 94 | 151,03 |
-| Obbligazioni globali EUR hedged `EUNA.DE` | — | 4,92 EUR | -0,1% | -1% / +1% | 3% | -2% | 63 | 4,87 |
-| Obbligazioni societarie euro `D5BG.DE` | — | 163,25 EUR | -0,2% | -1% / +1% | 3% | -1% | 64 | 162,08 |
-| Titoli di Stato area euro `XGLE.DE` | — | 221,79 EUR | -0,1% | -2% / +2% | 4% | -2% | 65 | 220,12 |
+| Monetario euro `XEON.DE` | — | 151,16 EUR | +0,0% | -0% / +0% | 0% | +0% | 94 | 151,04 |
+| Obbligazioni globali EUR hedged `EUNA.DE` | — | 4,91 EUR | -0,0% | -1% / +1% | 4% | -2% | 56 | 4,86 |
+| Obbligazioni societarie euro `D5BG.DE` | — | 163,06 EUR | -0,0% | -1% / +1% | 3% | -1% | 60 | 161,82 |
+| Titoli di Stato area euro `XGLE.DE` | — | 221,29 EUR | +0,1% | -2% / +2% | 4% | -3% | 59 | 219,57 |
 
 </details>
 
@@ -119,9 +121,9 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
-| Immobiliare Europa ex UK `XREA.DE` | — | 54,85 EUR | +0,3% | -5% / +6% | 15% | -14% | 56 | 53,67 |
-| Materie prime `SXRS.DE` | — | 8,83 EUR | +1,4% | -6% / +7% | 16% | -9% | 48 | 8,54 |
-| Oro `SGLD.MI` | — | 330,22 EUR | +1,4% | -9% / +10% | 24% | -24% | 49 | 315,43 |
+| Immobiliare Europa ex UK `XREA.DE` | — | 54,90 EUR | +0,5% | -5% / +6% | 15% | -14% | 57 | 53,73 |
+| Materie prime `SXRS.DE` | — | 8,84 EUR | +0,1% | -6% / +7% | 16% | -9% | 48 | 8,55 |
+| Oro `SGLD.MI` | — | 327,81 EUR | -0,8% | -8% / +10% | 23% | -25% | 47 | 313,13 |
 
 </details>
 
@@ -129,16 +131,16 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
-| Comunicazioni `XWTS.DE` | — | 29,13 EUR | +2,4% | -7% / +8% | 20% | -4% | 59 | 28,00 |
-| Consumi di base `XDWS.DE` | — | 53,30 EUR | -1,2% | -5% / +6% | 13% | -5% | 42 | 51,77 |
-| Consumi discrezionali `XDWC.DE` | — | 61,65 EUR | +1,3% | -7% / +9% | 20% | -5% | 48 | 59,47 |
-| Energia `XDW0.DE` | — | 65,39 EUR | +1,5% | -8% / +10% | 23% | -13% | 38 | 62,50 |
-| Finanziari `XDWF.DE` | — | 40,80 EUR | +0,7% | -6% / +7% | 16% | -7% | 37 | 39,48 |
-| Industriali `XDWI.DE` | — | 73,90 EUR | +1,5% | -7% / +8% | 19% | -6% | 49 | 71,13 |
-| Materiali `XDWM.DE` | — | 66,53 EUR | +1,2% | -7% / +9% | 20% | -8% | 43 | 63,83 |
-| Salute `XDWH.DE` | — | 60,46 EUR | -0,1% | -6% / +6% | 15% | -4% | 45 | 58,56 |
-| Tecnologia `XDWT.DE` | — | 116,02 EUR | +4,1% | -12% / +15% | 35% | -17% | 50 | 108,32 |
-| Utilities `XDWU.DE` | — | 43,51 EUR | +0,2% | -4% / +5% | 12% | -4% | 47 | 42,42 |
+| Comunicazioni `XWTS.DE` | — | 29,56 EUR | +0,3% | -7% / +9% | 20% | -3% | 63 | 28,46 |
+| Consumi di base `XDWS.DE` | — | 53,75 EUR | +0,5% | -5% / +5% | 13% | -4% | 46 | 52,26 |
+| Consumi discrezionali `XDWC.DE` | — | 62,29 EUR | +0,2% | -8% / +9% | 21% | -4% | 51 | 60,17 |
+| Energia `XDW0.DE` | — | 66,44 EUR | +0,6% | -9% / +10% | 24% | -12% | 43 | 63,58 |
+| Finanziari `XDWF.DE` | — | 41,27 EUR | +0,2% | -6% / +7% | 16% | -6% | 42 | 39,92 |
+| Industriali `XDWI.DE` | — | 74,57 EUR | +0,2% | -7% / +8% | 19% | -5% | 52 | 71,88 |
+| Materiali `XDWM.DE` | — | 66,68 EUR | -0,2% | -7% / +8% | 20% | -8% | 44 | 64,13 |
+| Salute `XDWH.DE` | — | 61,03 EUR | +0,4% | -6% / +6% | 15% | -3% | 49 | 59,11 |
+| Tecnologia `XDWT.DE` | — | 118,24 EUR | +0,1% | -13% / +16% | 36% | -15% | 53 | 110,60 |
+| Utilities `XDWU.DE` | — | 43,93 EUR | +0,2% | -4% / +5% | 12% | -3% | 53 | 42,84 |
 
 </details>
 
@@ -146,24 +148,24 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
-| ASML `ASML.AS` | — | 1.285,40 EUR | +4,9% | -16% / +24% | 48% | -25% | 54 | 1.170,19 |
-| Airbus `AIR.PA` | — | 194,22 EUR | -0,8% | -10% / +14% | 29% | -10% | 45 | 180,93 |
-| Allianz `ALV.DE` | — | 454,10 EUR | +0,9% | -6% / +9% | 18% | -5% | 47 | 435,42 |
-| AstraZeneca `AZN.L` | — | 13.514,00 GBp | -1,1% | -8% / +12% | 24% | -13% | 40 | 12.828,67 |
-| BAE Systems `BA.L` | — | 2.011,00 GBp | -1,1% | -10% / +15% | 30% | -14% | 50 | 1.891,83 |
-| BNP Paribas `BNP.PA` | — | 90,64 EUR | +1,5% | -9% / +12% | 25% | -17% | 46 | 85,76 |
-| Hermès `RMS.PA` | — | 1.158,50 EUR | -0,6% | -9% / +13% | 28% | -48% | 26 | 1.075,55 |
-| L'Oréal `OR.PA` | — | 446,65 EUR | -1,7% | -7% / +10% | 21% | -4% | 47 | 428,45 |
-| LVMH `MC.PA` | — | 358,85 EUR | +0,3% | -10% / +14% | 28% | -43% | 30 | 336,20 |
-| Nestlé `NESN.SW` | — | 85,21 CHF | -1,3% | -6% / +8% | 18% | -4% | 44 | 82,41 |
-| Novo Nordisk `NOVO-B.CO` | — | 277,25 DKK | -0,3% | -12% / +18% | 37% | -28% | 49 | 260,57 |
-| Rheinmetall `RHM.DE` | — | 787,60 EUR | -0,4% | -16% / +25% | 49% | -59% | 46 | 709,23 |
-| SAP `SAP.DE` | — | 181,82 EUR | +1,5% | -11% / +15% | 32% | -16% | 38 | 170,21 |
-| Safran `SAF.PA` | — | 308,70 EUR | +0,5% | -10% / +15% | 30% | -15% | 50 | 288,13 |
-| Santander `SAN.MC` | — | 10,10 EUR | +1,2% | -10% / +15% | 30% | -21% | 38 | 9,48 |
-| Shell `SHEL.L` | — | 3.556,00 GBp | +1,9% | -8% / +12% | 24% | -12% | 40 | 3.368,41 |
-| Siemens `SIE.DE` | — | 253,45 EUR | +3,2% | -11% / +16% | 33% | -13% | 44 | 237,21 |
-| TotalEnergies `TTE.PA` | — | 74,97 EUR | +1,6% | -8% / +12% | 24% | -12% | 36 | 70,98 |
+| ASML `ASML.AS` | — | 1.301,60 EUR | +0,2% | -16% / +24% | 48% | -24% | 55 | 1.186,24 |
+| Airbus `AIR.PA` | — | 197,38 EUR | +0,3% | -10% / +14% | 28% | -9% | 49 | 184,56 |
+| Allianz `ALV.DE` | — | 458,00 EUR | +0,9% | -6% / +9% | 18% | -4% | 50 | 439,25 |
+| AstraZeneca `AZN.L` | — | 13.704,40 GBp | -0,1% | -8% / +11% | 24% | -12% | 44 | 13.038,96 |
+| BAE Systems `BA.L` | — | 2.009,36 GBp | -1,2% | -10% / +15% | 30% | -14% | 49 | 1.888,76 |
+| BNP Paribas `BNP.PA` | — | 91,25 EUR | +0,4% | -9% / +12% | 25% | -16% | 48 | 86,48 |
+| Hermès `RMS.PA` | — | 1.168,50 EUR | +0,4% | -9% / +13% | 27% | -47% | 28 | 1.087,96 |
+| L'Oréal `OR.PA` | — | 448,55 EUR | +0,3% | -7% / +10% | 21% | -4% | 49 | 430,11 |
+| LVMH `MC.PA` | — | 366,05 EUR | +0,9% | -10% / +14% | 28% | -42% | 36 | 343,55 |
+| Nestlé `NESN.SW` | — | 84,59 CHF | +0,1% | -6% / +9% | 18% | -4% | 42 | 81,69 |
+| Novo Nordisk `NOVO-B.CO` | — | 281,85 DKK | +0,9% | -12% / +18% | 36% | -26% | 54 | 263,20 |
+| Rheinmetall `RHM.DE` | — | 783,50 EUR | -0,5% | -16% / +25% | 48% | -59% | 45 | 706,93 |
+| SAP `SAP.DE` | — | 185,52 EUR | +1,2% | -11% / +16% | 32% | -14% | 44 | 173,93 |
+| Safran `SAF.PA` | — | 310,60 EUR | +0,4% | -10% / +15% | 30% | -15% | 52 | 290,85 |
+| Santander `SAN.MC` | — | 10,20 EUR | +0,3% | -10% / +15% | 30% | -20% | 40 | 9,60 |
+| Shell `SHEL.L` | — | 3.638,00 GBp | +1,5% | -8% / +12% | 24% | -10% | 47 | 3.445,28 |
+| Siemens `SIE.DE` | — | 255,15 EUR | +0,2% | -11% / +16% | 32% | -12% | 45 | 239,02 |
+| TotalEnergies `TTE.PA` | — | 76,14 EUR | +1,1% | -8% / +12% | 24% | -11% | 42 | 72,04 |
 
 </details>
 
@@ -171,19 +173,19 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
-| CAC 40 `^FCHI` | 3 | 8.040,00 EUR | +0,3% | -5% / +6% | 14% | -8% | 41 | 7.814,64 |
-| DAX `^GDAXI` | 3 | 25.066,56 EUR | +1,0% | -6% / +7% | 16% | -6% | 42 | 24.289,70 |
-| Dow Jones `^DJI` | 4 | 47.916,42 USD | +0,4% | -6% / +7% | 18% | -12% | 31 | 46.237,81 |
-| Euro Stoxx 50 `^STOXX50E` | 3 | 6.019,47 None | +1,2% | -6% / +7% | 16% | -8% | 43 | 5.838,81 |
-| FTSE 100 `^FTSE` | 3 | 10.536,97 GBP | +0,4% | -5% / +5% | 12% | -4% | 40 | 10.273,67 |
-| FTSE MIB `FTSEMIB.MI` | 3 | 49.027,54 EUR | +1,6% | -7% / +8% | 18% | -9% | 46 | 47.274,25 |
-| Hang Seng `^HSI` | 4 | 21.872,67 HKD | -0,4% | -7% / +8% | 20% | -22% | 34 | 21.104,36 |
-| Nasdaq 100 `^NDX` | 3 | 26.252,68 USD | +2,0% | -10% / +13% | 29% | -16% | 44 | 24.778,31 |
-| Nikkei 225 `^N225` | 3 | 59.765,96 JPY | +3,0% | -11% / +13% | 30% | -17% | 50 | 56.207,38 |
-| Russell 2000 `^RUT` | 3 | 2.606,77 USD | +0,8% | -8% / +9% | 22% | -15% | 36 | 2.504,75 |
-| S&P 500 `^GSPC` | 4 | 6.974,08 USD | +1,2% | -7% / +9% | 20% | -11% | 36 | 6.701,70 |
-| SMI (Svizzera) `^SSMI` | 3 | 14.663,86 CHF | +0,1% | -4% / +5% | 12% | -3% | 41 | 14.349,80 |
-| Sensex (India) `^BSESN` | 3 | 83.586,55 INR | +0,1% | -5% / +6% | 14% | -3% | 56 | 81.025,88 |
+| CAC 40 `^FCHI` | 3 | 8.110,17 EUR | +0,4% | -5% / +6% | 14% | -7% | 46 | 7.880,57 |
+| DAX `^GDAXI` | 3 | 25.314,93 EUR | +0,5% | -6% / +7% | 17% | -5% | 47 | 24.548,73 |
+| Dow Jones `^DJI` | 3 | 48.973,79 USD | +2,2% | -7% / +8% | 18% | -10% | 42 | 47.219,88 |
+| Euro Stoxx 50 `^STOXX50E` | 3 | 6.077,75 EUR | +0,4% | -6% / +7% | 17% | -7% | 47 | 5.896,17 |
+| FTSE 100 `^FTSE` | 3 | 10.631,68 GBP | +0,3% | -5% / +5% | 12% | -3% | 45 | 10.359,03 |
+| FTSE MIB `FTSEMIB.MI` | 3 | 49.384,05 EUR | +0,3% | -7% / +8% | 18% | -8% | 48 | 47.609,61 |
+| Hang Seng `^HSI` | 4 | 22.006,64 HKD | +0,6% | -7% / +8% | 20% | -21% | 37 | 21.226,29 |
+| Nasdaq 100 `^NDX` | 3 | 27.406,29 USD | +4,4% | -11% / +13% | 31% | -12% | 53 | 25.851,86 |
+| Nikkei 225 `^N225` | 3 | 60.482,35 JPY | +1,2% | -11% / +13% | 30% | -16% | 52 | 56.964,61 |
+| Russell 2000 `^RUT` | 3 | 2.667,86 USD | +2,3% | -8% / +10% | 23% | -13% | 45 | 2.563,20 |
+| S&P 500 `^GSPC` | 3 | 7.196,60 USD | +3,2% | -8% / +9% | 22% | -8% | 48 | 6.905,81 |
+| SMI (Svizzera) `^SSMI` | 3 | 14.728,42 CHF | +0,4% | -4% / +5% | 12% | -3% | 44 | 14.408,41 |
+| Sensex (India) `^BSESN` | 3 | 83.654,40 INR | +0,1% | -5% / +6% | 14% | -2% | 57 | 81.248,14 |
 
 </details>
 
@@ -191,24 +193,24 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
-| Banca Mediolanum `BMED.MI` | — | 20,44 EUR | +1,9% | -8% / +12% | 25% | -15% | 39 | 19,41 |
-| Enel `ENEL.MI` | — | 9,97 EUR | +0,6% | -6% / +8% | 17% | -1% | 61 | 9,64 |
-| Eni `ENI.MI` | — | 23,00 EUR | +2,5% | -9% / +12% | 25% | -14% | 38 | 21,73 |
-| Ferrari `RACE.MI` | — | 360,65 EUR | -0,6% | -9% / +13% | 28% | -6% | 44 | 338,36 |
-| FinecoBank `FBK.MI` | — | 20,95 EUR | +2,2% | -9% / +13% | 27% | -15% | 44 | 19,85 |
-| Generali `G.MI` | — | 44,12 EUR | +1,0% | -7% / +9% | 19% | -4% | 51 | 42,37 |
-| Intesa Sanpaolo `ISP.MI` | — | 5,52 EUR | +1,7% | -9% / +12% | 25% | -17% | 40 | 5,20 |
-| Leonardo `LDO.MI` | — | 56,06 EUR | -0,1% | -11% / +16% | 33% | -12% | 62 | 52,38 |
-| Mediobanca `MB.MI` | — | 25,53 EUR | +1,8% | -9% / +13% | 27% | -12% | 46 | 24,11 |
-| Moncler `MONC.MI` | — | 34,89 EUR | +0,4% | -10% / +15% | 31% | -39% | 21 | 32,42 |
-| Poste Italiane `PST.MI` | — | 23,48 EUR | +0,5% | -7% / +10% | 20% | -18% | 44 | 22,40 |
-| Prysmian `PRY.MI` | — | 104,40 EUR | +4,8% | -15% / +24% | 47% | -33% | 50 | 94,76 |
-| STMicroelectronics `STMMI.MI` | — | 42,58 EUR | +7,2% | -19% / +32% | 60% | -38% | 59 | 37,99 |
-| Snam `SRG.MI` | — | 5,89 EUR | -0,5% | -5% / +7% | 15% | -11% | 35 | 5,70 |
-| Stellantis `STLAM.MI` | — | 2,50 EUR | -3,1% | -19% / +30% | 57% | -75% | 25 | 2,04 |
-| Telecom Italia `TIT.MI` | — | 5,67 EUR | +1,0% | -10% / +14% | 28% | -30% | 55 | 5,33 |
-| Terna `TRN.MI` | — | 9,21 EUR | -0,3% | -6% / +8% | 16% | -10% | 40 | 8,90 |
-| UniCredit `UCG.MI` | — | 77,57 EUR | +2,1% | -11% / +16% | 32% | -6% | 51 | 72,50 |
+| Banca Mediolanum `BMED.MI` | — | 20,61 EUR | +0,4% | -8% / +12% | 24% | -14% | 41 | 19,57 |
+| Enel `ENEL.MI` | — | 9,79 EUR | -2,0% | -6% / +8% | 17% | -3% | 51 | 9,43 |
+| Eni `ENI.MI` | — | 23,48 EUR | +1,2% | -9% / +12% | 26% | -12% | 45 | 22,17 |
+| Ferrari `RACE.MI` | — | 364,20 EUR | +0,2% | -9% / +13% | 27% | -5% | 46 | 342,54 |
+| FinecoBank `FBK.MI` | — | 21,11 EUR | +0,5% | -9% / +13% | 27% | -15% | 47 | 20,01 |
+| Generali `G.MI` | — | 44,51 EUR | +1,1% | -6% / +9% | 19% | -4% | 54 | 42,73 |
+| Intesa Sanpaolo `ISP.MI` | — | 5,58 EUR | +0,5% | -9% / +12% | 25% | -16% | 44 | 5,26 |
+| Leonardo `LDO.MI` | — | 56,21 EUR | +1,1% | -11% / +16% | 33% | -11% | 62 | 52,55 |
+| Mediobanca `MB.MI` | — | 25,77 EUR | +0,9% | -9% / +13% | 27% | -11% | 48 | 24,34 |
+| Moncler `MONC.MI` | — | 35,17 EUR | +0,1% | -10% / +15% | 30% | -38% | 24 | 32,74 |
+| Poste Italiane `PST.MI` | — | 23,87 EUR | +1,0% | -7% / +10% | 20% | -17% | 49 | 22,79 |
+| Prysmian `PRY.MI` | — | 104,95 EUR | +0,4% | -15% / +23% | 46% | -33% | 50 | 95,62 |
+| STMicroelectronics `STMMI.MI` | — | 42,75 EUR | -0,3% | -19% / +31% | 60% | -38% | 60 | 38,30 |
+| Snam `SRG.MI` | — | 5,95 EUR | +0,2% | -5% / +7% | 15% | -10% | 40 | 5,77 |
+| Stellantis `STLAM.MI` | — | 2,53 EUR | -4,0% | -18% / +30% | 57% | -74% | 27 | 2,06 |
+| Telecom Italia `TIT.MI` | — | 5,78 EUR | +1,4% | -10% / +14% | 29% | -29% | 62 | 5,44 |
+| Terna `TRN.MI` | — | 9,35 EUR | +1,1% | -6% / +8% | 16% | -9% | 48 | 9,02 |
+| UniCredit `UCG.MI` | — | 78,84 EUR | +0,7% | -11% / +16% | 32% | -5% | 54 | 73,77 |
 
 </details>
 
@@ -216,26 +218,26 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
-| AT&T `T` | — | 22,43 USD | +0,6% | -8% / +12% | 24% | -20% | 48 | 20,89 |
-| Alphabet Inc. (Class C) `GOOG` | — | 261,96 USD | +1,2% | -12% / +18% | 36% | -34% | 36 | 240,12 |
-| AppLovin `APP` | — | 448,21 USD | +3,6% | -25% / +44% | 79% | -39% | 65 | 381,02 |
-| Charter Communications `CHTR` | — | 172,35 USD | -0,7% | -18% / +29% | 56% | -31% | 67 | 150,00 |
-| Comcast `CMCSA` | — | 25,59 USD | -0,8% | -11% / +16% | 33% | -18% | 52 | 23,28 |
-| EchoStar `ECHO` | — | 94,83 USD | +0,2% | -20% / +33% | 63% | -33% | 52 | 85,99 |
-| Fox Corporation (Class A) `FOXA` | — | 69,06 USD | -0,4% | -10% / +14% | 29% | -8% | 55 | 64,20 |
-| Fox Corporation (Class B) `FOX` | — | 61,59 USD | -0,5% | -10% / +14% | 28% | -8% | 54 | 57,38 |
-| Live Nation Entertainment `LYV` | — | 192,51 USD | -0,4% | -9% / +12% | 25% | -2% | 63 | 182,75 |
-| Netflix `NFLX` | — | 59,60 USD | +1,8% | -11% / +16% | 33% | -45% | 46 | 54,64 |
-| News Corp (Class A) `NWSA` | — | 25,72 USD | +0,4% | -10% / +14% | 29% | -17% | 41 | 24,22 |
-| News Corp (Class B) `NWS` | — | 28,96 USD | -0,3% | -10% / +15% | 30% | -18% | 43 | 27,29 |
-| Omnicom Group `OMC` | — | 85,09 USD | -2,9% | -10% / +15% | 30% | -10% | 39 | 78,98 |
-| Reddit `RDDT` | — | 97,84 USD | +1,8% | -23% / +40% | 74% | -62% | 46 | 86,80 |
-| Skydance `SKYD` | — | 7,64 USD | -1,6% | -19% / +31% | 60% | -44% | 60 | 6,81 |
-| T-Mobile US `TMUS` | — | 154,07 USD | -1,1% | -10% / +14% | 29% | -29% | 34 | 142,56 |
-| TKO Group Holdings `TKO` | — | 221,29 USD | +0,2% | -11% / +15% | 31% | -0% | 74 | 205,68 |
-| Take-Two Interactive `TTWO` | — | 201,58 USD | -2,9% | -16% / +25% | 48% | -22% | 39 | 176,87 |
-| Verizon `VZ` | — | 47,83 USD | +0,1% | -8% / +10% | 22% | -6% | 55 | 45,17 |
-| Walt Disney Company (The) `DIS` | — | 126,24 USD | -2,7% | -9% / +12% | 26% | -4% | 54 | 119,76 |
+| AT&T `T` | — | 22,76 USD | +1,5% | -8% / +12% | 24% | -19% | 53 | 21,20 |
+| Alphabet Inc. (Class C) `GOOG` | — | 275,29 USD | +5,1% | -13% / +19% | 38% | -31% | 47 | 252,48 |
+| AppLovin `APP` | — | 450,08 USD | +0,4% | -24% / +43% | 78% | -39% | 65 | 383,23 |
+| Charter Communications `CHTR` | — | 173,14 USD | +0,5% | -18% / +29% | 55% | -30% | 68 | 151,03 |
+| Comcast `CMCSA` | — | 25,54 USD | -0,2% | -11% / +16% | 33% | -18% | 52 | 23,20 |
+| EchoStar `ECHO` | — | 99,90 USD | +5,3% | -20% / +34% | 64% | -30% | 60 | 90,49 |
+| Fox Corporation (Class A) `FOXA` | — | 68,48 USD | -0,8% | -10% / +14% | 28% | -9% | 52 | 63,58 |
+| Fox Corporation (Class B) `FOX` | — | 60,95 USD | -1,0% | -10% / +14% | 28% | -9% | 51 | 56,70 |
+| Live Nation Entertainment `LYV` | — | 188,12 USD | -2,3% | -9% / +12% | 26% | -4% | 52 | 177,61 |
+| Netflix `NFLX` | — | 60,48 USD | +1,5% | -11% / +16% | 33% | -44% | 49 | 55,57 |
+| News Corp (Class A) `NWSA` | — | 25,79 USD | +0,3% | -10% / +14% | 28% | -17% | 42 | 24,28 |
+| News Corp (Class B) `NWS` | — | 29,10 USD | +0,5% | -10% / +14% | 29% | -17% | 45 | 27,41 |
+| Omnicom Group `OMC` | — | 85,70 USD | +0,7% | -10% / +14% | 30% | -10% | 41 | 79,42 |
+| Reddit `RDDT` | — | 100,53 USD | +2,8% | -23% / +40% | 73% | -61% | 51 | 89,40 |
+| Skydance `SKYD` | — | 8,45 USD | +10,6% | -21% / +35% | 65% | -38% | 70 | 7,50 |
+| T-Mobile US `TMUS` | — | 156,48 USD | +1,6% | -10% / +14% | 29% | -28% | 40 | 144,82 |
+| TKO Group Holdings `TKO` | — | 210,54 USD | -4,9% | -11% / +17% | 34% | -5% | 58 | 193,52 |
+| Take-Two Interactive `TTWO` | — | 205,49 USD | +1,9% | -16% / +24% | 47% | -20% | 41 | 180,55 |
+| Verizon `VZ` | — | 48,47 USD | +1,3% | -8% / +10% | 22% | -4% | 59 | 45,78 |
+| Walt Disney Company (The) `DIS` | — | 126,37 USD | +0,1% | -9% / +12% | 25% | -4% | 54 | 119,92 |
 
 </details>
 
@@ -243,35 +245,35 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
-| Altria `MO` | — | 74,72 USD | +1,5% | -8% / +11% | 24% | -6% | 44 | 70,34 |
-| Archer Daniels Midland `ADM` | — | 60,83 USD | -0,3% | -10% / +14% | 29% | -30% | 24 | 57,08 |
-| Brown–Forman `BF-B` | — | 27,61 USD | -1,5% | -11% / +16% | 33% | -10% | 39 | 25,28 |
-| Bunge Global `BG` | — | 86,35 USD | +0,1% | -11% / +17% | 34% | -33% | 37 | 79,96 |
-| Casey's `CASY` | — | 748,49 USD | -2,2% | -10% / +14% | 29% | -18% | 63 | 689,91 |
-| Church & Dwight `CHD` | — | 109,97 USD | +0,3% | -7% / +9% | 19% | -4% | 47 | 104,95 |
-| Clorox `CLX` | — | 109,27 USD | -0,8% | -9% / +14% | 28% | -11% | 54 | 102,74 |
-| Colgate-Palmolive `CL` | — | 94,25 USD | -0,5% | -7% / +10% | 20% | -7% | 39 | 89,30 |
-| Constellation Brands `STZ` | — | 137,92 USD | -2,0% | -9% / +14% | 28% | -15% | 43 | 129,24 |
-| Dollar General `DG` | — | 137,27 USD | +0,1% | -12% / +18% | 37% | -11% | 53 | 125,69 |
-| Dollar Tree `DLTR` | — | 146,71 USD | +3,0% | -15% / +23% | 45% | -5% | 54 | 133,05 |
-| Estée Lauder Companies (The) `EL` | — | 105,50 USD | -0,3% | -14% / +22% | 43% | -11% | 43 | 96,69 |
-| General Mills `GIS` | — | 30,29 USD | -1,3% | -9% / +14% | 28% | -35% | 29 | 27,75 |
-| Hershey Company (The) `HSY` | — | 167,28 USD | -3,5% | -10% / +14% | 29% | -27% | 39 | 153,54 |
-| Hormel Foods `HRL` | — | 18,20 USD | -2,9% | -13% / +20% | 39% | -29% | 28 | 16,13 |
-| J.M. Smucker Company (The) `SJM` | — | 124,34 USD | -0,9% | -9% / +13% | 27% | -9% | 38 | 113,97 |
-| Keurig Dr Pepper `KDP` | — | 32,33 USD | +0,1% | -10% / +14% | 28% | -15% | 34 | 29,92 |
-| Kimberly-Clark `KMB` | — | 102,38 USD | -1,2% | -8% / +12% | 24% | -9% | 39 | 96,59 |
-| Kraft Heinz `KHC` | — | 23,31 USD | -1,4% | -10% / +14% | 29% | -13% | 38 | 21,31 |
-| Kroger `KR` | — | 67,35 USD | +1,8% | -10% / +14% | 29% | -9% | 49 | 62,17 |
-| McCormick & Company `MKC` | — | 46,91 USD | -2,3% | -10% / +14% | 29% | -33% | 44 | 43,31 |
-| Mondelez International `MDLZ` | — | 62,59 USD | -1,1% | -7% / +10% | 21% | -8% | 34 | 59,30 |
-| Monster Beverage `MNST` | — | 43,94 USD | +1,2% | -9% / +13% | 26% | -12% | 50 | 41,18 |
-| PepsiCo `PEP` | — | 136,10 USD | -0,9% | -8% / +11% | 22% | -17% | 46 | 129,42 |
-| Philip Morris International `PM` | — | 177,11 USD | -1,9% | -9% / +13% | 26% | -16% | 35 | 165,23 |
-| Sysco `SYY` | — | 75,67 USD | -0,9% | -9% / +13% | 26% | -15% | 36 | 71,33 |
-| Target Corporation `TGT` | — | 162,37 USD | +2,4% | -12% / +17% | 34% | -9% | 45 | 149,61 |
-| Tyson Foods `TSN` | — | 63,33 USD | -0,1% | -9% / +12% | 25% | -5% | 59 | 59,89 |
-| Walmart `WMT` | — | 119,43 USD | -0,8% | -8% / +10% | 22% | -11% | 34 | 113,12 |
+| Altria `MO` | — | 75,76 USD | +1,4% | -8% / +11% | 24% | -4% | 48 | 71,53 |
+| Archer Daniels Midland `ADM` | — | 61,72 USD | +1,5% | -10% / +14% | 29% | -29% | 29 | 58,00 |
+| Brown–Forman `BF-B` | — | 27,14 USD | -1,7% | -11% / +16% | 33% | -12% | 36 | 24,80 |
+| Bunge Global `BG` | — | 87,87 USD | +1,8% | -11% / +17% | 34% | -32% | 41 | 81,88 |
+| Casey's `CASY` | — | 752,97 USD | +0,6% | -10% / +14% | 29% | -18% | 64 | 693,78 |
+| Church & Dwight `CHD` | — | 109,64 USD | -0,3% | -6% / +9% | 19% | -4% | 45 | 104,64 |
+| Clorox `CLX` | — | 108,75 USD | -0,5% | -9% / +13% | 27% | -11% | 53 | 102,14 |
+| Colgate-Palmolive `CL` | — | 94,25 USD | +0,0% | -7% / +9% | 20% | -7% | 39 | 89,31 |
+| Constellation Brands `STZ` | — | 135,74 USD | -1,6% | -9% / +14% | 28% | -17% | 40 | 127,15 |
+| Dollar General `DG` | — | 140,44 USD | +2,3% | -12% / +18% | 37% | -9% | 58 | 128,85 |
+| Dollar Tree `DLTR` | — | 147,50 USD | +0,5% | -15% / +22% | 44% | -5% | 55 | 134,21 |
+| Estée Lauder Companies (The) `EL` | — | 105,07 USD | -0,4% | -14% / +21% | 42% | -11% | 43 | 96,43 |
+| General Mills `GIS` | — | 30,80 USD | +1,7% | -9% / +13% | 28% | -34% | 34 | 28,20 |
+| Hershey Company (The) `HSY` | — | 168,82 USD | +0,9% | -10% / +14% | 28% | -27% | 41 | 154,79 |
+| Hormel Foods `HRL` | — | 18,48 USD | +1,5% | -13% / +19% | 38% | -28% | 31 | 16,43 |
+| J.M. Smucker Company (The) `SJM` | — | 123,80 USD | -0,4% | -9% / +13% | 27% | -9% | 37 | 113,88 |
+| Keurig Dr Pepper `KDP` | — | 32,78 USD | +1,4% | -10% / +14% | 28% | -14% | 39 | 30,28 |
+| Kimberly-Clark `KMB` | — | 102,29 USD | -0,1% | -8% / +11% | 24% | -9% | 39 | 96,35 |
+| Kraft Heinz `KHC` | — | 23,50 USD | +0,8% | -10% / +14% | 28% | -12% | 40 | 21,48 |
+| Kroger `KR` | — | 67,38 USD | +0,0% | -10% / +14% | 28% | -9% | 49 | 62,12 |
+| McCormick & Company `MKC` | — | 47,00 USD | +0,2% | -10% / +14% | 28% | -33% | 44 | 43,32 |
+| Mondelez International `MDLZ` | — | 62,62 USD | +0,1% | -7% / +10% | 20% | -8% | 34 | 59,28 |
+| Monster Beverage `MNST` | — | 43,81 USD | -0,3% | -9% / +12% | 25% | -12% | 49 | 40,96 |
+| PepsiCo `PEP` | — | 136,47 USD | +0,3% | -7% / +10% | 22% | -17% | 47 | 129,55 |
+| Philip Morris International `PM` | — | 178,92 USD | +1,0% | -9% / +12% | 26% | -15% | 38 | 167,25 |
+| Sysco `SYY` | — | 75,84 USD | +0,2% | -9% / +12% | 26% | -15% | 37 | 70,26 |
+| Target Corporation `TGT` | — | 163,19 USD | +0,5% | -11% / +17% | 34% | -9% | 46 | 150,50 |
+| Tyson Foods `TSN` | — | 62,32 USD | -1,6% | -9% / +12% | 25% | -7% | 53 | 58,78 |
+| Walmart `WMT` | — | 120,12 USD | +0,6% | -7% / +10% | 22% | -10% | 37 | 113,70 |
 
 </details>
 
@@ -279,52 +281,52 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
-| Airbnb `ABNB` | — | 182,21 USD | +1,2% | -13% / +19% | 38% | -4% | 52 | 167,97 |
-| Aptiv `APTV` | — | 34,95 USD | +2,3% | -14% / +21% | 41% | -61% | 37 | 31,71 |
-| AutoZone `AZO` | — | 2.927,02 USD | -0,9% | -11% / +17% | 34% | -25% | 35 | 2.658,98 |
-| Best Buy `BBY` | — | 93,37 USD | +2,6% | -13% / +19% | 38% | -11% | 40 | 84,67 |
-| Booking Holdings `BKNG` | — | 146,09 USD | -0,3% | -11% / +17% | 34% | -33% | 42 | 132,95 |
-| Carnival Corporation `CCL` | — | 28,68 USD | +1,3% | -15% / +22% | 44% | -14% | 50 | 26,37 |
-| Carvana `CVNA` | — | 76,74 USD | +0,5% | -20% / +33% | 63% | -20% | 58 | 69,20 |
-| Chipotle Mexican Grill `CMG` | — | 35,46 USD | -4,4% | -14% / +22% | 43% | -13% | 44 | 31,87 |
-| D. R. Horton `DHI` | — | 132,73 USD | -1,3% | -12% / +18% | 37% | -20% | 34 | 121,65 |
-| Darden Restaurants `DRI` | — | 228,08 USD | +0,4% | -9% / +12% | 26% | -7% | 44 | 214,69 |
-| Deckers Brands `DECK` | — | 73,81 USD | +1,1% | -15% / +23% | 46% | -39% | 38 | 66,30 |
-| Domino's `DPZ` | — | 362,06 USD | +0,5% | -9% / +12% | 26% | -16% | 62 | 340,20 |
-| DoorDash `DASH` | — | 166,06 USD | -1,1% | -15% / +23% | 46% | -30% | 44 | 148,65 |
-| Expedia Group `EXPE` | — | 229,88 USD | +0,4% | -16% / +26% | 50% | -32% | 37 | 203,11 |
-| Ford Motor Company `F` | — | 11,43 USD | +0,5% | -12% / +18% | 37% | -33% | 44 | 10,44 |
-| Garmin `GRMN` | — | 273,21 USD | +0,8% | -11% / +15% | 31% | -12% | 42 | 253,21 |
-| General Motors `GM` | — | 82,55 USD | +2,1% | -12% / +18% | 36% | -10% | 48 | 75,82 |
-| Genuine Parts Company `GPC` | — | 112,59 USD | -0,9% | -10% / +15% | 31% | -22% | 33 | 101,96 |
-| Hasbro `HAS` | — | 117,90 USD | +1,5% | -10% / +15% | 31% | -4% | 56 | 109,05 |
-| Hilton Worldwide `HLT` | — | 350,29 USD | -0,4% | -8% / +11% | 22% | -8% | 37 | 333,66 |
-| Home Depot (The) `HD` | — | 328,54 USD | -0,5% | -8% / +12% | 25% | -14% | 37 | 310,27 |
-| Las Vegas Sands `LVS` | — | 34,24 USD | -6,1% | -13% / +19% | 38% | -48% | 33 | 30,73 |
-| Lennar `LEN` | — | 69,93 USD | -2,1% | -13% / +20% | 40% | -42% | 31 | 62,80 |
-| Lowe's `LOW` | — | 215,51 USD | -0,6% | -10% / +14% | 29% | -24% | 39 | 202,01 |
-| Lululemon Athletica `LULU` | — | 90,50 USD | +0,0% | -16% / +24% | 47% | -58% | 34 | 78,76 |
-| MGM Resorts `MGM` | — | 32,56 USD | -0,2% | -11% / +17% | 34% | -36% | 46 | 30,39 |
-| Marriott International `MAR` | — | 395,77 USD | -0,6% | -8% / +12% | 24% | -8% | 35 | 374,75 |
-| McDonald's `MCD` | — | 279,00 USD | -1,3% | -7% / +10% | 20% | -16% | 54 | 266,68 |
-| NVR, Inc. `NVR` | — | 4.920,13 USD | -0,5% | -12% / +17% | 34% | -39% | 28 | 4.467,12 |
-| Nike, Inc. `NKE` | — | 33,59 USD | -0,6% | -13% / +19% | 39% | -48% | 41 | 30,88 |
-| Norwegian Cruise Line Holdings `NCLH` | — | 17,87 USD | +0,7% | -17% / +27% | 53% | -29% | 50 | 15,93 |
-| O'Reilly Automotive `ORLY` | — | 85,93 USD | +0,1% | -8% / +12% | 25% | -15% | 33 | 80,24 |
-| PulteGroup `PHM` | — | 114,70 USD | -1,2% | -12% / +18% | 37% | -19% | 35 | 104,66 |
-| Ralph Lauren Corporation `RL` | — | 383,36 USD | +1,9% | -12% / +17% | 35% | -7% | 47 | 351,94 |
-| Ross Stores `ROST` | — | 197,99 USD | +2,9% | -10% / +15% | 30% | -22% | 38 | 183,57 |
-| Royal Caribbean Group `RCL` | — | 306,17 USD | -1,1% | -14% / +21% | 42% | -11% | 43 | 279,84 |
-| SharkNinja `SN` | — | 242,65 USD | -0,3% | -14% / +22% | 43% | -8% | 56 | 220,32 |
-| Starbucks `SBUX` | — | 100,61 USD | -2,2% | -10% / +15% | 30% | -9% | 36 | 94,79 |
-| TJX Companies `TJX` | — | 139,82 USD | +2,6% | -10% / +14% | 28% | -16% | 53 | 130,18 |
-| Tapestry, Inc. `TPR` | — | 119,02 USD | +1,2% | -13% / +20% | 40% | -27% | 42 | 107,53 |
-| Tractor Supply `TSCO` | — | 34,55 USD | +0,7% | -12% / +17% | 34% | -36% | 40 | 31,45 |
-| Ulta Beauty `ULTA` | — | 618,48 USD | +3,2% | -13% / +19% | 37% | -12% | 45 | 556,79 |
-| Williams-Sonoma, Inc. `WSM` | — | 182,30 USD | +3,4% | -16% / +24% | 48% | -32% | 30 | 165,42 |
-| Wynn Resorts `WYNN` | — | 79,41 USD | -2,9% | -12% / +18% | 36% | -37% | 42 | 73,09 |
-| Yum! Brands `YUM` | — | 164,99 USD | -2,0% | -7% / +10% | 21% | -3% | 52 | 157,20 |
-| eBay Inc. `EBAY` | — | 101,20 USD | +0,9% | -12% / +17% | 35% | -19% | 34 | 91,68 |
+| Airbnb `ABNB` | — | 182,45 USD | +0,1% | -13% / +19% | 38% | -4% | 52 | 168,96 |
+| Aptiv `APTV` | — | 36,20 USD | +3,6% | -14% / +21% | 42% | -59% | 44 | 32,89 |
+| AutoZone `AZO` | — | 2.962,94 USD | +1,2% | -11% / +16% | 33% | -24% | 38 | 2.694,19 |
+| Best Buy `BBY` | — | 93,44 USD | +0,1% | -13% / +19% | 37% | -11% | 40 | 85,05 |
+| Booking Holdings `BKNG` | — | 148,21 USD | +1,5% | -11% / +17% | 34% | -32% | 45 | 134,91 |
+| Carnival Corporation `CCL` | — | 29,34 USD | +2,3% | -14% / +22% | 44% | -12% | 54 | 27,02 |
+| Carvana `CVNA` | — | 77,37 USD | +0,8% | -20% / +33% | 62% | -19% | 60 | 69,91 |
+| Chipotle Mexican Grill `CMG` | — | 34,59 USD | -2,5% | -14% / +22% | 43% | -15% | 41 | 30,88 |
+| D. R. Horton `DHI` | — | 132,35 USD | -0,3% | -12% / +18% | 37% | -20% | 34 | 120,93 |
+| Darden Restaurants `DRI` | — | 231,51 USD | +1,5% | -9% / +12% | 26% | -5% | 49 | 217,88 |
+| Deckers Brands `DECK` | — | 74,42 USD | +0,8% | -15% / +23% | 46% | -38% | 40 | 67,21 |
+| Domino's `DPZ` | — | 361,44 USD | -0,2% | -9% / +12% | 25% | -16% | 61 | 338,86 |
+| DoorDash `DASH` | — | 169,94 USD | +2,3% | -15% / +23% | 46% | -28% | 48 | 152,35 |
+| Expedia Group `EXPE` | — | 233,66 USD | +1,6% | -16% / +25% | 50% | -31% | 40 | 207,52 |
+| Ford Motor Company `F` | — | 11,61 USD | +1,6% | -12% / +18% | 37% | -32% | 47 | 10,59 |
+| Garmin `GRMN` | — | 273,16 USD | -0,0% | -10% / +15% | 31% | -12% | 42 | 253,65 |
+| General Motors `GM` | — | 83,37 USD | +1,0% | -12% / +17% | 35% | -10% | 50 | 76,62 |
+| Genuine Parts Company `GPC` | — | 115,74 USD | +2,8% | -11% / +15% | 31% | -20% | 40 | 104,84 |
+| Hasbro `HAS` | — | 115,15 USD | -2,3% | -11% / +15% | 31% | -7% | 50 | 105,96 |
+| Hilton Worldwide `HLT` | — | 350,51 USD | +0,1% | -8% / +11% | 22% | -8% | 37 | 333,82 |
+| Home Depot (The) `HD` | — | 330,11 USD | +0,5% | -8% / +12% | 24% | -13% | 39 | 311,38 |
+| Las Vegas Sands `LVS` | — | 35,47 USD | +3,6% | -13% / +19% | 39% | -46% | 40 | 31,98 |
+| Lennar `LEN` | — | 66,09 USD | -5,5% | -14% / +22% | 43% | -45% | 26 | 58,26 |
+| Lowe's `LOW` | — | 215,64 USD | +0,1% | -10% / +14% | 28% | -24% | 39 | 202,06 |
+| Lululemon Athletica `LULU` | — | 92,37 USD | +2,1% | -16% / +24% | 47% | -57% | 38 | 80,55 |
+| MGM Resorts `MGM` | — | 34,10 USD | +4,7% | -12% / +18% | 36% | -33% | 57 | 31,70 |
+| Marriott International `MAR` | — | 398,22 USD | +0,6% | -8% / +12% | 24% | -8% | 38 | 377,09 |
+| McDonald's `MCD` | — | 279,68 USD | +0,2% | -7% / +10% | 20% | -16% | 54 | 266,88 |
+| NVR, Inc. `NVR` | — | 5.015,57 USD | +1,9% | -11% / +17% | 34% | -38% | 32 | 4.546,34 |
+| Nike, Inc. `NKE` | — | 34,01 USD | +1,2% | -13% / +19% | 38% | -47% | 43 | 31,35 |
+| Norwegian Cruise Line Holdings `NCLH` | — | 18,24 USD | +2,1% | -17% / +27% | 53% | -27% | 52 | 16,31 |
+| O'Reilly Automotive `ORLY` | — | 87,10 USD | +1,4% | -8% / +12% | 24% | -14% | 38 | 81,34 |
+| PulteGroup `PHM` | — | 115,14 USD | +0,4% | -12% / +18% | 36% | -19% | 36 | 104,68 |
+| Ralph Lauren Corporation `RL` | — | 375,99 USD | -1,9% | -12% / +17% | 35% | -9% | 43 | 344,01 |
+| Ross Stores `ROST` | — | 198,21 USD | +0,1% | -10% / +15% | 30% | -22% | 39 | 184,01 |
+| Royal Caribbean Group `RCL` | — | 307,08 USD | +0,3% | -14% / +21% | 41% | -10% | 44 | 281,24 |
+| SharkNinja `SN` | — | 248,44 USD | +2,4% | -14% / +21% | 43% | -6% | 60 | 225,91 |
+| Starbucks `SBUX` | — | 102,78 USD | +2,2% | -10% / +15% | 31% | -7% | 43 | 96,75 |
+| TJX Companies `TJX` | — | 138,80 USD | -0,7% | -9% / +13% | 28% | -17% | 51 | 129,37 |
+| Tapestry, Inc. `TPR` | — | 118,81 USD | -0,2% | -13% / +20% | 39% | -27% | 41 | 107,78 |
+| Tractor Supply `TSCO` | — | 35,70 USD | +3,3% | -12% / +17% | 35% | -34% | 48 | 32,42 |
+| Ulta Beauty `ULTA` | — | 620,21 USD | +0,3% | -12% / +18% | 37% | -12% | 45 | 557,53 |
+| Williams-Sonoma, Inc. `WSM` | — | 180,30 USD | -1,1% | -16% / +24% | 47% | -33% | 28 | 163,36 |
+| Wynn Resorts `WYNN` | — | 82,15 USD | +3,5% | -12% / +18% | 36% | -35% | 49 | 75,79 |
+| Yum! Brands `YUM` | — | 163,93 USD | -0,6% | -7% / +10% | 21% | -4% | 50 | 156,28 |
+| eBay Inc. `EBAY` | — | 99,63 USD | -1,6% | -12% / +17% | 34% | -20% | 32 | 90,44 |
 
 </details>
 
@@ -332,26 +334,26 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
-| APA Corporation `APA` | — | 38,05 USD | +0,0% | -16% / +24% | 48% | -28% | 27 | 33,93 |
-| Baker Hughes `BKR` | — | 44,39 USD | +1,8% | -12% / +18% | 37% | -36% | 36 | 40,78 |
-| Chevron Corporation `CVX` | — | 192,81 USD | +0,7% | -9% / +13% | 26% | -17% | 28 | 182,06 |
-| ConocoPhillips `COP` | — | 123,54 USD | +0,4% | -10% / +15% | 31% | -19% | 29 | 115,32 |
-| Devon Energy `DVN` | — | 39,43 USD | -0,2% | -12% / +18% | 36% | -24% | 31 | 36,64 |
-| Diamondback Energy `FANG` | — | 162,59 USD | -0,2% | -12% / +17% | 35% | -23% | 29 | 150,03 |
-| EOG Resources `EOG` | — | 134,25 USD | -1,0% | -10% / +14% | 29% | -19% | 26 | 125,46 |
-| EQT Corporation `EQT` | — | 45,47 USD | -2,0% | -12% / +17% | 34% | -32% | 29 | 41,93 |
-| Expand Energy `EXE` | — | 80,20 USD | -0,6% | -10% / +14% | 28% | -28% | 34 | 75,42 |
-| Halliburton `HAL` | — | 27,68 USD | +2,6% | -13% / +20% | 40% | -35% | 32 | 25,12 |
-| Kinder Morgan `KMI` | — | 30,92 USD | +0,3% | -8% / +12% | 24% | -9% | 40 | 29,20 |
-| Marathon Petroleum `MPC` | — | 340,47 USD | +1,5% | -12% / +18% | 37% | -30% | 34 | 308,94 |
-| Occidental Petroleum `OXY` | — | 48,34 USD | +1,0% | -11% / +16% | 33% | -26% | 25 | 45,12 |
-| Oneok `OKE` | — | 85,52 USD | -0,9% | -10% / +14% | 28% | -11% | 40 | 79,76 |
-| Phillips 66 `PSX` | — | 234,98 USD | +2,2% | -11% / +16% | 32% | -21% | 38 | 216,89 |
-| Schlumberger `SLB` | — | 41,90 USD | +0,3% | -12% / +18% | 36% | -30% | 28 | 38,46 |
-| Targa Resources `TRGP` | — | 290,50 USD | -0,1% | -12% / +17% | 34% | -8% | 46 | 267,36 |
-| Texas Pacific Land Corporation `TPL` | — | 260,48 USD | +1,5% | -16% / +24% | 47% | -51% | 40 | 233,21 |
-| Valero Energy `VLO` | — | 333,48 USD | +1,9% | -12% / +18% | 36% | -27% | 40 | 304,69 |
-| Williams Companies `WMB` | — | 68,80 USD | +0,9% | -10% / +14% | 29% | -11% | 48 | 63,87 |
+| APA Corporation `APA` | — | 39,14 USD | +2,9% | -16% / +24% | 47% | -26% | 32 | 34,97 |
+| Baker Hughes `BKR` | — | 45,74 USD | +3,0% | -12% / +18% | 37% | -34% | 42 | 42,00 |
+| Chevron Corporation `CVX` | — | 196,74 USD | +2,0% | -9% / +13% | 27% | -16% | 35 | 185,88 |
+| ConocoPhillips `COP` | — | 127,07 USD | +2,9% | -11% / +15% | 31% | -17% | 38 | 118,78 |
+| Devon Energy `DVN` | — | 39,88 USD | +1,1% | -12% / +17% | 35% | -23% | 34 | 37,12 |
+| Diamondback Energy `FANG` | — | 166,49 USD | +2,4% | -12% / +17% | 35% | -21% | 36 | 153,89 |
+| EOG Resources `EOG` | — | 138,60 USD | +3,2% | -10% / +15% | 30% | -16% | 36 | 129,54 |
+| EQT Corporation `EQT` | — | 45,74 USD | +0,6% | -11% / +17% | 34% | -32% | 30 | 42,23 |
+| Expand Energy `EXE` | — | 81,32 USD | +1,4% | -10% / +14% | 28% | -27% | 39 | 76,56 |
+| Halliburton `HAL` | — | 28,66 USD | +3,5% | -14% / +20% | 41% | -32% | 39 | 26,10 |
+| Kinder Morgan `KMI` | — | 31,79 USD | +2,8% | -9% / +12% | 25% | -7% | 49 | 30,02 |
+| Marathon Petroleum `MPC` | — | 353,00 USD | +3,7% | -13% / +19% | 38% | -27% | 41 | 321,51 |
+| Occidental Petroleum `OXY` | — | 49,24 USD | +1,9% | -11% / +16% | 33% | -25% | 31 | 45,95 |
+| Oneok `OKE` | — | 88,55 USD | +3,5% | -10% / +14% | 30% | -8% | 49 | 82,60 |
+| Phillips 66 `PSX` | — | 241,44 USD | +2,8% | -11% / +16% | 33% | -18% | 45 | 223,43 |
+| Schlumberger `SLB` | — | 43,41 USD | +3,6% | -12% / +18% | 37% | -27% | 36 | 39,95 |
+| Targa Resources `TRGP` | — | 298,92 USD | +2,9% | -12% / +17% | 35% | -5% | 52 | 275,68 |
+| Texas Pacific Land Corporation `TPL` | — | 274,58 USD | +5,4% | -16% / +25% | 49% | -49% | 49 | 245,59 |
+| Valero Energy `VLO` | — | 347,49 USD | +4,2% | -13% / +19% | 38% | -24% | 49 | 317,04 |
+| Williams Companies `WMB` | — | 70,37 USD | +2,3% | -10% / +14% | 29% | -9% | 53 | 65,33 |
 
 </details>
 
@@ -359,81 +361,81 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
-| Aflac `AFL` | — | 112,38 USD | +0,8% | -8% / +11% | 23% | -12% | 26 | 105,22 |
-| Allstate `ALL` | — | 244,88 USD | -0,7% | -9% / +12% | 25% | -10% | 33 | 229,52 |
-| American Express `AXP` | — | 289,07 USD | -0,2% | -9% / +13% | 26% | -24% | 30 | 271,83 |
-| American International Group `AIG` | — | 73,29 USD | +0,6% | -8% / +12% | 24% | -13% | 32 | 69,34 |
-| Ameriprise Financial `AMP` | — | 455,33 USD | +0,0% | -9% / +12% | 25% | -20% | 27 | 426,75 |
-| Aon plc `AON` | — | 313,34 USD | -0,2% | -9% / +12% | 25% | -17% | 35 | 296,17 |
-| Apollo Global Management `APO` | — | 106,35 USD | +0,4% | -13% / +20% | 39% | -29% | 33 | 96,44 |
-| Arch Capital Group `ACGL` | — | 99,07 USD | +0,2% | -8% / +10% | 22% | -11% | 31 | 93,63 |
-| Ares Management `ARES` | — | 122,41 USD | -0,4% | -13% / +19% | 39% | -28% | 38 | 111,74 |
-| Arthur J. Gallagher & Co. `AJG` | — | 275,15 USD | -0,1% | -9% / +13% | 27% | -6% | 46 | 258,55 |
-| Assurant `AIZ` | — | 296,36 USD | +0,2% | -7% / +10% | 22% | -9% | 35 | 280,62 |
-| BNY Mellon `BNY` | — | 135,38 USD | +1,9% | -9% / +12% | 25% | -18% | 36 | 126,18 |
-| Bank of America `BAC` | — | 44,78 USD | +1,3% | -8% / +11% | 24% | -30% | 29 | 42,19 |
-| Berkshire Hathaway `BRK-B` | — | 558,17 USD | +0,7% | -5% / +7% | 16% | -6% | 42 | 537,95 |
-| BlackRock `BLK` | — | 1.082,60 USD | +2,0% | -9% / +13% | 27% | -11% | 39 | 1.015,00 |
-| Blackstone Inc. `BX` | — | 108,48 USD | -0,2% | -12% / +18% | 37% | -31% | 35 | 99,24 |
-| Block, Inc. `XYZ` | — | 72,76 USD | +0,8% | -16% / +25% | 48% | -18% | 41 | 65,12 |
-| Brown & Brown `BRO` | — | 71,61 USD | -1,1% | -10% / +14% | 29% | -11% | 44 | 66,70 |
-| CME Group `CME` | — | 307,04 USD | -1,9% | -7% / +10% | 20% | -5% | 44 | 294,25 |
-| Capital One `COF` | — | 163,51 USD | -0,3% | -9% / +13% | 28% | -36% | 19 | 152,19 |
-| Cboe Global Markets `CBOE` | — | 363,55 USD | -2,7% | -10% / +15% | 30% | -6% | 51 | 337,70 |
-| Charles Schwab Corporation `SCHW` | — | 89,52 USD | +0,4% | -9% / +12% | 25% | -21% | 42 | 83,75 |
-| Chubb Limited `CB` | — | 348,48 USD | -0,2% | -7% / +9% | 19% | -8% | 32 | 333,32 |
-| Cincinnati Financial `CINF` | — | 172,62 USD | -0,5% | -7% / +10% | 21% | -11% | 30 | 163,82 |
-| Citigroup `C` | — | 105,46 USD | +1,1% | -10% / +14% | 29% | -27% | 29 | 98,05 |
-| Citizens Financial Group `CFG` | — | 53,37 USD | +1,2% | -10% / +14% | 29% | -28% | 25 | 49,54 |
-| Coinbase `COIN` | — | 86,57 USD | -4,1% | -25% / +44% | 80% | -66% | 32 | 68,51 |
-| Corpay `CPAY` | — | 450,02 USD | +4,0% | -11% / +16% | 32% | -3% | 53 | 418,31 |
-| Erie Indemnity `ERIE` | — | 249,93 USD | -0,8% | -11% / +16% | 32% | -12% | 33 | 230,29 |
-| Everest Group `EG` | — | 384,55 USD | -0,6% | -8% / +12% | 24% | -11% | 30 | 363,29 |
-| FactSet `FDS` | — | 302,51 USD | +3,8% | -13% / +19% | 38% | -12% | 42 | 274,76 |
-| Fidelity National Information Services `FIS` | — | 22,98 USD | -0,3% | -16% / +25% | 49% | -64% | 30 | 20,64 |
-| Fifth Third Bancorp `FITB` | — | 45,03 USD | +0,7% | -9% / +13% | 26% | -24% | 24 | 42,00 |
-| Fiserv `FISV` | — | 47,12 USD | +0,6% | -16% / +25% | 48% | -33% | 30 | 41,30 |
-| Franklin Resources `BEN` | — | 30,73 USD | +2,7% | -12% / +17% | 35% | -15% | 37 | 28,41 |
-| Global Payments `GPN` | — | 85,04 USD | -0,2% | -15% / +23% | 45% | -16% | 39 | 77,60 |
-| Globe Life `GL` | — | 140,77 USD | -0,8% | -14% / +21% | 41% | -24% | 24 | 130,59 |
-| Goldman Sachs `GS` | — | 792,94 USD | +2,5% | -11% / +16% | 33% | -30% | 41 | 738,50 |
-| Hartford (The) `HIG` | — | 122,95 USD | -0,3% | -7% / +10% | 21% | -15% | 25 | 116,60 |
-| Huntington Bancshares `HBAN` | — | 12,84 USD | +1,7% | -11% / +16% | 32% | -31% | 26 | 11,78 |
-| Interactive Brokers `IBKR` | — | 76,15 USD | +1,3% | -14% / +21% | 42% | -22% | 47 | 68,90 |
-| Intercontinental Exchange `ICE` | — | 173,59 USD | -1,1% | -7% / +10% | 22% | -5% | 47 | 165,88 |
-| Invesco `IVZ` | — | 26,94 USD | +2,5% | -13% / +19% | 38% | -19% | 41 | 24,85 |
-| Jack Henry & Associates `JKHY` | — | 148,45 USD | +2,4% | -13% / +19% | 38% | -22% | 32 | 131,61 |
-| KKR & Co. `KKR` | — | 85,97 USD | +1,1% | -13% / +19% | 38% | -36% | 36 | 78,70 |
-| KeyCorp `KEY` | — | 17,41 USD | +0,4% | -10% / +14% | 28% | -26% | 24 | 16,19 |
-| Loews Corporation `L` | — | 102,23 USD | +0,2% | -6% / +8% | 17% | -14% | 25 | 98,22 |
-| M&T Bank `MTB` | — | 185,01 USD | +0,4% | -8% / +12% | 24% | -26% | 21 | 173,39 |
-| MSCI `MSCI` | — | 632,35 USD | +0,7% | -9% / +13% | 28% | -6% | 47 | 597,83 |
-| Marsh McLennan `MRSH` | — | 206,74 USD | +0,4% | -7% / +10% | 21% | -5% | 48 | 195,73 |
-| Mastercard `MA` | — | 642,64 USD | +0,4% | -7% / +10% | 22% | -5% | 44 | 612,79 |
-| MetLife `MET` | — | 85,99 USD | +0,8% | -11% / +15% | 31% | -16% | 24 | 79,54 |
-| Moody's Corporation `MCO` | — | 464,01 USD | +1,9% | -10% / +14% | 28% | -13% | 40 | 433,12 |
-| Morgan Stanley `MS` | — | 161,36 USD | +2,0% | -10% / +15% | 31% | -29% | 35 | 150,88 |
-| Nasdaq, Inc. `NDAQ` | — | 109,27 USD | +0,5% | -9% / +12% | 25% | -6% | 51 | 102,67 |
-| Northern Trust `NTRS` | — | 150,89 USD | +0,8% | -10% / +14% | 29% | -20% | 30 | 140,75 |
-| PNC Financial Services `PNC` | — | 191,48 USD | +0,6% | -8% / +12% | 24% | -25% | 22 | 178,43 |
-| PayPal `PYPL` | — | 53,67 USD | +1,2% | -12% / +18% | 36% | -13% | 39 | 49,30 |
-| Principal Financial Group `PFG` | — | 92,41 USD | -0,9% | -14% / +21% | 42% | -21% | 30 | 82,58 |
-| Progressive Corporation `PGR` | — | 223,17 USD | +1,3% | -8% / +11% | 23% | -7% | 43 | 210,88 |
-| Prudential Financial `PRU` | — | 104,07 USD | +0,6% | -10% / +15% | 30% | -17% | 25 | 96,69 |
-| Raymond James Financial `RJF` | — | 147,33 USD | +0,0% | -8% / +12% | 25% | -18% | 28 | 137,35 |
-| Regions Financial Corporation `RF` | — | 23,53 USD | +0,8% | -9% / +13% | 26% | -26% | 22 | 21,91 |
-| Robinhood Markets `HOOD` | — | 64,60 USD | +1,1% | -22% / +37% | 69% | -48% | 37 | 54,92 |
-| Rocket Companies `RKT` | — | 15,52 USD | +1,0% | -17% / +27% | 53% | -34% | 59 | 13,83 |
-| S&P Global `SPGI` | — | 448,22 USD | +2,0% | -9% / +12% | 26% | -12% | 45 | 421,27 |
-| State Street Corporation `STT` | — | 150,67 USD | +1,0% | -9% / +13% | 26% | -22% | 32 | 139,14 |
-| Synchrony Financial `SYF` | — | 60,06 USD | +1,2% | -10% / +15% | 31% | -31% | 22 | 55,30 |
-| T. Rowe Price `TROW` | — | 92,10 USD | -0,2% | -10% / +14% | 29% | -22% | 30 | 85,25 |
-| Travelers Companies (The) `TRV` | — | 371,97 USD | -0,2% | -8% / +11% | 23% | -9% | 32 | 352,64 |
-| Truist Financial `TFC` | — | 40,81 USD | +1,3% | -9% / +13% | 27% | -24% | 25 | 37,75 |
-| U.S. Bancorp `USB` | — | 50,74 USD | +0,5% | -9% / +12% | 26% | -22% | 23 | 47,33 |
-| W. R. Berkley Corporation `WRB` | — | 71,65 USD | -1,5% | -7% / +10% | 21% | -8% | 34 | 67,97 |
-| Wells Fargo `WFC` | — | 74,24 USD | +1,4% | -9% / +13% | 26% | -21% | 29 | 69,29 |
-| Willis Towers Watson `WTW` | — | 342,00 USD | +1,8% | -9% / +12% | 25% | -5% | 50 | 319,35 |
+| Aflac `AFL` | — | 113,31 USD | +0,8% | -8% / +11% | 23% | -12% | 29 | 106,20 |
+| Allstate `ALL` | — | 251,97 USD | +2,9% | -9% / +12% | 26% | -8% | 43 | 235,69 |
+| American Express `AXP` | — | 298,12 USD | +3,1% | -9% / +13% | 27% | -22% | 41 | 280,00 |
+| American International Group `AIG` | — | 73,76 USD | +0,6% | -8% / +11% | 24% | -13% | 35 | 69,78 |
+| Ameriprise Financial `AMP` | — | 464,43 USD | +2,0% | -9% / +12% | 25% | -18% | 35 | 435,62 |
+| Aon plc `AON` | — | 316,49 USD | +1,0% | -8% / +12% | 25% | -17% | 39 | 299,20 |
+| Apollo Global Management `APO` | — | 113,34 USD | +6,6% | -14% / +21% | 42% | -24% | 46 | 102,56 |
+| Arch Capital Group `ACGL` | — | 99,71 USD | +0,7% | -7% / +10% | 22% | -10% | 34 | 94,25 |
+| Ares Management `ARES` | — | 125,67 USD | +2,7% | -13% / +20% | 40% | -25% | 46 | 114,59 |
+| Arthur J. Gallagher & Co. `AJG` | — | 275,30 USD | +0,1% | -9% / +13% | 26% | -6% | 46 | 258,02 |
+| Assurant `AIZ` | — | 296,31 USD | -0,0% | -7% / +10% | 21% | -9% | 35 | 280,56 |
+| BNY Mellon `BNY` | — | 139,32 USD | +2,9% | -9% / +12% | 26% | -15% | 43 | 130,07 |
+| Bank of America `BAC` | — | 46,11 USD | +3,0% | -8% / +12% | 25% | -28% | 41 | 43,42 |
+| Berkshire Hathaway `BRK-B` | — | 566,62 USD | +1,5% | -6% / +8% | 16% | -4% | 50 | 545,01 |
+| BlackRock `BLK` | — | 1.093,04 USD | +1,0% | -9% / +13% | 27% | -10% | 42 | 1.028,77 |
+| Blackstone Inc. `BX` | — | 111,69 USD | +3,0% | -12% / +19% | 37% | -29% | 42 | 102,24 |
+| Block, Inc. `XYZ` | — | 73,54 USD | +1,1% | -16% / +24% | 48% | -17% | 43 | 66,00 |
+| Brown & Brown `BRO` | — | 71,37 USD | -0,3% | -10% / +14% | 29% | -11% | 43 | 66,44 |
+| CME Group `CME` | — | 306,66 USD | -0,1% | -7% / +9% | 20% | -5% | 44 | 293,67 |
+| Capital One `COF` | — | 169,27 USD | +3,5% | -10% / +14% | 29% | -33% | 33 | 157,64 |
+| Cboe Global Markets `CBOE` | — | 364,22 USD | +0,2% | -10% / +14% | 30% | -6% | 51 | 338,61 |
+| Charles Schwab Corporation `SCHW` | — | 91,96 USD | +2,7% | -9% / +13% | 26% | -19% | 50 | 85,97 |
+| Chubb Limited `CB` | — | 352,82 USD | +1,2% | -7% / +9% | 19% | -7% | 38 | 336,90 |
+| Cincinnati Financial `CINF` | — | 175,12 USD | +1,5% | -7% / +10% | 22% | -9% | 36 | 165,91 |
+| Citigroup `C` | — | 108,27 USD | +2,7% | -10% / +14% | 29% | -25% | 37 | 100,81 |
+| Citizens Financial Group `CFG` | — | 54,52 USD | +2,1% | -10% / +14% | 29% | -26% | 32 | 50,68 |
+| Coinbase `COIN` | — | 92,87 USD | +7,3% | -25% / +44% | 81% | -64% | 38 | 74,56 |
+| Corpay `CPAY` | — | 462,51 USD | +2,8% | -11% / +16% | 32% | -1% | 59 | 429,12 |
+| Erie Indemnity `ERIE` | — | 252,87 USD | +1,2% | -11% / +15% | 32% | -11% | 37 | 232,81 |
+| Everest Group `EG` | — | 386,66 USD | +0,5% | -8% / +11% | 24% | -11% | 32 | 364,99 |
+| FactSet `FDS` | — | 295,31 USD | -2,4% | -13% / +19% | 38% | -14% | 39 | 262,45 |
+| Fidelity National Information Services `FIS` | — | 23,98 USD | +4,3% | -16% / +25% | 49% | -63% | 38 | 21,56 |
+| Fifth Third Bancorp `FITB` | — | 45,97 USD | +2,1% | -9% / +13% | 26% | -22% | 31 | 42,87 |
+| Fiserv `FISV` | — | 48,84 USD | +3,6% | -16% / +25% | 49% | -30% | 37 | 43,02 |
+| Franklin Resources `BEN` | — | 31,26 USD | +1,7% | -12% / +17% | 34% | -14% | 40 | 28,87 |
+| Global Payments `GPN` | — | 85,68 USD | +0,8% | -15% / +22% | 44% | -15% | 40 | 78,35 |
+| Globe Life `GL` | — | 139,28 USD | -1,1% | -14% / +21% | 41% | -25% | 23 | 128,81 |
+| Goldman Sachs `GS` | — | 814,51 USD | +2,7% | -11% / +17% | 34% | -29% | 47 | 758,63 |
+| Hartford (The) `HIG` | — | 123,97 USD | +0,8% | -7% / +10% | 21% | -14% | 29 | 117,55 |
+| Huntington Bancshares `HBAN` | — | 13,07 USD | +1,8% | -11% / +16% | 32% | -30% | 32 | 11,97 |
+| Interactive Brokers `IBKR` | — | 80,27 USD | +5,4% | -15% / +22% | 44% | -18% | 55 | 72,84 |
+| Intercontinental Exchange `ICE` | — | 173,97 USD | +0,2% | -7% / +10% | 21% | -5% | 48 | 166,21 |
+| Invesco `IVZ` | — | 27,53 USD | +2,2% | -13% / +19% | 38% | -17% | 46 | 25,49 |
+| Jack Henry & Associates `JKHY` | — | 149,49 USD | +0,7% | -12% / +19% | 37% | -21% | 34 | 132,19 |
+| KKR & Co. `KKR` | — | 89,44 USD | +4,0% | -13% / +20% | 39% | -34% | 45 | 81,90 |
+| KeyCorp `KEY` | — | 17,80 USD | +2,2% | -10% / +14% | 28% | -24% | 31 | 16,56 |
+| Loews Corporation `L` | — | 102,53 USD | +0,3% | -6% / +8% | 16% | -14% | 27 | 98,53 |
+| M&T Bank `MTB` | — | 187,96 USD | +1,6% | -8% / +12% | 24% | -25% | 27 | 176,04 |
+| MSCI `MSCI` | — | 630,51 USD | -0,3% | -9% / +13% | 27% | -6% | 46 | 595,90 |
+| Marsh McLennan `MRSH` | — | 205,65 USD | -0,5% | -7% / +10% | 21% | -6% | 46 | 194,55 |
+| Mastercard `MA` | — | 645,77 USD | +0,5% | -7% / +10% | 21% | -5% | 46 | 615,85 |
+| MetLife `MET` | — | 88,86 USD | +3,3% | -11% / +16% | 32% | -14% | 34 | 82,21 |
+| Moody's Corporation `MCO` | — | 465,82 USD | +0,4% | -9% / +13% | 28% | -13% | 41 | 434,87 |
+| Morgan Stanley `MS` | — | 167,80 USD | +4,0% | -11% / +16% | 32% | -26% | 46 | 156,94 |
+| Nasdaq, Inc. `NDAQ` | — | 110,45 USD | +1,1% | -9% / +12% | 25% | -5% | 54 | 103,85 |
+| Northern Trust `NTRS` | — | 154,21 USD | +2,2% | -10% / +14% | 29% | -19% | 37 | 143,80 |
+| PNC Financial Services `PNC` | — | 196,01 USD | +2,4% | -8% / +12% | 25% | -23% | 31 | 182,87 |
+| PayPal `PYPL` | — | 54,24 USD | +1,1% | -12% / +18% | 36% | -13% | 41 | 50,03 |
+| Principal Financial Group `PFG` | — | 94,64 USD | +2,4% | -14% / +21% | 41% | -20% | 35 | 84,52 |
+| Progressive Corporation `PGR` | — | 225,81 USD | +1,2% | -8% / +11% | 23% | -6% | 47 | 213,12 |
+| Prudential Financial `PRU` | — | 106,56 USD | +2,4% | -10% / +15% | 31% | -15% | 33 | 99,10 |
+| Raymond James Financial `RJF` | — | 149,87 USD | +1,7% | -8% / +12% | 25% | -17% | 35 | 139,83 |
+| Regions Financial Corporation `RF` | — | 23,92 USD | +1,7% | -9% / +13% | 26% | -25% | 28 | 22,29 |
+| Robinhood Markets `HOOD` | — | 72,43 USD | +12,1% | -24% / +41% | 75% | -42% | 49 | 61,98 |
+| Rocket Companies `RKT` | — | 15,19 USD | -2,1% | -17% / +27% | 53% | -35% | 55 | 13,47 |
+| S&P Global `SPGI` | — | 453,98 USD | +1,3% | -9% / +12% | 26% | -11% | 48 | 426,77 |
+| State Street Corporation `STT` | — | 154,72 USD | +2,7% | -9% / +13% | 27% | -20% | 40 | 143,04 |
+| Synchrony Financial `SYF` | — | 61,82 USD | +2,9% | -11% / +16% | 32% | -29% | 32 | 56,93 |
+| T. Rowe Price `TROW` | — | 93,82 USD | +1,9% | -10% / +14% | 29% | -21% | 35 | 87,16 |
+| Travelers Companies (The) `TRV` | — | 377,51 USD | +1,5% | -8% / +11% | 23% | -7% | 38 | 357,42 |
+| Truist Financial `TFC` | — | 41,88 USD | +2,6% | -9% / +13% | 28% | -22% | 33 | 38,62 |
+| U.S. Bancorp `USB` | — | 51,83 USD | +2,1% | -9% / +12% | 26% | -20% | 31 | 48,39 |
+| W. R. Berkley Corporation `WRB` | — | 71,68 USD | +0,0% | -7% / +10% | 21% | -8% | 35 | 67,95 |
+| Wells Fargo `WFC` | — | 76,95 USD | +3,6% | -9% / +13% | 28% | -18% | 42 | 71,80 |
+| Willis Towers Watson `WTW` | — | 342,20 USD | +0,1% | -9% / +12% | 25% | -5% | 50 | 320,88 |
 
 </details>
 
@@ -441,36 +443,36 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
-| Alexandria Real Estate Equities `ARE` | — | 38,45 USD | -2,3% | -14% / +21% | 42% | -33% | 40 | 34,01 |
-| American Tower `AMT` | — | 195,61 USD | +2,1% | -9% / +13% | 26% | +0% | 64 | 185,85 |
-| BXP, Inc. `BXP` | — | 61,19 USD | -1,8% | -10% / +14% | 29% | -15% | 43 | 57,48 |
-| CBRE Group `CBRE` | — | 131,24 USD | +0,9% | -11% / +16% | 33% | -24% | 45 | 121,85 |
-| Camden Property Trust `CPT` | — | 96,78 USD | -0,7% | -7% / +9% | 19% | -16% | 48 | 92,71 |
-| CoStar Group `CSGP` | — | 29,84 USD | -0,8% | -16% / +25% | 48% | -56% | 42 | 26,25 |
-| Crown Castle `CCI` | — | 87,78 USD | +2,2% | -10% / +15% | 31% | -4% | 61 | 82,30 |
-| Digital Realty `DLR` | — | 167,77 USD | +1,8% | -11% / +16% | 33% | -16% | 49 | 155,94 |
-| Equinix `EQIX` | — | 1.034,40 USD | +1,4% | -10% / +15% | 31% | -6% | 56 | 965,98 |
-| Essex Property Trust `ESS` | — | 271,04 USD | -0,5% | -7% / +10% | 20% | -8% | 47 | 259,51 |
-| Extra Space Storage `EXR` | — | 155,11 USD | +1,6% | -7% / +10% | 22% | -3% | 50 | 147,95 |
-| Federal Realty Investment Trust `FRT` | — | 107,76 USD | -0,5% | -6% / +8% | 18% | -14% | 34 | 103,93 |
-| Healthpeak Properties `DOC` | — | 19,77 USD | -0,7% | -8% / +12% | 24% | -12% | 46 | 18,67 |
-| Host Hotels & Resorts `HST` | — | 23,67 USD | -1,5% | -9% / +12% | 25% | -9% | 34 | 22,34 |
-| Invitation Homes `INVH` | — | 27,10 USD | -0,5% | -7% / +9% | 19% | -10% | 48 | 26,01 |
-| Iron Mountain `IRM` | — | 109,66 USD | +3,9% | -13% / +19% | 37% | -16% | 56 | 102,25 |
-| Kimco Realty `KIM` | — | 24,33 USD | -0,5% | -7% / +9% | 19% | -6% | 39 | 23,32 |
-| Mid-America Apartment Communities `MAA` | — | 117,28 USD | +0,5% | -7% / +9% | 19% | -15% | 52 | 112,53 |
-| Prologis `PLD` | — | 125,66 USD | -1,2% | -7% / +10% | 22% | -15% | 48 | 120,00 |
-| Public Storage `PSA` | — | 323,04 USD | +1,6% | -7% / +10% | 21% | -5% | 47 | 307,71 |
-| Realty Income `O` | — | 57,98 USD | -0,9% | -6% / +8% | 16% | -11% | 45 | 55,88 |
-| Regency Centers `REG` | — | 72,71 USD | -0,2% | -6% / +8% | 18% | -10% | 43 | 69,47 |
-| SBA Communications `SBAC` | — | 184,03 USD | +1,4% | -11% / +16% | 32% | -16% | 55 | 171,10 |
-| Simon Property Group `SPG` | — | 218,79 USD | -0,6% | -7% / +10% | 21% | -6% | 39 | 208,96 |
-| UDR, Inc. `UDR` | — | 37,06 USD | +0,4% | -6% / +9% | 19% | -8% | 60 | 35,59 |
-| Ventas `VTR` | — | 88,31 USD | +0,5% | -7% / +10% | 21% | -12% | 50 | 83,58 |
-| Vici Properties `VICI` | — | 23,28 USD | -2,5% | -7% / +9% | 19% | -18% | 40 | 22,16 |
-| Vivmark Residential `VMRK` | — | 66,01 USD | -0,4% | -6% / +9% | 19% | -5% | 58 | 63,23 |
-| Welltower `WELL` | — | 253,16 USD | +0,7% | -7% / +10% | 20% | -1% | 59 | 240,36 |
-| Weyerhaeuser `WY` | — | 19,28 USD | -2,1% | -10% / +14% | 29% | -26% | 40 | 17,83 |
+| Alexandria Real Estate Equities `ARE` | — | 38,49 USD | +0,1% | -14% / +21% | 41% | -33% | 40 | 33,92 |
+| American Tower `AMT` | — | 196,13 USD | +0,3% | -9% / +12% | 26% | +0% | 65 | 186,28 |
+| BXP, Inc. `BXP` | — | 62,83 USD | +2,7% | -10% / +14% | 29% | -13% | 50 | 58,74 |
+| CBRE Group `CBRE` | — | 134,50 USD | +2,5% | -11% / +16% | 33% | -22% | 51 | 124,71 |
+| Camden Property Trust `CPT` | — | 97,54 USD | +0,8% | -7% / +9% | 19% | -15% | 52 | 93,35 |
+| CoStar Group `CSGP` | — | 30,42 USD | +1,9% | -16% / +24% | 48% | -55% | 44 | 26,81 |
+| Crown Castle `CCI` | — | 88,11 USD | +0,4% | -10% / +15% | 30% | -3% | 62 | 82,56 |
+| Digital Realty `DLR` | — | 172,14 USD | +2,6% | -11% / +16% | 33% | -14% | 54 | 160,10 |
+| Equinix `EQIX` | — | 1.049,55 USD | +1,5% | -10% / +15% | 30% | -5% | 59 | 979,23 |
+| Essex Property Trust `ESS` | — | 270,56 USD | -0,2% | -7% / +9% | 20% | -8% | 46 | 259,34 |
+| Extra Space Storage `EXR` | — | 155,23 USD | +0,1% | -7% / +10% | 22% | -3% | 51 | 147,60 |
+| Federal Realty Investment Trust `FRT` | — | 108,92 USD | +1,1% | -6% / +8% | 18% | -13% | 41 | 104,87 |
+| Healthpeak Properties `DOC` | — | 19,92 USD | +0,8% | -8% / +12% | 24% | -11% | 49 | 18,80 |
+| Host Hotels & Resorts `HST` | — | 24,01 USD | +1,4% | -9% / +12% | 25% | -8% | 39 | 22,67 |
+| Invitation Homes `INVH` | — | 27,13 USD | +0,1% | -6% / +9% | 19% | -10% | 48 | 26,00 |
+| Iron Mountain `IRM` | — | 111,31 USD | +1,5% | -12% / +18% | 37% | -15% | 59 | 103,81 |
+| Kimco Realty `KIM` | — | 24,52 USD | +0,8% | -7% / +9% | 19% | -5% | 43 | 23,47 |
+| Mid-America Apartment Communities `MAA` | — | 117,86 USD | +0,5% | -7% / +9% | 19% | -15% | 54 | 113,00 |
+| Prologis `PLD` | — | 129,06 USD | +2,7% | -8% / +11% | 23% | -13% | 59 | 122,83 |
+| Public Storage `PSA` | — | 323,30 USD | +0,1% | -7% / +10% | 21% | -5% | 47 | 307,62 |
+| Realty Income `O` | — | 58,62 USD | +1,1% | -6% / +8% | 16% | -10% | 50 | 56,44 |
+| Regency Centers `REG` | — | 73,01 USD | +0,4% | -6% / +8% | 18% | -10% | 45 | 69,70 |
+| SBA Communications `SBAC` | — | 184,00 USD | -0,0% | -11% / +15% | 31% | -16% | 55 | 171,20 |
+| Simon Property Group `SPG` | — | 221,94 USD | +1,4% | -7% / +10% | 21% | -5% | 45 | 211,39 |
+| UDR, Inc. `UDR` | — | 37,20 USD | +0,4% | -6% / +9% | 19% | -8% | 62 | 35,68 |
+| Ventas `VTR` | — | 89,64 USD | +1,5% | -7% / +10% | 21% | -10% | 56 | 84,70 |
+| Vici Properties `VICI` | — | 23,60 USD | +1,4% | -7% / +9% | 19% | -17% | 46 | 22,41 |
+| Vivmark Residential `VMRK` | — | 66,26 USD | +0,4% | -6% / +9% | 18% | -4% | 60 | 63,39 |
+| Welltower `WELL` | — | 254,45 USD | +0,5% | -7% / +10% | 20% | -0% | 61 | 241,57 |
+| Weyerhaeuser `WY` | — | 19,13 USD | -0,8% | -10% / +14% | 28% | -27% | 39 | 17,68 |
 
 </details>
 
@@ -478,84 +480,84 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
-| 3M `MMM` | — | 178,65 USD | +0,2% | -10% / +15% | 30% | -8% | 41 | 168,54 |
-| A. O. Smith `AOS` | — | 59,71 USD | -2,0% | -10% / +14% | 28% | -24% | 34 | 55,57 |
-| Allegion `ALLE` | — | 179,61 USD | +0,5% | -9% / +13% | 26% | -7% | 42 | 169,70 |
-| Ametek `AME` | — | 230,85 USD | +2,8% | -10% / +15% | 30% | -10% | 47 | 215,87 |
-| Automatic Data Processing `ADP` | — | 304,89 USD | +1,4% | -8% / +11% | 22% | -5% | 47 | 288,90 |
-| Axon Enterprise `AXON` | — | 391,28 USD | -0,2% | -19% / +31% | 59% | -39% | 57 | 342,84 |
-| Bloom Energy `BE` | — | 192,02 USD | +7,8% | -33% / +65% | 110% | -44% | 50 | 149,47 |
-| Boeing `BA` | — | 150,52 USD | +0,2% | -12% / +18% | 36% | -40% | 30 | 138,36 |
-| Broadridge Financial Solutions `BR` | — | 191,15 USD | +0,5% | -9% / +13% | 27% | -14% | 56 | 177,44 |
-| C.H. Robinson `CHRW` | — | 138,22 USD | +1,4% | -13% / +20% | 39% | -33% | 46 | 124,47 |
-| CSX Corporation `CSX` | — | 46,82 USD | -0,4% | -8% / +12% | 24% | -12% | 31 | 44,15 |
-| Carrier Global `CARR` | — | 49,09 USD | -0,4% | -12% / +17% | 35% | -35% | 36 | 44,91 |
-| Caterpillar Inc. `CAT` | — | 544,63 USD | +3,0% | -15% / +22% | 44% | -49% | 41 | 493,89 |
-| Cintas `CTAS` | — | 217,59 USD | +0,5% | -8% / +11% | 22% | -5% | 45 | 205,38 |
-| Comfort Systems USA `FIX` | — | 1.152,99 USD | +4,4% | -21% / +35% | 66% | -44% | 49 | 1.025,06 |
-| Copart `CPRT` | — | 32,84 USD | +0,3% | -12% / +18% | 36% | -21% | 61 | 29,80 |
-| Cummins `CMI` | — | 424,02 USD | +0,1% | -12% / +17% | 35% | -41% | 41 | 390,65 |
-| Deere & Company `DE` | — | 604,01 USD | -1,3% | -11% / +15% | 31% | -15% | 36 | 558,13 |
-| Delta Air Lines `DAL` | — | 79,40 USD | -1,2% | -15% / +22% | 44% | -15% | 44 | 72,25 |
-| Dover Corporation `DOV` | — | 192,07 USD | +1,8% | -10% / +14% | 29% | -17% | 38 | 179,04 |
-| DuPont `DD` | — | 148,95 USD | +0,1% | -11% / +16% | 33% | -7% | 46 | 138,53 |
-| Eaton Corporation `ETN` | — | 315,24 USD | +2,9% | -16% / +24% | 48% | -31% | 41 | 284,49 |
-| Emcor `EME` | — | 653,24 USD | +2,4% | -15% / +23% | 45% | -31% | 49 | 597,39 |
-| Emerson Electric `EMR` | — | 156,92 USD | +4,4% | -12% / +18% | 36% | -8% | 46 | 144,90 |
-| Equifax `EFX` | — | 167,43 USD | +0,6% | -12% / +18% | 36% | -25% | 38 | 152,12 |
-| Expeditors International `EXPD` | — | 196,49 USD | +1,5% | -9% / +12% | 25% | -6% | 46 | 185,37 |
-| Fastenal `FAST` | — | 51,24 USD | -0,2% | -8% / +12% | 24% | -8% | 42 | 48,50 |
-| FedEx `FDX` | — | 292,20 USD | +0,9% | -10% / +14% | 30% | -14% | 35 | 272,70 |
-| Ferguson Enterprises `FERG` | — | 235,57 USD | -0,7% | -12% / +18% | 36% | -11% | 40 | 217,64 |
-| Fortive `FTV` | — | 62,76 USD | +1,5% | -9% / +13% | 26% | -8% | 40 | 59,15 |
-| GE Aerospace `GE` | — | 320,20 USD | -2,7% | -12% / +17% | 35% | -16% | 45 | 297,54 |
-| GE Vernova `GEV` | — | 767,07 USD | +8,6% | -21% / +34% | 64% | -35% | 50 | 665,68 |
-| Generac `GNRC` | — | 218,45 USD | +6,5% | -19% / +32% | 60% | -26% | 55 | 191,64 |
-| General Dynamics `GD` | — | 358,98 USD | -1,3% | -7% / +10% | 21% | -9% | 44 | 342,51 |
-| Honeywell Technologies `HON` | — | 215,94 USD | -0,6% | -9% / +13% | 27% | -16% | 40 | 201,15 |
-| Howmet Aerospace `HWM` | — | 234,94 USD | -0,1% | -13% / +20% | 40% | -20% | 58 | 217,55 |
-| Hubbell Incorporated `HUBB` | — | 420,43 USD | +2,1% | -12% / +18% | 37% | -24% | 45 | 389,06 |
-| Huntington Ingalls Industries `HII` | — | 293,11 USD | -1,6% | -12% / +18% | 36% | -35% | 44 | 274,95 |
-| IDEX Corporation `IEX` | — | 224,90 USD | +1,0% | -9% / +13% | 27% | -6% | 44 | 212,79 |
-| Illinois Tool Works `ITW` | — | 267,56 USD | +0,3% | -7% / +10% | 21% | -9% | 35 | 253,33 |
-| Ingersoll Rand `IR` | — | 82,51 USD | +2,1% | -12% / +17% | 35% | -16% | 46 | 75,84 |
-| J.B. Hunt `JBHT` | — | 210,90 USD | -0,1% | -11% / +16% | 33% | -29% | 33 | 193,40 |
-| Jacobs Solutions `J` | — | 142,22 USD | -0,2% | -11% / +15% | 31% | -11% | 38 | 132,85 |
-| Johnson Controls `JCI` | — | 136,80 USD | +3,5% | -12% / +19% | 37% | -14% | 47 | 126,15 |
-| L3Harris `LHX` | — | 256,42 USD | -2,2% | -9% / +12% | 25% | -31% | 43 | 243,59 |
-| Leidos `LDOS` | — | 133,41 USD | -1,1% | -11% / +16% | 33% | -32% | 48 | 122,40 |
-| Lennox International `LII` | — | 342,81 USD | -2,5% | -12% / +19% | 37% | -40% | 44 | 310,56 |
-| Masco `MAS` | — | 77,12 USD | -0,0% | -11% / +16% | 32% | -12% | 33 | 71,25 |
-| Nordson Corporation `NDSN` | — | 325,60 USD | +2,0% | -10% / +14% | 29% | -4% | 50 | 303,08 |
-| Norfolk Southern `NSC` | — | 308,96 USD | -1,3% | -8% / +11% | 24% | -12% | 34 | 293,51 |
-| Old Dominion `ODFL` | — | 162,42 USD | -0,6% | -12% / +18% | 36% | -34% | 36 | 147,76 |
-| Otis Worldwide `OTIS` | — | 68,66 USD | -0,4% | -9% / +12% | 26% | -25% | 28 | 64,26 |
-| Paccar `PCAR` | — | 103,07 USD | -0,4% | -10% / +14% | 29% | -25% | 40 | 95,16 |
-| Parker Hannifin `PH` | — | 912,28 USD | +0,2% | -11% / +15% | 31% | -15% | 45 | 855,41 |
-| Paychex `PAYX` | — | 107,13 USD | +0,7% | -9% / +13% | 27% | -15% | 35 | 100,16 |
-| Pentair `PNR` | — | 64,78 USD | -0,8% | -11% / +16% | 32% | -39% | 39 | 60,13 |
-| Quanta Services `PWR` | — | 606,01 USD | +4,2% | -18% / +30% | 57% | -23% | 49 | 530,00 |
-| Republic Services `RSG` | — | 241,58 USD | +0,4% | -6% / +8% | 18% | -5% | 42 | 230,87 |
-| Rockwell Automation `ROK` | — | 380,33 USD | +2,6% | -13% / +20% | 40% | -23% | 43 | 353,42 |
-| Rollins, Inc. `ROL` | — | 36,20 USD | -0,9% | -9% / +13% | 27% | -44% | 44 | 33,44 |
-| Snap-on `SNA` | — | 335,16 USD | +0,3% | -7% / +10% | 21% | -19% | 29 | 317,98 |
-| Southwest Airlines `LUV` | — | 41,23 USD | -2,6% | -15% / +22% | 44% | -24% | 40 | 36,66 |
-| Stanley Black & Decker `SWK` | — | 96,64 USD | +1,3% | -14% / +20% | 41% | -18% | 35 | 87,48 |
-| Textron `TXT` | — | 76,49 USD | -2,6% | -10% / +14% | 28% | -24% | 34 | 71,41 |
-| Trane Technologies `TT` | — | 389,86 USD | +0,1% | -11% / +16% | 32% | -22% | 39 | 361,10 |
-| TransDigm Group `TDG` | — | 1.236,03 USD | -1,1% | -10% / +14% | 29% | -15% | 55 | 1.157,46 |
-| Uber `UBER` | — | 58,30 USD | +1,2% | -12% / +17% | 34% | -33% | 27 | 53,48 |
-| Union Pacific Corporation `UNP` | — | 275,75 USD | -1,4% | -8% / +11% | 22% | -10% | 32 | 261,72 |
-| United Airlines Holdings `UAL` | — | 104,75 USD | -3,0% | -18% / +30% | 57% | -23% | 47 | 93,26 |
-| United Parcel Service `UPS` | — | 107,69 USD | +0,5% | -10% / +14% | 29% | -10% | 43 | 100,90 |
-| United Rentals `URI` | — | 1.035,36 USD | +0,9% | -16% / +26% | 50% | -13% | 44 | 917,07 |
-| Veralto `VLTO` | — | 114,60 USD | +0,9% | -8% / +11% | 22% | -5% | 46 | 108,88 |
-| Verisk Analytics `VRSK` | — | 206,86 USD | -0,2% | -10% / +15% | 30% | -7% | 54 | 191,02 |
-| Vertiv `VRT` | — | 181,13 USD | +7,7% | -25% / +44% | 80% | -52% | 47 | 152,20 |
-| W. W. Grainger `GWW` | — | 1.393,54 USD | +0,0% | -8% / +11% | 24% | -7% | 42 | 1.320,86 |
-| Wabtec `WAB` | — | 277,84 USD | +0,6% | -10% / +15% | 30% | -9% | 42 | 259,09 |
-| Waste Management `WM` | — | 234,32 USD | -0,8% | -6% / +9% | 18% | -5% | 41 | 224,68 |
-| Xylem Inc. `XYL` | — | 90,79 USD | -1,7% | -10% / +15% | 30% | -37% | 33 | 84,92 |
+| 3M `MMM` | — | 181,65 USD | +1,7% | -10% / +15% | 30% | -6% | 46 | 171,18 |
+| A. O. Smith `AOS` | — | 60,52 USD | +1,4% | -10% / +14% | 28% | -23% | 38 | 56,18 |
+| Allegion `ALLE` | — | 180,08 USD | +0,3% | -9% / +12% | 26% | -6% | 42 | 170,00 |
+| Ametek `AME` | — | 236,65 USD | +2,5% | -10% / +15% | 30% | -8% | 52 | 221,56 |
+| Automatic Data Processing `ADP` | — | 306,51 USD | +0,5% | -8% / +10% | 22% | -4% | 49 | 289,81 |
+| Axon Enterprise `AXON` | — | 414,61 USD | +6,0% | -19% / +32% | 60% | -36% | 64 | 365,32 |
+| Bloom Energy `BE` | — | 212,21 USD | +10,5% | -33% / +66% | 112% | -39% | 56 | 167,21 |
+| Boeing `BA` | — | 152,20 USD | +1,1% | -12% / +18% | 36% | -40% | 33 | 139,99 |
+| Broadridge Financial Solutions `BR` | — | 190,98 USD | -0,1% | -9% / +13% | 27% | -14% | 56 | 177,36 |
+| C.H. Robinson `CHRW` | — | 145,69 USD | +5,4% | -14% / +21% | 41% | -30% | 56 | 131,02 |
+| CSX Corporation `CSX` | — | 47,20 USD | +0,8% | -8% / +11% | 24% | -11% | 34 | 44,43 |
+| Carrier Global `CARR` | — | 49,14 USD | +0,1% | -12% / +17% | 35% | -35% | 36 | 44,66 |
+| Caterpillar Inc. `CAT` | — | 569,64 USD | +4,6% | -15% / +23% | 45% | -46% | 48 | 518,12 |
+| Cintas `CTAS` | — | 225,39 USD | +3,6% | -8% / +11% | 24% | -1% | 56 | 212,52 |
+| Comfort Systems USA `FIX` | — | 1.209,93 USD | +4,9% | -21% / +35% | 66% | -41% | 54 | 1.078,23 |
+| Copart `CPRT` | — | 32,57 USD | -0,8% | -12% / +17% | 35% | -22% | 59 | 29,45 |
+| Cummins `CMI` | — | 435,25 USD | +2,6% | -12% / +17% | 35% | -40% | 47 | 401,64 |
+| Deere & Company `DE` | — | 613,52 USD | +1,6% | -10% / +15% | 31% | -13% | 40 | 569,67 |
+| Delta Air Lines `DAL` | — | 80,11 USD | +0,9% | -14% / +22% | 43% | -14% | 45 | 73,13 |
+| Dover Corporation `DOV` | — | 195,98 USD | +2,0% | -10% / +14% | 29% | -15% | 43 | 182,84 |
+| DuPont `DD` | — | 152,11 USD | +2,1% | -11% / +16% | 33% | -5% | 51 | 141,71 |
+| Eaton Corporation `ETN` | — | 331,68 USD | +5,2% | -16% / +25% | 49% | -28% | 48 | 299,33 |
+| Emcor `EME` | — | 681,35 USD | +4,3% | -15% / +23% | 45% | -28% | 56 | 624,85 |
+| Emerson Electric `EMR` | — | 159,30 USD | +1,5% | -12% / +17% | 35% | -6% | 49 | 147,54 |
+| Equifax `EFX` | — | 166,37 USD | -0,6% | -12% / +18% | 35% | -26% | 37 | 150,93 |
+| Expeditors International `EXPD` | — | 199,37 USD | +1,5% | -9% / +12% | 25% | -4% | 51 | 187,93 |
+| Fastenal `FAST` | — | 51,84 USD | +1,2% | -8% / +12% | 24% | -7% | 46 | 49,07 |
+| FedEx `FDX` | — | 299,65 USD | +2,5% | -10% / +15% | 30% | -11% | 43 | 279,11 |
+| Ferguson Enterprises `FERG` | — | 239,01 USD | +1,5% | -12% / +18% | 36% | -10% | 43 | 221,03 |
+| Fortive `FTV` | — | 63,63 USD | +1,4% | -9% / +13% | 26% | -7% | 44 | 60,04 |
+| GE Aerospace `GE` | — | 331,85 USD | +3,6% | -12% / +18% | 35% | -13% | 51 | 308,32 |
+| GE Vernova `GEV` | — | 805,20 USD | +5,0% | -21% / +34% | 64% | -31% | 55 | 699,93 |
+| Generac `GNRC` | — | 227,57 USD | +4,2% | -19% / +32% | 60% | -23% | 59 | 201,72 |
+| General Dynamics `GD` | — | 359,28 USD | +0,1% | -7% / +10% | 21% | -9% | 45 | 342,67 |
+| Honeywell Technologies `HON` | — | 221,11 USD | +2,4% | -9% / +13% | 28% | -14% | 46 | 205,76 |
+| Howmet Aerospace `HWM` | — | 240,92 USD | +2,5% | -13% / +20% | 40% | -18% | 62 | 223,50 |
+| Hubbell Incorporated `HUBB` | — | 428,01 USD | +1,8% | -12% / +18% | 37% | -23% | 48 | 396,59 |
+| Huntington Ingalls Industries `HII` | — | 297,17 USD | +1,4% | -12% / +18% | 36% | -34% | 48 | 278,85 |
+| IDEX Corporation `IEX` | — | 227,03 USD | +0,9% | -9% / +13% | 27% | -5% | 46 | 214,94 |
+| Illinois Tool Works `ITW` | — | 271,24 USD | +1,4% | -7% / +10% | 21% | -8% | 41 | 256,63 |
+| Ingersoll Rand `IR` | — | 82,73 USD | +0,3% | -11% / +17% | 34% | -16% | 47 | 76,28 |
+| J.B. Hunt `JBHT` | — | 219,34 USD | +4,0% | -12% / +17% | 34% | -26% | 44 | 201,01 |
+| Jacobs Solutions `J` | — | 144,41 USD | +1,5% | -10% / +15% | 31% | -10% | 42 | 135,14 |
+| Johnson Controls `JCI` | — | 140,51 USD | +2,7% | -12% / +18% | 37% | -12% | 52 | 129,57 |
+| L3Harris `LHX` | — | 257,97 USD | +0,6% | -9% / +12% | 25% | -31% | 45 | 245,08 |
+| Leidos `LDOS` | — | 134,74 USD | +1,0% | -11% / +16% | 32% | -31% | 50 | 123,61 |
+| Lennox International `LII` | — | 343,69 USD | +0,3% | -12% / +18% | 37% | -40% | 44 | 309,80 |
+| Masco `MAS` | — | 77,10 USD | -0,0% | -11% / +16% | 32% | -12% | 33 | 71,22 |
+| Nordson Corporation `NDSN` | — | 318,60 USD | -2,1% | -10% / +14% | 29% | -6% | 46 | 294,90 |
+| Norfolk Southern `NSC` | — | 313,83 USD | +1,6% | -8% / +11% | 24% | -11% | 40 | 298,07 |
+| Old Dominion `ODFL` | — | 167,68 USD | +3,2% | -12% / +18% | 36% | -32% | 44 | 152,69 |
+| Otis Worldwide `OTIS` | — | 68,31 USD | -0,5% | -9% / +12% | 25% | -26% | 27 | 63,85 |
+| Paccar `PCAR` | — | 103,26 USD | +0,2% | -10% / +14% | 28% | -25% | 40 | 95,48 |
+| Parker Hannifin `PH` | — | 928,69 USD | +1,8% | -10% / +15% | 31% | -13% | 49 | 871,79 |
+| Paychex `PAYX` | — | 107,84 USD | +0,7% | -9% / +13% | 26% | -14% | 38 | 100,59 |
+| Pentair `PNR` | — | 65,39 USD | +0,9% | -11% / +16% | 32% | -39% | 42 | 60,66 |
+| Quanta Services `PWR` | — | 652,51 USD | +7,7% | -19% / +31% | 59% | -17% | 57 | 571,07 |
+| Republic Services `RSG` | — | 240,87 USD | -0,3% | -6% / +8% | 17% | -6% | 41 | 230,65 |
+| Rockwell Automation `ROK` | — | 389,72 USD | +2,5% | -13% / +20% | 40% | -21% | 48 | 362,77 |
+| Rollins, Inc. `ROL` | — | 36,52 USD | +0,9% | -9% / +13% | 27% | -43% | 46 | 33,70 |
+| Snap-on `SNA` | — | 339,24 USD | +1,2% | -7% / +10% | 21% | -18% | 35 | 321,62 |
+| Southwest Airlines `LUV` | — | 41,12 USD | -0,3% | -14% / +22% | 44% | -24% | 40 | 36,68 |
+| Stanley Black & Decker `SWK` | — | 97,67 USD | +1,1% | -13% / +20% | 40% | -17% | 37 | 88,58 |
+| Textron `TXT` | — | 77,91 USD | +1,9% | -10% / +14% | 28% | -23% | 39 | 72,84 |
+| Trane Technologies `TT` | — | 389,80 USD | -0,0% | -11% / +16% | 32% | -22% | 39 | 360,39 |
+| TransDigm Group `TDG` | — | 1.251,89 USD | +1,3% | -10% / +14% | 29% | -14% | 58 | 1.174,30 |
+| Uber `UBER` | — | 58,93 USD | +1,1% | -11% / +17% | 34% | -33% | 30 | 54,09 |
+| Union Pacific Corporation `UNP` | — | 278,78 USD | +1,1% | -8% / +11% | 22% | -9% | 37 | 264,49 |
+| United Airlines Holdings `UAL` | — | 105,20 USD | +0,4% | -18% / +29% | 56% | -23% | 48 | 94,06 |
+| United Parcel Service `UPS` | — | 109,16 USD | +1,4% | -10% / +14% | 29% | -8% | 47 | 102,14 |
+| United Rentals `URI` | — | 1.071,95 USD | +3,5% | -16% / +25% | 50% | -10% | 49 | 952,50 |
+| Veralto `VLTO` | — | 115,14 USD | +0,5% | -8% / +10% | 22% | -4% | 48 | 109,30 |
+| Verisk Analytics `VRSK` | — | 204,88 USD | -1,0% | -10% / +15% | 30% | -8% | 52 | 189,60 |
+| Vertiv `VRT` | — | 190,33 USD | +5,1% | -25% / +44% | 80% | -49% | 51 | 160,39 |
+| W. W. Grainger `GWW` | — | 1.401,25 USD | +0,5% | -8% / +11% | 23% | -7% | 44 | 1.327,59 |
+| Wabtec `WAB` | — | 282,92 USD | +1,8% | -10% / +15% | 30% | -7% | 46 | 264,77 |
+| Waste Management `WM` | — | 235,20 USD | +0,4% | -6% / +9% | 18% | -5% | 43 | 225,36 |
+| Xylem Inc. `XYL` | — | 94,69 USD | +4,3% | -11% / +16% | 32% | -34% | 45 | 88,11 |
 
 </details>
 
@@ -563,30 +565,30 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
-| Air Products `APD` | — | 281,89 USD | -0,5% | -9% / +13% | 26% | -13% | 29 | 265,00 |
-| Albemarle Corporation `ALB` | — | 78,25 USD | +1,9% | -16% / +26% | 50% | -63% | 36 | 70,74 |
-| Amcor `AMCR` | — | 40,09 USD | -1,2% | -10% / +14% | 29% | -17% | 30 | 37,54 |
-| Avery Dennison `AVY` | — | 171,48 USD | -0,8% | -8% / +11% | 23% | -11% | 32 | 162,48 |
-| Ball Corporation `BALL` | — | 62,73 USD | +0,4% | -9% / +13% | 26% | -8% | 40 | 59,13 |
-| CF Industries `CF` | — | 105,42 USD | -0,6% | -12% / +18% | 37% | -24% | 30 | 96,30 |
-| CRH plc `CRH` | — | 84,31 USD | -0,3% | -13% / +19% | 38% | -35% | 37 | 76,31 |
-| Dow Inc. `DOW` | — | 25,03 USD | -0,2% | -13% / +19% | 37% | -38% | 23 | 22,84 |
-| Ecolab `ECL` | — | 296,92 USD | +0,9% | -7% / +10% | 22% | -5% | 44 | 281,40 |
-| Freeport-McMoRan `FCX` | — | 48,11 USD | +0,7% | -16% / +25% | 50% | -40% | 35 | 43,55 |
-| International Flavors & Fragrances `IFF` | — | 77,98 USD | -1,7% | -10% / +14% | 29% | -18% | 34 | 73,12 |
-| International Paper `IP` | — | 29,16 USD | -1,9% | -15% / +22% | 44% | -38% | 39 | 25,21 |
-| Linde plc `LIN` | — | 487,91 USD | +0,0% | -7% / +9% | 19% | -10% | 33 | 464,56 |
-| LyondellBasell `LYB` | — | 44,88 USD | -3,3% | -13% / +20% | 40% | -44% | 19 | 40,32 |
-| Martin Marietta Materials `MLM` | — | 540,96 USD | -1,0% | -10% / +15% | 30% | -23% | 52 | 502,66 |
-| Mosaic Company (The) `MOS` | — | 20,88 USD | +0,2% | -15% / +23% | 45% | -31% | 52 | 18,90 |
-| Newmont `NEM` | — | 102,86 USD | -0,2% | -16% / +24% | 47% | -24% | 42 | 93,27 |
-| Nucor `NUE` | — | 243,66 USD | +1,1% | -13% / +19% | 38% | -12% | 42 | 222,06 |
-| PPG Industries `PPG` | — | 113,20 USD | -0,8% | -10% / +14% | 29% | -12% | 36 | 104,79 |
-| Packaging Corporation of America `PKG` | — | 232,37 USD | -0,5% | -8% / +12% | 24% | -10% | 36 | 218,69 |
-| Sherwin-Williams `SHW` | — | 334,95 USD | -0,1% | -10% / +14% | 29% | -9% | 40 | 312,81 |
-| Smurfit Westrock `SW` | — | 37,46 USD | -0,4% | -15% / +22% | 44% | -25% | 38 | 33,34 |
-| Steel Dynamics `STLD` | — | 209,19 USD | +1,8% | -13% / +19% | 39% | -26% | 40 | 189,77 |
-| Vulcan Materials Company `VMC` | — | 278,46 USD | +0,7% | -10% / +15% | 31% | -15% | 48 | 258,19 |
+| Air Products `APD` | — | 288,83 USD | +2,5% | -9% / +13% | 27% | -11% | 37 | 271,44 |
+| Albemarle Corporation `ALB` | — | 82,16 USD | +5,0% | -17% / +26% | 51% | -62% | 46 | 74,47 |
+| Amcor `AMCR` | — | 40,48 USD | +1,0% | -10% / +14% | 28% | -16% | 33 | 37,93 |
+| Avery Dennison `AVY` | — | 172,52 USD | +0,6% | -8% / +11% | 23% | -11% | 34 | 163,28 |
+| Ball Corporation `BALL` | — | 61,98 USD | -1,2% | -9% / +13% | 26% | -9% | 37 | 58,32 |
+| CF Industries `CF` | — | 107,07 USD | +1,6% | -12% / +18% | 37% | -23% | 34 | 98,03 |
+| CRH plc `CRH` | — | 85,26 USD | +1,1% | -13% / +19% | 38% | -34% | 39 | 77,25 |
+| Dow Inc. `DOW` | — | 25,75 USD | +2,9% | -13% / +19% | 38% | -36% | 31 | 23,52 |
+| Ecolab `ECL` | — | 298,80 USD | +0,6% | -7% / +10% | 21% | -5% | 46 | 282,57 |
+| Freeport-McMoRan `FCX` | — | 50,49 USD | +5,0% | -17% / +26% | 51% | -37% | 42 | 45,91 |
+| International Flavors & Fragrances `IFF` | — | 79,23 USD | +1,6% | -10% / +14% | 29% | -16% | 39 | 74,49 |
+| International Paper `IP` | — | 29,35 USD | +0,7% | -14% / +22% | 44% | -37% | 40 | 25,64 |
+| Linde plc `LIN` | — | 492,24 USD | +0,9% | -7% / +9% | 19% | -9% | 37 | 469,42 |
+| LyondellBasell `LYB` | — | 46,50 USD | +3,6% | -13% / +20% | 40% | -42% | 27 | 41,77 |
+| Martin Marietta Materials `MLM` | — | 537,23 USD | -0,7% | -10% / +14% | 29% | -24% | 50 | 498,21 |
+| Mosaic Company (The) `MOS` | — | 20,62 USD | -1,2% | -15% / +22% | 44% | -32% | 50 | 18,66 |
+| Newmont `NEM` | — | 104,71 USD | +1,8% | -15% / +24% | 47% | -22% | 45 | 95,72 |
+| Nucor `NUE` | — | 253,73 USD | +4,1% | -13% / +19% | 39% | -9% | 49 | 231,99 |
+| PPG Industries `PPG` | — | 113,99 USD | +0,7% | -10% / +14% | 29% | -11% | 38 | 105,91 |
+| Packaging Corporation of America `PKG` | — | 230,88 USD | -0,6% | -8% / +12% | 24% | -11% | 35 | 217,74 |
+| Sherwin-Williams `SHW` | — | 336,50 USD | +0,5% | -10% / +14% | 28% | -9% | 42 | 313,91 |
+| Smurfit Westrock `SW` | — | 37,58 USD | +0,3% | -14% / +22% | 43% | -25% | 38 | 33,66 |
+| Steel Dynamics `STLD` | — | 204,81 USD | -2,1% | -13% / +19% | 39% | -27% | 38 | 184,72 |
+| Vulcan Materials Company `VMC` | — | 277,35 USD | -0,4% | -10% / +15% | 30% | -15% | 47 | 257,30 |
 
 </details>
 
@@ -594,62 +596,62 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
-| AbbVie `ABBV` | — | 284,50 USD | +1,4% | -8% / +11% | 23% | -5% | 46 | 269,07 |
-| Abbott Laboratories `ABT` | — | 104,79 USD | +1,3% | -9% / +12% | 26% | -16% | 49 | 97,90 |
-| Agilent Technologies `A` | — | 183,41 USD | +4,5% | -11% / +15% | 31% | -1% | 57 | 172,99 |
-| Align Technology `ALGN` | — | 142,41 USD | +1,1% | -14% / +22% | 43% | -28% | 34 | 130,93 |
-| Amgen `AMGN` | — | 466,91 USD | +0,6% | -9% / +13% | 28% | -4% | 51 | 439,05 |
-| Baxter International `BAX` | — | 25,51 USD | -0,4% | -12% / +18% | 36% | -10% | 47 | 23,49 |
-| Becton Dickinson `BDX` | — | 207,59 USD | +1,8% | -9% / +12% | 26% | -6% | 47 | 194,80 |
-| Biogen `BIIB` | — | 298,86 USD | +1,5% | -15% / +24% | 47% | -3% | 65 | 267,93 |
-| Boston Scientific `BSX` | — | 45,71 USD | +0,1% | -10% / +15% | 31% | -54% | 58 | 42,23 |
-| Bristol Myers Squibb `BMY` | — | 53,46 USD | -0,1% | -12% / +18% | 37% | -21% | 28 | 48,55 |
-| CVS Health `CVS` | — | 76,74 USD | -1,5% | -12% / +18% | 36% | -30% | 33 | 71,08 |
-| Cardinal Health `CAH` | — | 264,09 USD | +0,1% | -8% / +12% | 24% | -7% | 44 | 250,17 |
-| Cencora `COR` | — | 349,42 USD | -1,0% | -8% / +12% | 24% | -6% | 49 | 329,75 |
-| Centene Corporation `CNC` | — | 59,46 USD | +1,0% | -16% / +24% | 48% | -22% | 37 | 53,11 |
-| Charles River Laboratories `CRL` | — | 338,76 USD | +5,5% | -16% / +25% | 49% | -10% | 51 | 303,66 |
-| Cigna `CI` | — | 247,40 USD | -0,9% | -9% / +13% | 27% | -21% | 25 | 232,31 |
-| Cooper Companies (The) `COO` | — | 58,86 USD | +1,1% | -11% / +17% | 34% | -30% | 45 | 53,69 |
-| DaVita `DVA` | — | 155,45 USD | -1,3% | -12% / +18% | 36% | -35% | 35 | 145,01 |
-| Danaher Corporation `DHR` | — | 231,24 USD | +4,2% | -10% / +14% | 30% | -4% | 54 | 217,18 |
-| Dexcom `DXCM` | — | 77,87 USD | +1,5% | -19% / +30% | 57% | -16% | 46 | 68,88 |
-| Edwards Lifesciences `EW` | — | 106,69 USD | +2,0% | -10% / +14% | 28% | -1% | 60 | 100,97 |
-| Elevance Health `ELV` | — | 357,59 USD | +0,4% | -11% / +17% | 34% | -20% | 32 | 329,19 |
-| GE HealthCare `GEHC` | — | 77,18 USD | +1,7% | -11% / +16% | 32% | -12% | 42 | 72,11 |
-| Gilead Sciences `GILD` | — | 155,24 USD | +0,5% | -10% / +14% | 28% | -12% | 32 | 145,08 |
-| HCA Healthcare `HCA` | — | 478,97 USD | +1,8% | -11% / +16% | 32% | -12% | 51 | 443,23 |
-| Henry Schein `HSIC` | — | 84,08 USD | +0,6% | -9% / +13% | 28% | -7% | 46 | 78,86 |
-| Humana `HUM` | — | 425,89 USD | +2,1% | -15% / +23% | 45% | -8% | 54 | 385,13 |
-| IQVIA `IQV` | — | 267,56 USD | +4,5% | -11% / +16% | 33% | -4% | 57 | 246,85 |
-| Idexx Laboratories `IDXX` | — | 699,07 USD | +1,2% | -12% / +18% | 37% | -4% | 54 | 658,36 |
-| Illumina, Inc. `ILMN` | — | 224,83 USD | +6,7% | -18% / +29% | 55% | -23% | 56 | 199,10 |
-| Incyte `INCY` | — | 116,28 USD | -1,0% | -12% / +18% | 37% | -11% | 46 | 106,10 |
-| Insulet Corporation `PODD` | — | 138,91 USD | -1,6% | -13% / +19% | 39% | -54% | 50 | 126,72 |
-| Intuitive Surgical `ISRG` | — | 407,17 USD | +1,3% | -12% / +17% | 35% | -31% | 44 | 376,06 |
-| Labcorp `LH` | — | 379,70 USD | +1,5% | -8% / +11% | 23% | -2% | 59 | 361,80 |
-| McKesson `MCK` | — | 1.036,58 USD | -0,7% | -9% / +12% | 25% | -6% | 44 | 986,29 |
-| Medtronic `MDT` | — | 94,45 USD | +0,2% | -9% / +12% | 25% | -10% | 48 | 88,50 |
-| Merck & Co. `MRK` | — | 134,27 USD | -1,2% | -9% / +13% | 27% | -13% | 36 | 126,44 |
-| Mettler Toledo `MTD` | — | 1.662,90 USD | +3,9% | -11% / +15% | 31% | -6% | 47 | 1.567,19 |
-| Moderna `MRNA` | — | 220,83 USD | +1,0% | -26% / +47% | 85% | -18% | 45 | 180,28 |
-| Pfizer `PFE` | — | 25,50 USD | -4,1% | -10% / +14% | 28% | -16% | 25 | 23,80 |
-| Quest Diagnostics `DGX` | — | 268,56 USD | +2,2% | -7% / +10% | 21% | -1% | 60 | 254,59 |
-| Regeneron Pharmaceuticals `REGN` | — | 1.022,52 USD | +1,2% | -11% / +17% | 34% | -4% | 60 | 957,70 |
-| ResMed `RMD` | — | 237,42 USD | +0,0% | -10% / +14% | 30% | -13% | 50 | 221,96 |
-| Revvity `RVTY` | — | 156,16 USD | +6,3% | -13% / +19% | 39% | -6% | 55 | 144,49 |
-| Solventum `SOLV` | — | 86,86 USD | +0,4% | -10% / +14% | 29% | -6% | 52 | 81,66 |
-| Steris `STE` | — | 249,87 USD | +0,8% | -8% / +12% | 24% | -6% | 48 | 236,75 |
-| Stryker Corporation `SYK` | — | 291,20 USD | -0,8% | -10% / +15% | 30% | -24% | 37 | 269,33 |
-| Thermo Fisher Scientific `TMO` | — | 698,45 USD | +5,4% | -11% / +15% | 32% | -3% | 54 | 649,74 |
-| Universal Health Services `UHS` | — | 182,75 USD | +1,0% | -12% / +17% | 35% | -22% | 51 | 169,38 |
-| Veeva Systems `VEEV` | — | 266,35 USD | +1,3% | -11% / +16% | 33% | -18% | 40 | 241,30 |
-| Vertex Pharmaceuticals `VRTX` | — | 516,94 USD | -0,6% | -11% / +16% | 33% | -8% | 43 | 472,37 |
-| Viatris `VTRS` | — | 19,29 USD | +1,5% | -11% / +16% | 32% | -8% | 46 | 17,73 |
-| Waters Corporation `WAT` | — | 480,32 USD | +4,3% | -12% / +17% | 34% | -1% | 58 | 449,11 |
-| West Pharmaceutical Services `WST` | — | 381,56 USD | +3,8% | -13% / +19% | 39% | -9% | 52 | 352,08 |
-| Zimmer Biomet `ZBH` | — | 104,15 USD | -0,5% | -11% / +16% | 32% | -6% | 48 | 97,36 |
-| Zoetis `ZTS` | — | 76,37 USD | -1,6% | -12% / +17% | 35% | -41% | 39 | 70,15 |
+| AbbVie `ABBV` | — | 284,88 USD | +0,1% | -8% / +11% | 23% | -5% | 46 | 269,32 |
+| Abbott Laboratories `ABT` | — | 103,69 USD | -1,1% | -9% / +12% | 25% | -17% | 46 | 96,67 |
+| Agilent Technologies `A` | — | 185,19 USD | +1,0% | -11% / +15% | 31% | +0% | 59 | 174,51 |
+| Align Technology `ALGN` | — | 142,10 USD | -0,2% | -14% / +21% | 43% | -28% | 34 | 130,49 |
+| Amgen `AMGN` | — | 471,95 USD | +1,1% | -9% / +13% | 28% | -3% | 54 | 443,52 |
+| Baxter International `BAX` | — | 25,50 USD | -0,0% | -12% / +18% | 36% | -10% | 47 | 23,52 |
+| Becton Dickinson `BDX` | — | 207,30 USD | -0,1% | -9% / +12% | 25% | -6% | 47 | 194,52 |
+| Biogen `BIIB` | — | 296,52 USD | -0,8% | -15% / +23% | 46% | -4% | 63 | 265,19 |
+| Boston Scientific `BSX` | — | 45,34 USD | -0,8% | -10% / +15% | 30% | -54% | 56 | 41,80 |
+| Bristol Myers Squibb `BMY` | — | 53,93 USD | +0,9% | -12% / +18% | 36% | -20% | 30 | 48,94 |
+| CVS Health `CVS` | — | 78,27 USD | +2,0% | -12% / +18% | 36% | -28% | 38 | 72,62 |
+| Cardinal Health `CAH` | — | 264,35 USD | +0,1% | -8% / +12% | 24% | -7% | 45 | 250,10 |
+| Cencora `COR` | — | 349,36 USD | -0,0% | -8% / +12% | 24% | -6% | 49 | 329,47 |
+| Centene Corporation `CNC` | — | 62,23 USD | +4,7% | -16% / +25% | 49% | -18% | 45 | 55,51 |
+| Charles River Laboratories `CRL` | — | 341,09 USD | +0,7% | -16% / +25% | 49% | -9% | 52 | 306,04 |
+| Cigna `CI` | — | 253,76 USD | +2,6% | -9% / +14% | 28% | -19% | 34 | 237,94 |
+| Cooper Companies (The) `COO` | — | 57,89 USD | -1,7% | -11% / +17% | 34% | -31% | 42 | 52,72 |
+| DaVita `DVA` | — | 162,87 USD | +4,8% | -13% / +19% | 38% | -32% | 47 | 151,43 |
+| Danaher Corporation `DHR` | — | 234,16 USD | +1,3% | -10% / +14% | 29% | -3% | 57 | 219,92 |
+| Dexcom `DXCM` | — | 79,50 USD | +2,1% | -18% / +29% | 56% | -14% | 50 | 70,42 |
+| Edwards Lifesciences `EW` | — | 106,30 USD | -0,4% | -10% / +14% | 28% | -1% | 58 | 100,67 |
+| Elevance Health `ELV` | — | 366,95 USD | +2,6% | -11% / +17% | 34% | -17% | 39 | 337,54 |
+| GE HealthCare `GEHC` | — | 76,73 USD | -0,6% | -11% / +15% | 32% | -13% | 40 | 71,75 |
+| Gilead Sciences `GILD` | — | 154,56 USD | -0,4% | -9% / +14% | 28% | -13% | 32 | 144,64 |
+| HCA Healthcare `HCA` | — | 483,70 USD | +1,0% | -11% / +16% | 32% | -11% | 54 | 449,12 |
+| Henry Schein `HSIC` | — | 84,25 USD | +0,2% | -9% / +13% | 27% | -7% | 46 | 79,01 |
+| Humana `HUM` | — | 429,11 USD | +0,8% | -15% / +23% | 45% | -7% | 55 | 387,42 |
+| IQVIA `IQV` | — | 268,89 USD | +0,5% | -11% / +16% | 33% | -4% | 59 | 248,25 |
+| Idexx Laboratories `IDXX` | — | 706,90 USD | +1,1% | -12% / +18% | 37% | -2% | 57 | 664,82 |
+| Illumina, Inc. `ILMN` | — | 231,32 USD | +2,9% | -18% / +28% | 55% | -21% | 59 | 204,29 |
+| Incyte `INCY` | — | 118,36 USD | +1,8% | -12% / +18% | 36% | -9% | 50 | 107,95 |
+| Insulet Corporation `PODD` | — | 143,25 USD | +3,1% | -13% / +20% | 39% | -52% | 55 | 130,98 |
+| Intuitive Surgical `ISRG` | — | 410,22 USD | +0,8% | -12% / +17% | 34% | -31% | 46 | 378,56 |
+| Labcorp `LH` | — | 381,89 USD | +0,6% | -8% / +11% | 22% | -1% | 61 | 363,87 |
+| McKesson `MCK` | — | 1.030,89 USD | -0,5% | -9% / +12% | 25% | -7% | 42 | 978,79 |
+| Medtronic `MDT` | — | 93,39 USD | -1,1% | -8% / +12% | 25% | -11% | 45 | 87,62 |
+| Merck & Co. `MRK` | — | 137,89 USD | +2,7% | -9% / +13% | 27% | -11% | 45 | 129,41 |
+| Mettler Toledo `MTD` | — | 1.660,55 USD | -0,1% | -11% / +15% | 31% | -6% | 47 | 1.563,77 |
+| Moderna `MRNA` | — | 242,05 USD | +9,6% | -27% / +49% | 88% | -10% | 54 | 192,92 |
+| Pfizer `PFE` | — | 26,01 USD | +2,0% | -10% / +14% | 28% | -14% | 32 | 24,25 |
+| Quest Diagnostics `DGX` | — | 271,33 USD | +1,0% | -7% / +10% | 21% | -0% | 63 | 257,27 |
+| Regeneron Pharmaceuticals `REGN` | — | 1.023,72 USD | +0,1% | -11% / +16% | 33% | -3% | 61 | 958,08 |
+| ResMed `RMD` | — | 237,10 USD | -0,1% | -10% / +14% | 29% | -13% | 49 | 221,74 |
+| Revvity `RVTY` | — | 157,59 USD | +0,9% | -13% / +19% | 38% | -5% | 57 | 145,64 |
+| Solventum `SOLV` | — | 86,62 USD | -0,3% | -10% / +14% | 29% | -6% | 51 | 81,45 |
+| Steris `STE` | — | 247,18 USD | -1,1% | -8% / +12% | 24% | -7% | 44 | 233,94 |
+| Stryker Corporation `SYK` | — | 290,88 USD | -0,1% | -10% / +14% | 30% | -24% | 37 | 269,30 |
+| Thermo Fisher Scientific `TMO` | — | 712,05 USD | +1,9% | -11% / +15% | 31% | -1% | 57 | 663,25 |
+| Universal Health Services `UHS` | — | 182,51 USD | -0,1% | -12% / +17% | 35% | -22% | 51 | 169,19 |
+| Veeva Systems `VEEV` | — | 265,42 USD | -0,4% | -11% / +16% | 33% | -18% | 39 | 240,36 |
+| Vertex Pharmaceuticals `VRTX` | — | 528,35 USD | +2,2% | -11% / +16% | 33% | -6% | 48 | 491,64 |
+| Viatris `VTRS` | — | 19,60 USD | +1,6% | -11% / +16% | 32% | -6% | 50 | 18,03 |
+| Waters Corporation `WAT` | — | 484,42 USD | +0,9% | -11% / +17% | 34% | -0% | 59 | 453,11 |
+| West Pharmaceutical Services `WST` | — | 374,91 USD | -1,7% | -13% / +19% | 39% | -10% | 48 | 345,02 |
+| Zimmer Biomet `ZBH` | — | 104,14 USD | -0,0% | -11% / +15% | 31% | -6% | 48 | 97,21 |
+| Zoetis `ZTS` | — | 78,70 USD | +3,0% | -12% / +17% | 35% | -39% | 46 | 72,09 |
 
 </details>
 
@@ -657,76 +659,76 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
-| Accenture `ACN` | — | 220,90 USD | -3,0% | -14% / +22% | 43% | -21% | 39 | 193,10 |
-| Adobe Inc. `ADBE` | — | 201,28 USD | +1,6% | -13% / +19% | 38% | -44% | 33 | 179,99 |
-| Akamai Technologies `AKAM` | — | 110,35 USD | +1,3% | -18% / +28% | 54% | -32% | 64 | 96,70 |
-| Amphenol `APH` | — | 73,61 USD | +4,6% | -17% / +27% | 52% | -17% | 45 | 65,35 |
-| Analog Devices `ADI` | — | 339,24 USD | +5,0% | -20% / +33% | 62% | -23% | 46 | 302,85 |
-| Applied Materials `AMAT` | — | 304,90 USD | +5,1% | -22% / +38% | 71% | -58% | 42 | 259,27 |
-| Arista Networks `ANET` | — | 204,11 USD | +7,2% | -20% / +33% | 62% | -6% | 59 | 177,31 |
-| Autodesk `ADSK` | — | 216,81 USD | -0,0% | -12% / +18% | 36% | -28% | 31 | 193,37 |
-| CDW Corporation `CDW` | — | 173,81 USD | +2,0% | -15% / +23% | 46% | -6% | 53 | 155,97 |
-| Cadence Design Systems `CDNS` | — | 307,23 USD | +1,6% | -15% / +22% | 44% | -26% | 50 | 276,90 |
-| Ciena `CIEN` | — | 279,42 USD | +13,7% | -27% / +50% | 89% | -55% | 52 | 229,20 |
-| Cisco `CSCO` | — | 120,15 USD | +1,4% | -13% / +20% | 40% | -7% | 68 | 107,89 |
-| Cognizant `CTSH` | — | 57,70 USD | -2,5% | -12% / +17% | 35% | -32% | 36 | 52,12 |
-| Coherent Corp. `COHR` | — | 258,98 USD | +3,1% | -28% / +52% | 92% | -39% | 57 | 205,03 |
-| Corning Inc. `GLW` | — | 105,59 USD | +6,5% | -22% / +37% | 69% | -59% | 46 | 90,63 |
-| CrowdStrike `CRWD` | — | 235,13 USD | +1,5% | -20% / +34% | 64% | -16% | 49 | 193,87 |
-| Datadog `DDOG` | — | 186,30 USD | -0,4% | -22% / +36% | 68% | -36% | 50 | 153,82 |
-| Dell Technologies `DELL` | — | 322,70 USD | +8,2% | -27% / +49% | 88% | -45% | 45 | 262,12 |
-| Everpure `P` | — | 121,16 USD | +11,9% | -25% / +43% | 79% | -23% | 58 | 103,71 |
-| F5, Inc. `FFIV` | — | 436,95 USD | +6,4% | -19% / +31% | 59% | -9% | 70 | 372,84 |
-| Fair Isaac `FICO` | — | 658,01 USD | +7,9% | -17% / +27% | 53% | -63% | 46 | 590,29 |
-| First Solar `FSLR` | — | 140,54 USD | +1,7% | -17% / +28% | 53% | -56% | 37 | 124,73 |
-| Flex Ltd. `FLEX` | — | 81,51 USD | +9,2% | -25% / +43% | 79% | -50% | 56 | 68,60 |
-| Fortinet `FTNT` | — | 174,13 USD | +1,5% | -20% / +33% | 62% | -11% | 61 | 146,71 |
-| Gartner `IT` | — | 172,58 USD | +2,1% | -15% / +23% | 45% | -32% | 39 | 154,58 |
-| Gen Digital `GEN` | — | 30,37 USD | -0,9% | -12% / +18% | 37% | -7% | 50 | 27,67 |
-| GoDaddy `GDDY` | — | 101,61 USD | +1,2% | -13% / +20% | 39% | -20% | 46 | 90,56 |
-| HP Inc. `HPQ` | — | 28,36 USD | +3,7% | -16% / +24% | 47% | -19% | 44 | 24,62 |
-| Hewlett Packard Enterprise `HPE` | — | 44,36 USD | +4,0% | -23% / +40% | 74% | -39% | 46 | 38,06 |
-| IBM `IBM` | — | 267,77 USD | +0,8% | -13% / +20% | 40% | -18% | 57 | 241,45 |
-| Intel `INTC` | — | 53,65 USD | +4,5% | -26% / +47% | 84% | -62% | 41 | 45,16 |
-| Intuit `INTU` | — | 269,89 USD | -1,1% | -14% / +21% | 42% | -60% | 35 | 242,75 |
-| Jabil `JBL` | — | 287,42 USD | +21,0% | -23% / +39% | 72% | -25% | 65 | 255,11 |
-| KLA Corporation `KLAC` | — | 140,91 USD | +6,2% | -22% / +37% | 69% | -53% | 48 | 120,47 |
-| Keysight Technologies `KEYS` | — | 314,82 USD | +4,0% | -16% / +25% | 50% | -19% | 58 | 286,33 |
-| Lam Research `LRCX` | — | 184,87 USD | +7,9% | -23% / +40% | 74% | -57% | 43 | 155,49 |
-| Lumentum `LITE` | — | 630,44 USD | +7,7% | -29% / +54% | 95% | -44% | 54 | 526,93 |
-| Marvell Technology `MRVL` | — | 159,15 USD | +6,7% | -26% / +48% | 85% | -50% | 51 | 133,35 |
-| Microchip Technology `MCHP` | — | 59,30 USD | +4,5% | -21% / +34% | 65% | -41% | 46 | 51,44 |
-| Micron Technology `MU` | — | 801,79 USD | +7,9% | -27% / +51% | 90% | -34% | 56 | 659,40 |
-| Monolithic Power Systems `MPWR` | — | 1.382,66 USD | +8,0% | -25% / +44% | 80% | -18% | 54 | 1.172,20 |
-| Motorola Solutions `MSI` | — | 542,24 USD | +0,0% | -7% / +10% | 21% | -4% | 55 | 512,91 |
-| NXP Semiconductors `NXPI` | — | 252,66 USD | +4,5% | -18% / +28% | 55% | -23% | 50 | 220,31 |
-| NetApp `NTAP` | — | 177,62 USD | +4,7% | -17% / +28% | 54% | -26% | 51 | 154,74 |
-| ON Semiconductor `ON` | — | 64,65 USD | +6,7% | -21% / +36% | 67% | -52% | 48 | 55,70 |
-| Okta, Inc. `OKTA` | — | 209,54 USD | +1,5% | -22% / +38% | 70% | -10% | 53 | 165,59 |
-| Oracle Corporation `ORCL` | — | 112,42 USD | +3,8% | -21% / +35% | 66% | -54% | 53 | 97,12 |
-| PTC Inc. `PTC` | — | 196,49 USD | +0,1% | -10% / +15% | 30% | -0% | 63 | 194,82 |
-| Palantir Technologies `PLTR` | — | 182,96 USD | +2,8% | -19% / +31% | 59% | -12% | 56 | 163,35 |
-| Palo Alto Networks `PANW` | — | 455,27 USD | +3,6% | -19% / +31% | 59% | -3% | 64 | 383,52 |
-| Qualcomm `QCOM` | — | 157,21 USD | +7,7% | -19% / +30% | 58% | -36% | 47 | 138,57 |
-| Roper Technologies `ROP` | — | 445,35 USD | -0,3% | -9% / +13% | 26% | -10% | 36 | 415,26 |
-| Salesforce `CRM` | — | 156,77 USD | -2,7% | -14% / +21% | 42% | -41% | 21 | 137,15 |
-| Sandisk `SNDK` | — | 92,01 USD | +11,9% | -34% / +70% | 116% | -68% | 45 | 68,49 |
-| Seagate Technology `STX` | — | 567,56 USD | +11,1% | -25% / +45% | 81% | -48% | 53 | 467,85 |
-| ServiceNow `NOW` | — | 75,91 USD | -1,8% | -19% / +30% | 57% | -52% | 26 | 66,85 |
-| Skyworks Solutions `SWKS` | — | 78,92 USD | +3,3% | -17% / +27% | 52% | -14% | 48 | 68,01 |
-| Supermicro `SMCI` | — | 23,04 USD | +9,2% | -29% / +55% | 96% | -54% | 43 | 19,09 |
-| Synopsys `SNPS` | — | 451,12 USD | +0,9% | -17% / +28% | 54% | -16% | 54 | 402,76 |
-| TE Connectivity `TEL` | — | 204,17 USD | +1,5% | -12% / +18% | 36% | -17% | 45 | 187,55 |
-| Teledyne Technologies `TDY` | — | 644,15 USD | +0,4% | -10% / +14% | 30% | -7% | 49 | 604,03 |
-| Teradyne `TER` | — | 237,69 USD | +9,1% | -25% / +45% | 82% | -51% | 49 | 198,02 |
-| Texas Instruments `TXN` | — | 273,26 USD | +5,5% | -18% / +29% | 56% | -17% | 47 | 243,82 |
-| Trimble Inc. `TRMB` | — | 55,48 USD | +7,5% | -14% / +21% | 42% | -32% | 52 | 51,71 |
-| Twilio `TWLO` | — | 179,11 USD | +1,4% | -19% / +30% | 57% | -41% | 42 | 159,18 |
-| Tyler Technologies `TYL` | — | 402,98 USD | +1,2% | -10% / +15% | 30% | -13% | 45 | 372,95 |
-| Verisign `VRSN` | — | 327,73 USD | +1,1% | -8% / +12% | 24% | -3% | 57 | 304,90 |
-| Western Digital `WDC` | — | 347,80 USD | +11,1% | -25% / +45% | 82% | -53% | 58 | 290,56 |
-| Workday, Inc. `WDAY` | — | 160,31 USD | -0,6% | -13% / +19% | 38% | -27% | 31 | 143,46 |
-| Zebra Technologies `ZBRA` | — | 310,65 USD | +2,9% | -14% / +20% | 41% | -21% | 41 | 284,54 |
+| Accenture `ACN` | — | 213,98 USD | -3,1% | -14% / +22% | 43% | -24% | 36 | 184,07 |
+| Adobe Inc. `ADBE` | — | 202,45 USD | +0,6% | -13% / +19% | 38% | -43% | 35 | 181,10 |
+| Akamai Technologies `AKAM` | — | 112,42 USD | +1,9% | -17% / +28% | 53% | -30% | 66 | 98,43 |
+| Amphenol `APH` | — | 77,40 USD | +5,1% | -17% / +27% | 53% | -13% | 51 | 68,81 |
+| Analog Devices `ADI` | — | 362,86 USD | +7,0% | -20% / +34% | 64% | -18% | 52 | 325,00 |
+| Applied Materials `AMAT` | — | 326,57 USD | +7,1% | -23% / +39% | 72% | -55% | 48 | 280,01 |
+| Arista Networks `ANET` | — | 219,67 USD | +7,6% | -21% / +34% | 65% | +0% | 66 | 192,02 |
+| Autodesk `ADSK` | — | 218,53 USD | +0,8% | -12% / +18% | 36% | -27% | 33 | 195,79 |
+| CDW Corporation `CDW` | — | 180,30 USD | +3,7% | -15% / +24% | 46% | -2% | 58 | 162,19 |
+| Cadence Design Systems `CDNS` | — | 322,16 USD | +4,9% | -15% / +23% | 45% | -23% | 57 | 290,52 |
+| Ciena `CIEN` | — | 297,93 USD | +6,6% | -27% / +50% | 89% | -52% | 56 | 246,43 |
+| Cisco `CSCO` | — | 125,22 USD | +4,2% | -14% / +20% | 41% | -3% | 72 | 112,41 |
+| Cognizant `CTSH` | — | 58,14 USD | +0,8% | -11% / +17% | 34% | -31% | 38 | 52,45 |
+| Coherent Corp. `COHR` | — | 287,37 USD | +11,0% | -29% / +54% | 95% | -33% | 64 | 233,03 |
+| Corning Inc. `GLW` | — | 111,99 USD | +6,1% | -22% / +37% | 70% | -56% | 52 | 96,76 |
+| CrowdStrike `CRWD` | — | 241,10 USD | +2,5% | -20% / +33% | 63% | -14% | 52 | 200,53 |
+| Datadog `DDOG` | — | 201,23 USD | +8,0% | -22% / +38% | 70% | -31% | 56 | 167,21 |
+| Dell Technologies `DELL` | — | 349,76 USD | +8,4% | -27% / +50% | 89% | -40% | 51 | 287,67 |
+| Everpure `P` | — | 127,02 USD | +4,8% | -25% / +43% | 79% | -19% | 62 | 109,40 |
+| F5, Inc. `FFIV` | — | 441,85 USD | +1,1% | -19% / +30% | 57% | -8% | 71 | 377,11 |
+| Fair Isaac `FICO` | — | 633,13 USD | -3,8% | -17% / +27% | 53% | -64% | 40 | 562,18 |
+| First Solar `FSLR` | — | 148,21 USD | +5,5% | -18% / +28% | 55% | -53% | 46 | 131,75 |
+| Flex Ltd. `FLEX` | — | 87,20 USD | +7,0% | -25% / +44% | 79% | -46% | 60 | 73,88 |
+| Fortinet `FTNT` | — | 179,48 USD | +3,1% | -20% / +32% | 61% | -8% | 64 | 152,09 |
+| Gartner `IT` | — | 169,22 USD | -1,9% | -15% / +22% | 44% | -34% | 36 | 150,80 |
+| Gen Digital `GEN` | — | 30,85 USD | +1,6% | -12% / +18% | 37% | -6% | 53 | 27,99 |
+| GoDaddy `GDDY` | — | 98,83 USD | -2,7% | -13% / +20% | 40% | -22% | 42 | 87,97 |
+| HP Inc. `HPQ` | — | 28,98 USD | +2,2% | -15% / +24% | 47% | -18% | 47 | 25,53 |
+| Hewlett Packard Enterprise `HPE` | — | 47,15 USD | +6,3% | -23% / +40% | 74% | -36% | 52 | 40,65 |
+| IBM `IBM` | — | 270,82 USD | +1,1% | -13% / +20% | 39% | -17% | 59 | 243,97 |
+| Intel `INTC` | — | 58,59 USD | +9,2% | -26% / +48% | 86% | -58% | 48 | 49,87 |
+| Intuit `INTU` | — | 274,02 USD | +1,5% | -14% / +21% | 42% | -59% | 39 | 246,78 |
+| Jabil `JBL` | — | 308,00 USD | +7,2% | -23% / +39% | 73% | -20% | 70 | 273,16 |
+| KLA Corporation `KLAC` | — | 151,30 USD | +7,4% | -22% / +38% | 70% | -50% | 54 | 130,44 |
+| Keysight Technologies `KEYS` | — | 330,58 USD | +5,0% | -16% / +26% | 50% | -15% | 63 | 300,92 |
+| Lam Research `LRCX` | — | 199,65 USD | +8,0% | -24% / +41% | 76% | -54% | 49 | 169,62 |
+| Lumentum `LITE` | — | 699,42 USD | +10,9% | -29% / +56% | 97% | -38% | 61 | 590,41 |
+| Marvell Technology `MRVL` | — | 176,69 USD | +11,0% | -27% / +50% | 89% | -44% | 59 | 149,66 |
+| Microchip Technology `MCHP` | — | 63,60 USD | +7,2% | -21% / +35% | 66% | -37% | 53 | 55,58 |
+| Micron Technology `MU` | — | 859,81 USD | +7,2% | -28% / +51% | 90% | -29% | 60 | 713,49 |
+| Monolithic Power Systems `MPWR` | — | 1.539,97 USD | +11,4% | -26% / +47% | 84% | -9% | 61 | 1.316,99 |
+| Motorola Solutions `MSI` | — | 552,97 USD | +2,0% | -7% / +10% | 21% | -2% | 62 | 523,11 |
+| NXP Semiconductors `NXPI` | — | 272,76 USD | +8,0% | -19% / +30% | 58% | -17% | 58 | 238,94 |
+| NetApp `NTAP` | — | 190,74 USD | +7,4% | -18% / +29% | 56% | -20% | 58 | 166,58 |
+| ON Semiconductor `ON` | — | 70,80 USD | +9,5% | -22% / +38% | 70% | -47% | 56 | 61,49 |
+| Okta, Inc. `OKTA` | — | 212,77 USD | +1,5% | -22% / +37% | 69% | -8% | 54 | 169,37 |
+| Oracle Corporation `ORCL` | — | 120,01 USD | +6,8% | -21% / +35% | 67% | -51% | 59 | 103,82 |
+| PTC Inc. `PTC` | — | 196,69 USD | +0,1% | -10% / +15% | 30% | -0% | 64 | 195,12 |
+| Palantir Technologies `PLTR` | — | 194,80 USD | +6,5% | -20% / +32% | 61% | -7% | 63 | 174,59 |
+| Palo Alto Networks `PANW` | — | 465,99 USD | +2,4% | -19% / +30% | 58% | -1% | 66 | 396,66 |
+| Qualcomm `QCOM` | — | 168,01 USD | +6,9% | -19% / +31% | 59% | -32% | 54 | 149,46 |
+| Roper Technologies `ROP` | — | 445,42 USD | +0,0% | -9% / +12% | 25% | -10% | 36 | 415,11 |
+| Salesforce `CRM` | — | 159,24 USD | +1,6% | -14% / +21% | 42% | -40% | 25 | 139,62 |
+| Sandisk `SNDK` | — | 96,55 USD | +4,9% | -34% / +69% | 115% | -67% | 48 | 73,99 |
+| Seagate Technology `STX` | — | 630,78 USD | +11,1% | -26% / +47% | 85% | -42% | 60 | 525,76 |
+| ServiceNow `NOW` | — | 79,14 USD | +4,3% | -19% / +30% | 57% | -50% | 33 | 69,94 |
+| Skyworks Solutions `SWKS` | — | 78,69 USD | -0,3% | -17% / +26% | 51% | -14% | 48 | 68,38 |
+| Supermicro `SMCI` | — | 25,44 USD | +10,4% | -30% / +56% | 98% | -49% | 51 | 21,28 |
+| Synopsys `SNPS` | — | 474,32 USD | +5,1% | -18% / +28% | 54% | -11% | 60 | 424,56 |
+| TE Connectivity `TEL` | — | 209,45 USD | +2,6% | -12% / +18% | 36% | -14% | 50 | 193,01 |
+| Teledyne Technologies `TDY` | — | 658,51 USD | +2,2% | -10% / +14% | 30% | -5% | 54 | 618,81 |
+| Teradyne `TER` | — | 255,20 USD | +7,4% | -26% / +46% | 83% | -47% | 54 | 214,69 |
+| Texas Instruments `TXN` | — | 290,88 USD | +6,5% | -19% / +30% | 57% | -12% | 54 | 260,88 |
+| Trimble Inc. `TRMB` | — | 56,39 USD | +1,6% | -14% / +21% | 42% | -31% | 55 | 52,45 |
+| Twilio `TWLO` | — | 177,18 USD | -1,1% | -18% / +29% | 57% | -41% | 40 | 156,82 |
+| Tyler Technologies `TYL` | — | 400,01 USD | -0,7% | -10% / +15% | 30% | -14% | 43 | 369,59 |
+| Verisign `VRSN` | — | 323,93 USD | -1,2% | -8% / +12% | 24% | -4% | 53 | 301,04 |
+| Western Digital `WDC` | — | 380,03 USD | +9,3% | -26% / +47% | 84% | -49% | 64 | 320,00 |
+| Workday, Inc. `WDAY` | — | 162,49 USD | +1,4% | -13% / +19% | 38% | -26% | 35 | 145,50 |
+| Zebra Technologies `ZBRA` | — | 323,18 USD | +4,0% | -14% / +21% | 42% | -17% | 50 | 297,64 |
 
 </details>
 
@@ -734,36 +736,36 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
-| Alliant Energy `LNT` | — | 68,86 USD | -0,4% | -6% / +8% | 18% | -10% | 34 | 66,09 |
-| Ameren `AEE` | — | 104,82 USD | +0,4% | -6% / +9% | 19% | -10% | 31 | 99,73 |
-| American Electric Power `AEP` | — | 121,53 USD | +0,4% | -7% / +10% | 20% | -11% | 38 | 115,39 |
-| American Water Works `AWK` | — | 152,97 USD | -1,5% | -7% / +10% | 21% | -4% | 52 | 146,07 |
-| Atmos Energy `ATO` | — | 160,90 USD | -1,1% | -6% / +8% | 17% | -15% | 30 | 154,11 |
-| CMS Energy `CMS` | — | 67,89 USD | -0,9% | -6% / +8% | 17% | -13% | 38 | 65,15 |
-| CenterPoint Energy `CNP` | — | 38,74 USD | -1,0% | -7% / +10% | 21% | -13% | 36 | 36,81 |
-| Consolidated Edison `ED` | — | 113,53 USD | -0,9% | -6% / +8% | 18% | -7% | 36 | 108,81 |
-| Constellation Energy `CEG` | — | 252,00 USD | +4,0% | -18% / +29% | 56% | -31% | 51 | 224,70 |
-| DTE Energy `DTE` | — | 132,20 USD | -0,3% | -6% / +8% | 17% | -14% | 38 | 126,49 |
-| Dominion Energy `D` | — | 63,41 USD | +0,9% | -7% / +10% | 22% | -10% | 35 | 60,41 |
-| Duke Energy `DUK` | — | 123,92 USD | -1,2% | -6% / +8% | 16% | -6% | 33 | 119,46 |
-| Edison International `EIX` | — | 62,54 USD | -1,2% | -10% / +14% | 30% | -21% | 52 | 58,77 |
-| Entergy `ETR` | — | 101,07 USD | +1,1% | -8% / +11% | 23% | -13% | 35 | 95,51 |
-| Evergy `EVRG` | — | 80,64 USD | +0,1% | -6% / +8% | 17% | -9% | 27 | 76,82 |
-| Eversource Energy `ES` | — | 68,50 USD | +0,2% | -7% / +10% | 21% | -7% | 42 | 65,44 |
-| Exelon `EXC` | — | 42,79 USD | -0,0% | -6% / +9% | 18% | -12% | 30 | 41,00 |
-| FirstEnergy `FE` | — | 44,18 USD | +0,5% | -6% / +8% | 16% | -12% | 30 | 42,41 |
-| NRG Energy `NRG` | — | 103,80 USD | +2,8% | -18% / +29% | 55% | -43% | 58 | 92,84 |
-| NextEra Energy `NEE` | — | 80,09 USD | +1,1% | -8% / +12% | 24% | -16% | 36 | 76,04 |
-| NiSource `NI` | — | 41,70 USD | -0,3% | -7% / +9% | 20% | -14% | 28 | 39,65 |
-| PG&E Corporation `PCG` | — | 14,43 USD | -2,3% | -11% / +16% | 32% | -24% | 56 | 13,47 |
-| PPL Corporation `PPL` | — | 32,43 USD | +0,4% | -6% / +8% | 18% | -17% | 27 | 30,92 |
-| Pinnacle West Capital `PNW` | — | 98,71 USD | +0,6% | -7% / +9% | 20% | -9% | 40 | 93,57 |
-| Public Service Enterprise Group `PEG` | — | 71,87 USD | +0,5% | -7% / +9% | 19% | -14% | 40 | 68,41 |
-| Sempra `SRE` | — | 77,38 USD | +0,1% | -8% / +12% | 24% | -21% | 43 | 72,94 |
-| Southern Company `SO` | — | 90,74 USD | -0,8% | -6% / +8% | 16% | -6% | 37 | 87,40 |
-| Vistra Corp. `VST` | — | 130,27 USD | +0,7% | -19% / +31% | 59% | -27% | 50 | 116,73 |
-| WEC Energy Group `WEC` | — | 112,98 USD | -0,6% | -6% / +8% | 17% | -5% | 36 | 108,56 |
-| Xcel Energy `XEL` | — | 76,70 USD | -0,6% | -7% / +10% | 20% | -7% | 38 | 73,31 |
+| Alliant Energy `LNT` | — | 69,49 USD | +0,9% | -6% / +8% | 18% | -10% | 39 | 66,52 |
+| Ameren `AEE` | — | 106,76 USD | +1,8% | -7% / +9% | 19% | -9% | 40 | 101,45 |
+| American Electric Power `AEP` | — | 123,54 USD | +1,7% | -7% / +10% | 20% | -10% | 44 | 117,02 |
+| American Water Works `AWK` | — | 153,58 USD | +0,4% | -7% / +10% | 21% | -3% | 53 | 146,64 |
+| Atmos Energy `ATO` | — | 162,72 USD | +1,1% | -6% / +8% | 17% | -14% | 36 | 155,65 |
+| CMS Energy `CMS` | — | 68,73 USD | +1,2% | -6% / +8% | 17% | -12% | 44 | 65,84 |
+| CenterPoint Energy `CNP` | — | 39,38 USD | +1,7% | -7% / +10% | 21% | -12% | 42 | 37,41 |
+| Consolidated Edison `ED` | — | 113,86 USD | +0,3% | -6% / +8% | 17% | -6% | 37 | 109,11 |
+| Constellation Energy `CEG` | — | 268,03 USD | +6,4% | -19% / +30% | 58% | -26% | 58 | 239,55 |
+| DTE Energy `DTE` | — | 133,87 USD | +1,3% | -6% / +8% | 18% | -13% | 44 | 127,97 |
+| Dominion Energy `D` | — | 64,58 USD | +1,8% | -8% / +11% | 22% | -8% | 42 | 61,42 |
+| Duke Energy `DUK` | — | 125,28 USD | +1,1% | -6% / +8% | 16% | -5% | 40 | 120,65 |
+| Edison International `EIX` | — | 63,33 USD | +1,3% | -10% / +14% | 30% | -20% | 56 | 59,35 |
+| Entergy `ETR` | — | 103,61 USD | +2,5% | -8% / +11% | 24% | -11% | 44 | 97,74 |
+| Evergy `EVRG` | — | 81,97 USD | +1,7% | -6% / +8% | 17% | -7% | 36 | 77,95 |
+| Eversource Energy `ES` | — | 69,04 USD | +0,8% | -7% / +10% | 21% | -6% | 46 | 66,04 |
+| Exelon `EXC` | — | 43,28 USD | +1,1% | -6% / +9% | 18% | -12% | 37 | 41,42 |
+| FirstEnergy `FE` | — | 44,49 USD | +0,7% | -6% / +8% | 16% | -12% | 34 | 42,69 |
+| NRG Energy `NRG` | — | 106,11 USD | +2,2% | -18% / +28% | 55% | -42% | 61 | 95,05 |
+| NextEra Energy `NEE` | — | 81,33 USD | +1,6% | -8% / +12% | 24% | -15% | 42 | 77,21 |
+| NiSource `NI` | — | 42,55 USD | +2,0% | -7% / +10% | 20% | -12% | 39 | 40,38 |
+| PG&E Corporation `PCG` | — | 14,74 USD | +2,1% | -11% / +16% | 32% | -22% | 60 | 13,74 |
+| PPL Corporation `PPL` | — | 32,80 USD | +1,1% | -6% / +8% | 18% | -16% | 33 | 31,25 |
+| Pinnacle West Capital `PNW` | — | 98,76 USD | +0,1% | -7% / +9% | 19% | -8% | 40 | 93,55 |
+| Public Service Enterprise Group `PEG` | — | 72,73 USD | +1,2% | -7% / +9% | 19% | -13% | 46 | 69,22 |
+| Sempra `SRE` | — | 78,74 USD | +1,8% | -8% / +12% | 24% | -19% | 49 | 74,17 |
+| Southern Company `SO` | — | 91,70 USD | +1,1% | -6% / +8% | 17% | -5% | 43 | 88,22 |
+| Vistra Corp. `VST` | — | 135,50 USD | +4,0% | -19% / +31% | 59% | -24% | 55 | 121,45 |
+| WEC Energy Group `WEC` | — | 114,16 USD | +1,0% | -6% / +8% | 17% | -4% | 43 | 109,67 |
+| Xcel Energy `XEL` | — | 77,56 USD | +1,1% | -7% / +10% | 20% | -6% | 43 | 74,04 |
 
 </details>
 
@@ -771,28 +773,28 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
-| AMD `AMD` | — | 454,45 USD | +9,3% | -26% / +46% | 83% | -30% | 50 | 379,26 |
-| ASML (ADR) `ASML` | — | 1.329,46 USD | +4,5% | -17% / +26% | 51% | -33% | 46 | 1.208,19 |
-| Alphabet `GOOGL` | — | 266,00 USD | +1,3% | -12% / +18% | 37% | -34% | 37 | 243,24 |
-| Amazon `AMZN` | — | 250,29 USD | -0,2% | -11% / +16% | 33% | -12% | 45 | 231,88 |
-| Apple `AAPL` | — | 326,57 USD | -0,3% | -8% / +12% | 25% | -9% | 32 | 310,74 |
-| Broadcom `AVGO` | — | 360,68 USD | +3,1% | -19% / +31% | 60% | -25% | 60 | 317,00 |
-| Coca-Cola `KO` | — | 93,14 USD | -0,2% | -6% / +8% | 16% | -6% | 41 | 89,22 |
-| Costco `COST` | — | 1.013,51 USD | +0,2% | -7% / +10% | 20% | -8% | 37 | 965,06 |
-| Eli Lilly `LLY` | — | 1.331,11 USD | -1,2% | -11% / +15% | 32% | -8% | 41 | 1.245,73 |
-| Exxon Mobil `XOM` | — | 146,90 USD | +0,2% | -9% / +13% | 27% | -21% | 26 | 138,38 |
-| JPMorgan `JPM` | — | 292,01 USD | +0,5% | -8% / +12% | 24% | -20% | 26 | 274,65 |
-| Johnson & Johnson `JNJ` | — | 253,50 USD | -0,9% | -7% / +10% | 22% | -11% | 35 | 238,65 |
-| Lockheed Martin `LMT` | — | 578,30 USD | -1,7% | -10% / +14% | 28% | -13% | 42 | 544,26 |
-| Meta `META` | — | 677,91 USD | +3,1% | -14% / +22% | 43% | -13% | 59 | 613,64 |
-| Microsoft `MSFT` | — | 422,29 USD | +0,0% | -11% / +16% | 32% | -24% | 28 | 386,62 |
-| Northrop Grumman `NOC` | — | 544,36 USD | -2,5% | -9% / +13% | 26% | -28% | 43 | 509,64 |
-| Nvidia `NVDA` | — | 123,28 USD | +3,4% | -24% / +41% | 75% | -48% | 33 | 105,40 |
-| Procter & Gamble `PG` | — | 172,78 USD | +0,5% | -6% / +8% | 17% | -2% | 56 | 166,64 |
-| RTX `RTX` | — | 196,61 USD | -1,5% | -8% / +11% | 23% | -12% | 44 | 187,23 |
-| Tesla `TSLA` | — | 363,56 USD | -0,7% | -19% / +32% | 60% | -26% | 44 | 318,16 |
-| UnitedHealth `UNH` | — | 338,88 USD | +0,3% | -13% / +19% | 38% | -21% | 36 | 315,91 |
-| Visa `V` | — | 418,96 USD | +0,5% | -8% / +10% | 22% | -5% | 47 | 399,64 |
+| AMD `AMD` | — | 507,18 USD | +11,6% | -27% / +49% | 87% | -22% | 57 | 427,23 |
+| ASML (ADR) `ASML` | — | 1.396,20 USD | +5,0% | -17% / +27% | 52% | -30% | 52 | 1.269,22 |
+| Alphabet `GOOGL` | — | 279,92 USD | +5,2% | -13% / +19% | 39% | -30% | 48 | 256,21 |
+| Amazon `AMZN` | — | 259,43 USD | +3,6% | -11% / +17% | 34% | -9% | 53 | 241,17 |
+| Apple `AAPL` | — | 328,73 USD | +0,7% | -8% / +12% | 24% | -8% | 35 | 312,72 |
+| Broadcom `AVGO` | — | 389,05 USD | +7,9% | -20% / +33% | 62% | -19% | 67 | 342,39 |
+| Coca-Cola `KO` | — | 92,79 USD | -0,4% | -6% / +8% | 16% | -6% | 40 | 88,86 |
+| Costco `COST` | — | 1.019,70 USD | +0,6% | -7% / +10% | 20% | -8% | 39 | 971,76 |
+| Eli Lilly `LLY` | — | 1.325,00 USD | -0,5% | -11% / +15% | 31% | -8% | 40 | 1.240,52 |
+| Exxon Mobil `XOM` | — | 150,13 USD | +2,2% | -9% / +13% | 27% | -19% | 34 | 141,55 |
+| JPMorgan `JPM` | — | 300,90 USD | +3,0% | -9% / +12% | 25% | -17% | 37 | 283,31 |
+| Johnson & Johnson `JNJ` | — | 252,92 USD | -0,2% | -7% / +10% | 21% | -11% | 34 | 238,20 |
+| Lockheed Martin `LMT` | — | 582,65 USD | +0,8% | -9% / +14% | 28% | -12% | 44 | 547,63 |
+| Meta `META` | — | 703,80 USD | +3,8% | -14% / +22% | 44% | -9% | 64 | 638,13 |
+| Microsoft `MSFT` | — | 439,20 USD | +4,0% | -11% / +16% | 33% | -21% | 37 | 402,09 |
+| Northrop Grumman `NOC` | — | 546,71 USD | +0,4% | -9% / +12% | 26% | -28% | 45 | 510,85 |
+| Nvidia `NVDA` | — | 137,77 USD | +11,8% | -25% / +44% | 80% | -42% | 44 | 118,36 |
+| Procter & Gamble `PG` | — | 171,90 USD | -0,5% | -6% / +8% | 17% | -3% | 53 | 165,68 |
+| RTX `RTX` | — | 196,59 USD | -0,0% | -8% / +11% | 23% | -12% | 44 | 187,20 |
+| Tesla `TSLA` | — | 376,03 USD | +3,4% | -19% / +32% | 60% | -23% | 49 | 331,25 |
+| UnitedHealth `UNH` | — | 349,16 USD | +3,0% | -13% / +19% | 39% | -19% | 44 | 325,33 |
+| Visa `V` | — | 423,64 USD | +1,1% | -7% / +10% | 22% | -4% | 51 | 404,52 |
 
 </details>
 
