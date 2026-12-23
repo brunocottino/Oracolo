@@ -3,6 +3,7 @@ gunicorn>=22.0
 numpy>=1.26
 pandas>=2.1
 scipy>=1.11
+xlrd>=2.0  # file .xls di Shiller (CAPE), sources/shiller.py
 scikit-learn>=1.4
 requests>=2.31
 # tabella S&P 500 da Wikipedia (pandas.read_html)
