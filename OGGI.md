@@ -1,14 +1,14 @@
-# Oracolo: fotografia del 22/12/2026 12:49 UTC
+# Oracolo: fotografia del 23/12/2026 12:27 UTC
 
-597 strumenti · 0 in panico (livello 4-5) · 9 ipercomprati. Si aggiorna da sola dal lunedì al venerdì.
+597 strumenti · 0 in panico (livello 4-5) · 10 ipercomprati. Si aggiorna da sola dal lunedì al venerdì.
 
 ## 🟢 Verde: mercati calmi
 
 1. Nessun indice o ETF azionario in panico; 1 su 26 in tensione (livello 3).
-2. 9 ipercomprati (RSI sopra 70); i più tirati: Cisco 76, F5, Inc. 73, AppLovin 73.
-3. Più vicini allo stop (indici ed ETF): SMI (Svizzera) +2,2% sopra, FTSE 100 +2,5% sopra, Cina +2,6% sopra.
+2. 10 ipercomprati (RSI sopra 70); i più tirati: Cisco 76, Leonardo 74, F5, Inc. 73.
+3. Più vicini allo stop (indici ed ETF): SMI (Svizzera) +2,3% sopra, Cina +2,6% sopra, FTSE 100 +2,6% sopra.
 
-Volatilità e tassi: VIX 17,4 (a 3 mesi 20,3) · Treasury 10 anni 4,98% · T-bill 3 mesi 4,30% · €STR 2,445% · Stato AAA euro 10 anni 3,26%. _Fonti: FRED e BCE, ultimo dato disponibile._
+Volatilità e tassi: VIX 17,0 (a 3 mesi 19,9) · Treasury 10 anni 5,02% · T-bill 3 mesi 4,34% · €STR 2,446% · Stato AAA euro 10 anni 3,28%. _Fonti: FRED e BCE, ultimo dato disponibile._
 
 ## Indici ed ETF azionari per livello
 
@@ -16,41 +16,42 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
-| Hang Seng `^HSI` | 3 | 22.230,68 HKD | +0,1% | -7% / +8% | 19% | -21% | 43 | 21.489,02 |
-| CAC 40 `^FCHI` | 2 | 8.274,45 EUR | +0,6% | -5% / +6% | 14% | -5% | 56 | 8.045,55 |
-| Cina `XCS6.DE` | 2 | 14,73 EUR | +1,2% | -8% / +9% | 22% | -19% | 53 | 14,37 |
-| DAX `^GDAXI` | 2 | 25.942,26 EUR | +0,6% | -6% / +7% | 17% | -3% | 56 | 25.126,71 |
+| Hang Seng `^HSI` | 3 | 22.593,49 HKD | +1,7% | -7% / +8% | 20% | -19% | 50 | 21.770,43 |
+| CAC 40 `^FCHI` | 2 | 8.355,13 EUR | +1,6% | -6% / +6% | 15% | -4% | 59 | 8.119,11 |
+| Cina `XCS6.DE` | 2 | 14,95 EUR | +1,1% | -8% / +9% | 22% | -18% | 58 | 14,57 |
+| DAX `^GDAXI` | 2 | 26.332,37 EUR | +2,1% | -6% / +7% | 18% | -2% | 60 | 25.469,21 |
 | Dow Jones `^DJI` | 2 | 49.799,83 USD | +0,4% | -7% / +8% | 18% | -8% | 48 | 47.948,24 |
-| Emergenti `EIMI.MI` | 2 | 43,98 EUR | -1,6% | -10% / +12% | 28% | -13% | 49 | 41,83 |
-| Euro Stoxx 50 `^STOXX50E` | 2 | 6.172,40 None | +0,2% | -6% / +7% | 16% | -6% | 53 | 5.989,15 |
-| Europa `SMEA.MI` | 2 | 106,02 EUR | +1,9% | -5% / +6% | 15% | -2% | 53 | 103,17 |
-| Eurozona `CSSX5E.MI` | 2 | 241,80 EUR | +1,9% | -7% / +8% | 18% | -5% | 53 | 234,24 |
-| FTSE 100 `^FTSE` | 2 | 10.781,92 GBP | +0,3% | -5% / +5% | 12% | -2% | 52 | 10.515,42 |
-| FTSE MIB `FTSEMIB.MI` | 2 | 50.663,34 EUR | +0,7% | -7% / +8% | 18% | -6% | 57 | 48.857,41 |
-| Giappone `IJPA.AS` | 2 | 72,40 EUR | +1,4% | -8% / +10% | 23% | -5% | 57 | 69,85 |
-| India `QDV5.DE` | 2 | 8,71 EUR | -1,9% | -6% / +7% | 17% | -2% | 58 | 8,48 |
-| Italia `CSMIB.MI` | 2 | 256,20 EUR | +2,9% | -7% / +8% | 20% | -4% | 58 | 246,70 |
-| Mondo + emergenti `VWCE.DE` | 2 | 169,50 EUR | +1,8% | -7% / +8% | 19% | -2% | 56 | 163,49 |
-| Mondo small cap `IUSN.DE` | 2 | 9,27 EUR | +1,4% | -6% / +7% | 17% | -1% | 56 | 8,99 |
-| Mondo sviluppati `SWDA.MI` | 2 | 130,56 EUR | +2,2% | -7% / +8% | 19% | -1% | 58 | 126,00 |
+| Emergenti `EIMI.MI` | 2 | 44,13 EUR | +0,2% | -10% / +12% | 28% | -13% | 50 | 42,04 |
+| Euro Stoxx 50 `^STOXX50E` | 2 | 6.243,75 EUR | +1,4% | -6% / +7% | 17% | -5% | 57 | 6.053,21 |
+| Europa `SMEA.MI` | 2 | 107,28 EUR | +1,0% | -5% / +6% | 15% | -1% | 58 | 104,36 |
+| Eurozona `CSSX5E.MI` | 2 | 244,20 EUR | +1,0% | -6% / +7% | 18% | -4% | 56 | 236,51 |
+| FTSE 100 `^FTSE` | 2 | 10.900,71 GBP | +1,4% | -5% / +5% | 13% | -1% | 58 | 10.619,54 |
+| FTSE MIB `FTSEMIB.MI` | 2 | 51.245,17 EUR | +1,8% | -7% / +8% | 18% | -5% | 60 | 49.376,39 |
+| Giappone `IJPA.AS` | 2 | 72,69 EUR | +0,3% | -8% / +10% | 22% | -4% | 58 | 70,28 |
+| India `QDV5.DE` | 2 | 8,72 EUR | -0,1% | -6% / +7% | 16% | -2% | 58 | 8,50 |
+| Italia `CSMIB.MI` | 2 | 259,00 EUR | +1,1% | -7% / +8% | 20% | -3% | 61 | 249,60 |
+| Mondo + emergenti `VWCE.DE` | 2 | 170,24 EUR | +0,6% | -7% / +8% | 19% | -2% | 58 | 164,37 |
+| Mondo small cap `IUSN.DE` | 2 | 9,31 EUR | +0,6% | -6% / +7% | 17% | -1% | 58 | 9,04 |
+| Mondo sviluppati `SWDA.MI` | 2 | 131,14 EUR | +0,7% | -7% / +8% | 18% | -1% | 59 | 126,66 |
 | Nasdaq 100 `^NDX` | 2 | 27.897,92 USD | +0,3% | -11% / +13% | 30% | -11% | 56 | 26.347,30 |
-| Nikkei 225 `^N225` | 2 | 61.013,60 JPY | -0,7% | -10% / +13% | 29% | -16% | 54 | 57.582,23 |
-| Pacifico ex Giappone `CSPXJ.MI` | 2 | 211,63 EUR | +2,1% | -6% / +7% | 17% | -5% | 46 | 204,95 |
+| Nikkei 225 `^N225` | 2 | 60.196,63 JPY | -2,0% | -11% / +13% | 30% | -17% | 51 | 56.662,41 |
+| Pacifico ex Giappone `CSPXJ.MI` | 2 | 214,41 EUR | +1,2% | -6% / +7% | 17% | -3% | 51 | 207,63 |
 | Russell 2000 `^RUT` | 2 | 2.695,66 USD | +0,3% | -8% / +9% | 22% | -12% | 49 | 2.590,91 |
 | S&P 500 `^GSPC` | 2 | 7.349,16 USD | +0,7% | -8% / +9% | 21% | -6% | 54 | 7.048,80 |
-| SMI (Svizzera) `^SSMI` | 2 | 14.930,55 CHF | +0,8% | -4% / +5% | 12% | -2% | 54 | 14.606,83 |
-| Sensex (India) `^BSESN` | 2 | 82.756,25 INR | -0,6% | -5% / +6% | 14% | -4% | 50 | 80.375,20 |
-| USA `CSSPX.MI` | 2 | 739,89 EUR | +2,3% | -8% / +9% | 21% | -2% | 58 | 710,28 |
-| USA tecnologia `CSNDX.MI` | 2 | 1.479,78 EUR | +1,3% | -10% / +13% | 29% | -7% | 58 | 1.399,27 |
+| SMI (Svizzera) `^SSMI` | 2 | 15.077,48 CHF | +1,8% | -5% / +5% | 13% | -1% | 59 | 14.734,23 |
+| Sensex (India) `^BSESN` | 2 | 82.965,33 INR | -0,4% | -5% / +6% | 14% | -3% | 52 | 80.636,51 |
+| USA `CSSPX.MI` | 2 | 741,95 EUR | +0,6% | -7% / +8% | 20% | -2% | 59 | 713,69 |
+| USA tecnologia `CSNDX.MI` | 2 | 1.481,61 EUR | +0,7% | -10% / +12% | 28% | -7% | 59 | 1.403,30 |
 
-## Ipercomprati (9): RSI 14 sopra 70, meglio aspettare prima di comprare
+## Ipercomprati (10): RSI 14 sopra 70, meglio aspettare prima di comprare
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
 | Cisco `CSCO` | — | 131,50 USD | +0,4% | -14% / +20% | 41% | +0% | 76 | 117,79 |
+| Leonardo `LDO.MI` | — | 60,72 EUR | +0,4% | -12% / +17% | 35% | -4% | 74 | 57,11 |
 | F5, Inc. `FFIV` | — | 453,54 USD | -0,1% | -18% / +29% | 55% | -5% | 73 | 383,53 |
 | AppLovin `APP` | — | 496,16 USD | +0,9% | -25% / +44% | 79% | -32% | 73 | 428,01 |
-| Leonardo `LDO.MI` | — | 59,92 EUR | +0,5% | -12% / +18% | 35% | -6% | 73 | 55,94 |
+| Telecom Italia `TIT.MI` | — | 6,04 EUR | +0,7% | -10% / +14% | 29% | -26% | 72 | 5,73 |
 | Akamai Technologies `AKAM` | — | 119,34 USD | +0,1% | -18% / +28% | 54% | -26% | 72 | 105,35 |
 | Palo Alto Networks `PANW` | — | 493,26 USD | +1,2% | -19% / +30% | 57% | +0% | 71 | 424,57 |
 | Jabil `JBL` | — | 311,46 USD | -0,5% | -22% / +37% | 69% | -19% | 70 | 277,71 |
@@ -70,12 +71,12 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 | JD.com (ADR) `JD` | — | 26,25 USD | -0,1% | -13% / +19% | 38% | -22% | 49 | 24,80 |
 | MercadoLibre `MELI` | — | 1.488,75 USD | +2,2% | -13% / +20% | 39% | -35% | 50 | 1.367,22 |
 | PDD Holdings `PDD` | — | 87,74 USD | +0,3% | -14% / +22% | 44% | -28% | 55 | 80,71 |
-| Samsung Electronics `005930.KS` | — | 178.900,00 KRW | -3,6% | -18% / +30% | 57% | -50% | 44 | 156.864,29 |
-| SoftBank `9984.T` | — | 4.429,00 JPY | -2,0% | -26% / +47% | 84% | -49% | 64 | 3.540,16 |
-| Sony `6758.T` | — | 4.258,00 JPY | +1,4% | -11% / +16% | 32% | -6% | 54 | 4.006,93 |
+| Samsung Electronics `005930.KS` | — | 180.800,00 KRW | +1,1% | -18% / +29% | 56% | -49% | 46 | 158.889,29 |
+| SoftBank `9984.T` | — | 4.429,00 JPY | +0,0% | -25% / +45% | 82% | -49% | 64 | 3.551,59 |
+| Sony `6758.T` | — | 4.262,00 JPY | +0,1% | -11% / +16% | 32% | -6% | 55 | 4.014,68 |
 | TSMC (ADR) `TSM` | — | 358,04 USD | +0,8% | -18% / +29% | 55% | -26% | 51 | 323,13 |
-| Tencent `0700.HK` | — | 344,60 HKD | -1,4% | -11% / +16% | 32% | -45% | 42 | 321,46 |
-| Toyota `7203.T` | — | 3.573,00 JPY | +3,9% | -12% / +18% | 37% | -6% | 64 | 3.369,07 |
+| Tencent `0700.HK` | — | 360,60 HKD | +4,6% | -11% / +17% | 34% | -42% | 53 | 334,74 |
+| Toyota `7203.T` | — | 3.595,00 JPY | +0,6% | -12% / +18% | 36% | -6% | 65 | 3.383,93 |
 | Vale (ADR) `VALE` | — | 9,81 USD | +1,6% | -12% / +17% | 35% | -43% | 41 | 9,12 |
 
 </details>
@@ -84,19 +85,19 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
-| Cina `XCS6.DE` | 2 | 14,73 EUR | +1,2% | -8% / +9% | 22% | -19% | 53 | 14,37 |
-| Emergenti `EIMI.MI` | 2 | 43,98 EUR | -1,6% | -10% / +12% | 28% | -13% | 49 | 41,83 |
-| Europa `SMEA.MI` | 2 | 106,02 EUR | +1,9% | -5% / +6% | 15% | -2% | 53 | 103,17 |
-| Eurozona `CSSX5E.MI` | 2 | 241,80 EUR | +1,9% | -7% / +8% | 18% | -5% | 53 | 234,24 |
-| Giappone `IJPA.AS` | 2 | 72,40 EUR | +1,4% | -8% / +10% | 23% | -5% | 57 | 69,85 |
-| India `QDV5.DE` | 2 | 8,71 EUR | -1,9% | -6% / +7% | 17% | -2% | 58 | 8,48 |
-| Italia `CSMIB.MI` | 2 | 256,20 EUR | +2,9% | -7% / +8% | 20% | -4% | 58 | 246,70 |
-| Mondo + emergenti `VWCE.DE` | 2 | 169,50 EUR | +1,8% | -7% / +8% | 19% | -2% | 56 | 163,49 |
-| Mondo small cap `IUSN.DE` | 2 | 9,27 EUR | +1,4% | -6% / +7% | 17% | -1% | 56 | 8,99 |
-| Mondo sviluppati `SWDA.MI` | 2 | 130,56 EUR | +2,2% | -7% / +8% | 19% | -1% | 58 | 126,00 |
-| Pacifico ex Giappone `CSPXJ.MI` | 2 | 211,63 EUR | +2,1% | -6% / +7% | 17% | -5% | 46 | 204,95 |
-| USA `CSSPX.MI` | 2 | 739,89 EUR | +2,3% | -8% / +9% | 21% | -2% | 58 | 710,28 |
-| USA tecnologia `CSNDX.MI` | 2 | 1.479,78 EUR | +1,3% | -10% / +13% | 29% | -7% | 58 | 1.399,27 |
+| Cina `XCS6.DE` | 2 | 14,95 EUR | +1,1% | -8% / +9% | 22% | -18% | 58 | 14,57 |
+| Emergenti `EIMI.MI` | 2 | 44,13 EUR | +0,2% | -10% / +12% | 28% | -13% | 50 | 42,04 |
+| Europa `SMEA.MI` | 2 | 107,28 EUR | +1,0% | -5% / +6% | 15% | -1% | 58 | 104,36 |
+| Eurozona `CSSX5E.MI` | 2 | 244,20 EUR | +1,0% | -6% / +7% | 18% | -4% | 56 | 236,51 |
+| Giappone `IJPA.AS` | 2 | 72,69 EUR | +0,3% | -8% / +10% | 22% | -4% | 58 | 70,28 |
+| India `QDV5.DE` | 2 | 8,72 EUR | -0,1% | -6% / +7% | 16% | -2% | 58 | 8,50 |
+| Italia `CSMIB.MI` | 2 | 259,00 EUR | +1,1% | -7% / +8% | 20% | -3% | 61 | 249,60 |
+| Mondo + emergenti `VWCE.DE` | 2 | 170,24 EUR | +0,6% | -7% / +8% | 19% | -2% | 58 | 164,37 |
+| Mondo small cap `IUSN.DE` | 2 | 9,31 EUR | +0,6% | -6% / +7% | 17% | -1% | 58 | 9,04 |
+| Mondo sviluppati `SWDA.MI` | 2 | 131,14 EUR | +0,7% | -7% / +8% | 18% | -1% | 59 | 126,66 |
+| Pacifico ex Giappone `CSPXJ.MI` | 2 | 214,41 EUR | +1,2% | -6% / +7% | 17% | -3% | 51 | 207,63 |
+| USA `CSSPX.MI` | 2 | 741,95 EUR | +0,6% | -7% / +8% | 20% | -2% | 59 | 713,69 |
+| USA tecnologia `CSNDX.MI` | 2 | 1.481,61 EUR | +0,7% | -10% / +12% | 28% | -7% | 59 | 1.403,30 |
 
 </details>
 
@@ -104,10 +105,10 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
-| Bassa volatilità `IQQ0.DE` | — | 74,54 EUR | +2,3% | -5% / +6% | 15% | -0% | 64 | 72,88 |
-| Momentum `IS3R.DE` | — | 93,94 EUR | +1,0% | -10% / +12% | 27% | -14% | 54 | 90,10 |
-| Quality `IS3Q.DE` | — | 80,51 EUR | +1,8% | -6% / +7% | 17% | -1% | 55 | 78,11 |
-| Value `IS3S.DE` | — | 69,90 EUR | +0,5% | -7% / +8% | 20% | -3% | 56 | 67,12 |
+| Bassa volatilità `IQQ0.DE` | — | 74,87 EUR | +0,6% | -5% / +6% | 14% | +0% | 66 | 73,19 |
+| Momentum `IS3R.DE` | — | 94,10 EUR | +0,6% | -10% / +11% | 27% | -14% | 55 | 90,38 |
+| Quality `IS3Q.DE` | — | 80,95 EUR | +0,6% | -6% / +7% | 17% | -1% | 57 | 78,58 |
+| Value `IS3S.DE` | — | 70,52 EUR | +0,8% | -7% / +8% | 20% | -3% | 58 | 67,78 |
 
 </details>
 
@@ -115,10 +116,10 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
-| Monetario euro `XEON.DE` | — | 151,17 EUR | +0,0% | -0% / +0% | 0% | +0% | 95 | 151,05 |
-| Obbligazioni globali EUR hedged `EUNA.DE` | — | 4,89 EUR | -0,3% | -1% / +1% | 4% | -2% | 50 | 4,85 |
-| Obbligazioni societarie euro `D5BG.DE` | — | 162,91 EUR | -0,1% | -1% / +1% | 3% | -1% | 56 | 161,63 |
-| Titoli di Stato area euro `XGLE.DE` | — | 220,30 EUR | -0,4% | -2% / +2% | 4% | -3% | 51 | 218,50 |
+| Monetario euro `XEON.DE` | — | 151,24 EUR | +0,0% | -0% / +0% | 0% | +0% | 96 | 151,12 |
+| Obbligazioni globali EUR hedged `EUNA.DE` | — | 4,89 EUR | -0,0% | -1% / +1% | 4% | -2% | 50 | 4,85 |
+| Obbligazioni societarie euro `D5BG.DE` | — | 163,06 EUR | +0,1% | -1% / +1% | 3% | -1% | 59 | 161,84 |
+| Titoli di Stato area euro `XGLE.DE` | — | 220,11 EUR | -0,0% | -2% / +2% | 4% | -3% | 49 | 218,63 |
 
 </details>
 
@@ -126,9 +127,9 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
-| Immobiliare Europa ex UK `XREA.DE` | — | 55,26 EUR | +1,2% | -5% / +6% | 15% | -14% | 60 | 54,02 |
-| Materie prime `SXRS.DE` | — | 8,96 EUR | +1,5% | -6% / +7% | 16% | -8% | 54 | 8,66 |
-| Oro `SGLD.MI` | — | 322,52 EUR | -2,4% | -9% / +10% | 24% | -26% | 43 | 306,89 |
+| Immobiliare Europa ex UK `XREA.DE` | — | 55,80 EUR | +0,7% | -6% / +6% | 15% | -13% | 64 | 54,52 |
+| Materie prime `SXRS.DE` | — | 8,90 EUR | -0,8% | -6% / +7% | 16% | -8% | 51 | 8,61 |
+| Oro `SGLD.MI` | — | 324,46 EUR | +0,3% | -9% / +10% | 24% | -26% | 45 | 309,32 |
 
 </details>
 
@@ -136,16 +137,16 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
-| Comunicazioni `XWTS.DE` | — | 30,66 EUR | +4,0% | -8% / +10% | 23% | +0% | 71 | 29,36 |
-| Consumi di base `XDWS.DE` | — | 54,35 EUR | +1,7% | -5% / +6% | 14% | -3% | 51 | 52,76 |
-| Consumi discrezionali `XDWC.DE` | — | 64,14 EUR | +3,2% | -8% / +10% | 22% | -1% | 59 | 61,67 |
-| Energia `XDW0.DE` | — | 69,71 EUR | +5,5% | -10% / +12% | 28% | -8% | 55 | 66,26 |
-| Finanziari `XDWF.DE` | — | 42,30 EUR | +2,8% | -7% / +8% | 18% | -4% | 52 | 40,78 |
-| Industriali `XDWI.DE` | — | 76,18 EUR | +2,4% | -7% / +8% | 20% | -3% | 58 | 73,14 |
-| Materiali `XDWM.DE` | — | 67,73 EUR | +1,3% | -7% / +9% | 20% | -7% | 48 | 65,03 |
-| Salute `XDWH.DE` | — | 62,05 EUR | +2,1% | -6% / +7% | 16% | -2% | 56 | 59,98 |
-| Tecnologia `XDWT.DE` | — | 119,40 EUR | +1,1% | -13% / +16% | 36% | -14% | 55 | 111,52 |
-| Utilities `XDWU.DE` | — | 44,58 EUR | +1,7% | -5% / +5% | 13% | -1% | 61 | 43,36 |
+| Comunicazioni `XWTS.DE` | — | 30,98 EUR | +1,0% | -8% / +10% | 23% | +0% | 73 | 29,72 |
+| Consumi di base `XDWS.DE` | — | 54,58 EUR | +0,5% | -5% / +6% | 14% | -2% | 53 | 53,03 |
+| Consumi discrezionali `XDWC.DE` | — | 64,82 EUR | +0,9% | -8% / +9% | 22% | +0% | 62 | 62,34 |
+| Energia `XDW0.DE` | — | 69,44 EUR | -0,6% | -10% / +12% | 28% | -8% | 54 | 66,09 |
+| Finanziari `XDWF.DE` | — | 42,65 EUR | +1,1% | -6% / +7% | 18% | -3% | 54 | 41,10 |
+| Industriali `XDWI.DE` | — | 76,81 EUR | +0,9% | -7% / +8% | 20% | -2% | 60 | 73,89 |
+| Materiali `XDWM.DE` | — | 68,28 EUR | +0,7% | -7% / +9% | 20% | -6% | 51 | 65,59 |
+| Salute `XDWH.DE` | — | 62,01 EUR | +0,8% | -6% / +6% | 15% | -2% | 56 | 59,98 |
+| Tecnologia `XDWT.DE` | — | 119,50 EUR | +0,7% | -12% / +15% | 35% | -14% | 55 | 111,84 |
+| Utilities `XDWU.DE` | — | 44,95 EUR | +0,6% | -5% / +6% | 13% | -0% | 65 | 43,77 |
 
 </details>
 
@@ -153,24 +154,24 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
-| ASML `ASML.AS` | — | 1.252,60 EUR | -3,3% | -16% / +24% | 48% | -27% | 49 | 1.131,71 |
-| Airbus `AIR.PA` | — | 207,05 EUR | -0,1% | -10% / +14% | 29% | -4% | 60 | 195,25 |
-| Allianz `ALV.DE` | — | 474,00 EUR | +1,4% | -7% / +9% | 19% | -1% | 62 | 453,98 |
-| AstraZeneca `AZN.L` | — | 13.628,00 GBp | -0,4% | -8% / +11% | 23% | -12% | 42 | 13.004,35 |
-| BAE Systems `BA.L` | — | 2.140,00 GBp | -0,3% | -11% / +16% | 32% | -8% | 63 | 2.006,79 |
-| BNP Paribas `BNP.PA` | — | 94,02 EUR | +0,8% | -9% / +12% | 25% | -14% | 56 | 89,38 |
-| Hermès `RMS.PA` | — | 1.186,00 EUR | +0,0% | -9% / +13% | 27% | -47% | 34 | 1.106,09 |
-| L'Oréal `OR.PA` | — | 453,40 EUR | +0,6% | -7% / +10% | 21% | -2% | 53 | 435,54 |
-| LVMH `MC.PA` | — | 369,50 EUR | -0,1% | -9% / +13% | 27% | -42% | 40 | 347,67 |
-| Nestlé `NESN.SW` | — | 85,98 CHF | +1,3% | -6% / +9% | 18% | -3% | 49 | 83,01 |
-| Novo Nordisk `NOVO-B.CO` | — | 270,70 DKK | +0,4% | -12% / +18% | 36% | -29% | 43 | 251,57 |
-| Rheinmetall `RHM.DE` | — | 793,80 EUR | +0,3% | -15% / +24% | 47% | -58% | 48 | 716,48 |
-| SAP `SAP.DE` | — | 189,74 EUR | -0,2% | -11% / +15% | 31% | -12% | 49 | 178,37 |
-| Safran `SAF.PA` | — | 323,60 EUR | +0,7% | -10% / +15% | 30% | -11% | 60 | 304,14 |
-| Santander `SAN.MC` | — | 10,52 EUR | +0,8% | -10% / +15% | 30% | -18% | 49 | 9,93 |
-| Shell `SHEL.L` | — | 3.791,50 GBp | +1,8% | -8% / +12% | 25% | -6% | 58 | 3.600,29 |
-| Siemens `SIE.DE` | — | 258,85 EUR | +0,4% | -11% / +15% | 31% | -11% | 48 | 242,93 |
-| TotalEnergies `TTE.PA` | — | 79,19 EUR | +1,6% | -8% / +12% | 24% | -7% | 53 | 75,19 |
+| ASML `ASML.AS` | — | 1.257,80 EUR | +0,3% | -15% / +24% | 47% | -27% | 50 | 1.145,12 |
+| Airbus `AIR.PA` | — | 210,15 EUR | +1,3% | -10% / +14% | 29% | -3% | 63 | 198,47 |
+| Allianz `ALV.DE` | — | 482,60 EUR | +1,6% | -7% / +9% | 19% | +0% | 66 | 463,17 |
+| AstraZeneca `AZN.L` | — | 13.852,00 GBp | +1,0% | -8% / +11% | 23% | -11% | 49 | 13.241,20 |
+| BAE Systems `BA.L` | — | 2.146,00 GBp | +0,5% | -11% / +15% | 31% | -8% | 64 | 2.022,90 |
+| BNP Paribas `BNP.PA` | — | 95,72 EUR | +1,8% | -9% / +12% | 25% | -12% | 61 | 91,15 |
+| Hermès `RMS.PA` | — | 1.193,50 EUR | +0,9% | -9% / +13% | 26% | -46% | 37 | 1.116,62 |
+| L'Oréal `OR.PA` | — | 455,10 EUR | +1,1% | -7% / +10% | 21% | -2% | 55 | 437,52 |
+| LVMH `MC.PA` | — | 372,25 EUR | +1,3% | -9% / +13% | 27% | -41% | 43 | 351,03 |
+| Nestlé `NESN.SW` | — | 86,51 CHF | +0,7% | -6% / +9% | 18% | -2% | 52 | 83,57 |
+| Novo Nordisk `NOVO-B.CO` | — | 273,85 DKK | +0,1% | -12% / +18% | 36% | -29% | 47 | 255,85 |
+| Rheinmetall `RHM.DE` | — | 812,50 EUR | +2,1% | -15% / +24% | 47% | -57% | 52 | 736,88 |
+| SAP `SAP.DE` | — | 191,50 EUR | +2,1% | -11% / +16% | 32% | -11% | 51 | 180,00 |
+| Safran `SAF.PA` | — | 329,10 EUR | +1,7% | -10% / +15% | 30% | -9% | 63 | 310,16 |
+| Santander `SAN.MC` | — | 10,71 EUR | +1,6% | -10% / +15% | 30% | -16% | 53 | 10,15 |
+| Shell `SHEL.L` | — | 3.808,00 GBp | -0,1% | -8% / +12% | 25% | -6% | 58 | 3.616,35 |
+| Siemens `SIE.DE` | — | 263,95 EUR | +1,6% | -11% / +15% | 31% | -9% | 53 | 248,74 |
+| TotalEnergies `TTE.PA` | — | 78,79 EUR | -0,1% | -8% / +11% | 24% | -8% | 52 | 74,83 |
 
 </details>
 
@@ -178,19 +179,19 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
-| CAC 40 `^FCHI` | 2 | 8.274,45 EUR | +0,6% | -5% / +6% | 14% | -5% | 56 | 8.045,55 |
-| DAX `^GDAXI` | 2 | 25.942,26 EUR | +0,6% | -6% / +7% | 17% | -3% | 56 | 25.126,71 |
+| CAC 40 `^FCHI` | 2 | 8.355,13 EUR | +1,6% | -6% / +6% | 15% | -4% | 59 | 8.119,11 |
+| DAX `^GDAXI` | 2 | 26.332,37 EUR | +2,1% | -6% / +7% | 18% | -2% | 60 | 25.469,21 |
 | Dow Jones `^DJI` | 2 | 49.799,83 USD | +0,4% | -7% / +8% | 18% | -8% | 48 | 47.948,24 |
-| Euro Stoxx 50 `^STOXX50E` | 2 | 6.172,40 None | +0,2% | -6% / +7% | 16% | -6% | 53 | 5.989,15 |
-| FTSE 100 `^FTSE` | 2 | 10.781,92 GBP | +0,3% | -5% / +5% | 12% | -2% | 52 | 10.515,42 |
-| FTSE MIB `FTSEMIB.MI` | 2 | 50.663,34 EUR | +0,7% | -7% / +8% | 18% | -6% | 57 | 48.857,41 |
-| Hang Seng `^HSI` | 3 | 22.230,68 HKD | +0,1% | -7% / +8% | 19% | -21% | 43 | 21.489,02 |
+| Euro Stoxx 50 `^STOXX50E` | 2 | 6.243,75 EUR | +1,4% | -6% / +7% | 17% | -5% | 57 | 6.053,21 |
+| FTSE 100 `^FTSE` | 2 | 10.900,71 GBP | +1,4% | -5% / +5% | 13% | -1% | 58 | 10.619,54 |
+| FTSE MIB `FTSEMIB.MI` | 2 | 51.245,17 EUR | +1,8% | -7% / +8% | 18% | -5% | 60 | 49.376,39 |
+| Hang Seng `^HSI` | 3 | 22.593,49 HKD | +1,7% | -7% / +8% | 20% | -19% | 50 | 21.770,43 |
 | Nasdaq 100 `^NDX` | 2 | 27.897,92 USD | +0,3% | -11% / +13% | 30% | -11% | 56 | 26.347,30 |
-| Nikkei 225 `^N225` | 2 | 61.013,60 JPY | -0,7% | -10% / +13% | 29% | -16% | 54 | 57.582,23 |
+| Nikkei 225 `^N225` | 2 | 60.196,63 JPY | -2,0% | -11% / +13% | 30% | -17% | 51 | 56.662,41 |
 | Russell 2000 `^RUT` | 2 | 2.695,66 USD | +0,3% | -8% / +9% | 22% | -12% | 49 | 2.590,91 |
 | S&P 500 `^GSPC` | 2 | 7.349,16 USD | +0,7% | -8% / +9% | 21% | -6% | 54 | 7.048,80 |
-| SMI (Svizzera) `^SSMI` | 2 | 14.930,55 CHF | +0,8% | -4% / +5% | 12% | -2% | 54 | 14.606,83 |
-| Sensex (India) `^BSESN` | 2 | 82.756,25 INR | -0,6% | -5% / +6% | 14% | -4% | 50 | 80.375,20 |
+| SMI (Svizzera) `^SSMI` | 2 | 15.077,48 CHF | +1,8% | -5% / +5% | 13% | -1% | 59 | 14.734,23 |
+| Sensex (India) `^BSESN` | 2 | 82.965,33 INR | -0,4% | -5% / +6% | 14% | -3% | 52 | 80.636,51 |
 
 </details>
 
@@ -198,24 +199,24 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
-| Banca Mediolanum `BMED.MI` | — | 21,07 EUR | +0,8% | -8% / +12% | 24% | -12% | 48 | 20,05 |
-| Enel `ENEL.MI` | — | 9,98 EUR | +0,5% | -6% / +8% | 17% | -1% | 59 | 9,62 |
-| Eni `ENI.MI` | — | 24,47 EUR | +1,4% | -9% / +13% | 26% | -9% | 55 | 23,09 |
-| Ferrari `RACE.MI` | — | 380,30 EUR | +0,9% | -9% / +13% | 28% | -1% | 57 | 357,90 |
-| FinecoBank `FBK.MI` | — | 21,49 EUR | +0,7% | -9% / +13% | 26% | -13% | 52 | 20,42 |
-| Generali `G.MI` | — | 45,30 EUR | +1,1% | -6% / +9% | 18% | -2% | 60 | 43,45 |
-| Intesa Sanpaolo `ISP.MI` | — | 5,70 EUR | +0,6% | -9% / +12% | 25% | -14% | 50 | 5,38 |
-| Leonardo `LDO.MI` | — | 59,92 EUR | +0,5% | -12% / +18% | 35% | -6% | 73 | 55,94 |
-| Mediobanca `MB.MI` | — | 26,25 EUR | +0,5% | -9% / +13% | 27% | -10% | 53 | 24,88 |
-| Moncler `MONC.MI` | — | 35,73 EUR | -0,2% | -10% / +14% | 30% | -37% | 29 | 33,36 |
-| Poste Italiane `PST.MI` | — | 24,58 EUR | +1,2% | -7% / +10% | 21% | -14% | 57 | 23,50 |
-| Prysmian `PRY.MI` | — | 102,95 EUR | -1,9% | -15% / +23% | 45% | -34% | 47 | 93,76 |
-| STMicroelectronics `STMMI.MI` | — | 42,33 EUR | -2,5% | -19% / +30% | 58% | -39% | 57 | 37,69 |
-| Snam `SRG.MI` | — | 5,97 EUR | +0,7% | -5% / +7% | 15% | -10% | 43 | 5,78 |
-| Stellantis `STLAM.MI` | — | 2,94 EUR | +3,5% | -18% / +29% | 56% | -70% | 43 | 2,45 |
-| Telecom Italia `TIT.MI` | — | 5,93 EUR | +0,7% | -10% / +14% | 29% | -27% | 68 | 5,61 |
-| Terna `TRN.MI` | — | 9,45 EUR | +0,2% | -6% / +8% | 16% | -8% | 52 | 9,11 |
-| UniCredit `UCG.MI` | — | 81,17 EUR | +1,2% | -11% / +15% | 31% | -2% | 60 | 76,33 |
+| Banca Mediolanum `BMED.MI` | — | 21,42 EUR | +1,6% | -8% / +12% | 24% | -10% | 52 | 20,45 |
+| Enel `ENEL.MI` | — | 10,08 EUR | +0,8% | -6% / +8% | 17% | +0% | 62 | 9,72 |
+| Eni `ENI.MI` | — | 24,44 EUR | -0,4% | -9% / +12% | 26% | -9% | 55 | 23,03 |
+| Ferrari `RACE.MI` | — | 385,30 EUR | +0,4% | -9% / +13% | 28% | +0% | 60 | 363,28 |
+| FinecoBank `FBK.MI` | — | 21,75 EUR | +1,5% | -9% / +13% | 26% | -12% | 55 | 20,71 |
+| Generali `G.MI` | — | 45,96 EUR | +1,5% | -6% / +9% | 19% | -0% | 64 | 44,16 |
+| Intesa Sanpaolo `ISP.MI` | — | 5,81 EUR | +1,9% | -9% / +12% | 25% | -13% | 55 | 5,51 |
+| Leonardo `LDO.MI` | — | 60,72 EUR | +0,4% | -12% / +17% | 35% | -4% | 74 | 57,11 |
+| Mediobanca `MB.MI` | — | 26,73 EUR | +1,7% | -9% / +13% | 27% | -8% | 58 | 25,41 |
+| Moncler `MONC.MI` | — | 35,87 EUR | +0,5% | -10% / +14% | 29% | -37% | 31 | 33,54 |
+| Poste Italiane `PST.MI` | — | 25,09 EUR | +1,4% | -7% / +10% | 21% | -12% | 62 | 23,99 |
+| Prysmian `PRY.MI` | — | 105,00 EUR | +1,8% | -15% / +22% | 44% | -33% | 51 | 96,11 |
+| STMicroelectronics `STMMI.MI` | — | 41,92 EUR | +0,4% | -19% / +30% | 57% | -39% | 56 | 37,42 |
+| Snam `SRG.MI` | — | 6,03 EUR | +1,3% | -5% / +7% | 15% | -9% | 49 | 5,84 |
+| Stellantis `STLAM.MI` | — | 2,95 EUR | +3,7% | -18% / +29% | 55% | -70% | 44 | 2,49 |
+| Telecom Italia `TIT.MI` | — | 6,04 EUR | +0,7% | -10% / +14% | 29% | -26% | 72 | 5,73 |
+| Terna `TRN.MI` | — | 9,55 EUR | +1,2% | -6% / +8% | 16% | -7% | 57 | 9,20 |
+| UniCredit `UCG.MI` | — | 81,97 EUR | +1,9% | -10% / +15% | 31% | -1% | 61 | 77,33 |
 
 </details>
 
@@ -335,12 +336,13 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 </details>
 
-<details><summary>S&P 500 · Energia (20)</summary>
+<details><summary>S&P 500 · Energia (21)</summary>
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
 | APA Corporation `APA` | — | 40,82 USD | +1,3% | -15% / +24% | 47% | -23% | 40 | 36,72 |
 | Baker Hughes `BKR` | — | 48,08 USD | +1,9% | -12% / +18% | 37% | -30% | 51 | 44,26 |
+| Cheniere Energy `LNG` | — | 315,28 USD | +2,8% | -10% / +15% | 31% | -4% | 55 | 294,64 |
 | Chevron Corporation `CVX` | — | 204,29 USD | +1,8% | -9% / +13% | 27% | -13% | 47 | 193,56 |
 | ConocoPhillips `COP` | — | 132,37 USD | +2,0% | -11% / +15% | 31% | -14% | 48 | 124,19 |
 | Devon Energy `DVN` | — | 42,06 USD | +2,8% | -12% / +18% | 36% | -19% | 48 | 39,32 |
@@ -444,11 +446,10 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 </details>
 
-<details><summary>S&P 500 · Immobiliare (30)</summary>
+<details><summary>S&P 500 · Immobiliare (29)</summary>
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
-| Alexandria Real Estate Equities `ARE` | — | 39,38 USD | +2,5% | -13% / +20% | 40% | -31% | 45 | 34,70 |
 | American Tower `AMT` | — | 199,07 USD | +0,4% | -9% / +12% | 25% | +0% | 68 | 189,76 |
 | BXP, Inc. `BXP` | — | 62,99 USD | +0,4% | -10% / +14% | 28% | -13% | 51 | 58,98 |
 | CBRE Group `CBRE` | — | 135,37 USD | +0,5% | -11% / +16% | 32% | -21% | 52 | 125,88 |
@@ -521,7 +522,7 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 | General Dynamics `GD` | — | 374,88 USD | +2,0% | -7% / +10% | 22% | -5% | 58 | 357,12 |
 | Honeywell Technologies `HON` | — | 229,60 USD | +0,9% | -9% / +14% | 28% | -11% | 55 | 215,18 |
 | Howmet Aerospace `HWM` | — | 246,51 USD | +2,5% | -13% / +20% | 39% | -16% | 65 | 228,86 |
-| Hubbell Incorporated `HUBB` | — | 440,11 USD | +1,1% | -12% / +18% | 36% | -20% | 53 | 409,19 |
+| Hubbell Incorporated `HUBB` | — | 432,31 USD | -1,8% | -12% / +17% | 35% | -22% | 50 | 400,94 |
 | Huntington Ingalls Industries `HII` | — | 317,98 USD | +3,1% | -13% / +19% | 37% | -29% | 62 | 297,33 |
 | IDEX Corporation `IEX` | — | 232,15 USD | +0,5% | -9% / +13% | 26% | -3% | 52 | 221,05 |
 | Illinois Tool Works `ITW` | — | 274,73 USD | +0,4% | -7% / +10% | 21% | -7% | 46 | 260,23 |
@@ -566,7 +567,7 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 </details>
 
-<details><summary>S&P 500 · Materiali (24)</summary>
+<details><summary>S&P 500 · Materiali (23)</summary>
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
@@ -585,7 +586,6 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 | Linde plc `LIN` | — | 500,50 USD | +1,3% | -6% / +9% | 18% | -8% | 44 | 478,31 |
 | LyondellBasell `LYB` | — | 47,30 USD | +0,7% | -13% / +19% | 39% | -41% | 31 | 42,81 |
 | Martin Marietta Materials `MLM` | — | 547,21 USD | +0,4% | -10% / +14% | 29% | -22% | 54 | 507,34 |
-| Mosaic Company (The) `MOS` | — | 21,98 USD | +2,7% | -15% / +23% | 45% | -28% | 60 | 19,81 |
 | Newmont `NEM` | — | 106,69 USD | +0,5% | -15% / +23% | 45% | -21% | 48 | 97,20 |
 | Nucor `NUE` | — | 265,70 USD | -0,4% | -13% / +20% | 40% | -4% | 56 | 242,67 |
 | PPG Industries `PPG` | — | 115,28 USD | -0,5% | -10% / +14% | 28% | -10% | 42 | 107,16 |
@@ -597,7 +597,7 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 
 </details>
 
-<details><summary>S&P 500 · Salute (56)</summary>
+<details><summary>S&P 500 · Salute (57)</summary>
 
 | Strumento | Liv. | Prezzo | Giorno | Forchetta 45 gg | Vol. | Dal max | RSI | Stop |
 |---|---|---|---|---|---|---|---|---|
@@ -645,6 +645,7 @@ Livello: **5 Panico forte** +3,8% a 1 mese, 66% rialzi · **4 Panico** +2,7% a 1
 | Regeneron Pharmaceuticals `REGN` | — | 1.029,86 USD | -0,0% | -11% / +16% | 32% | -3% | 62 | 966,73 |
 | ResMed `RMD` | — | 241,25 USD | +0,2% | -10% / +14% | 29% | -12% | 54 | 226,32 |
 | Revvity `RVTY` | — | 158,39 USD | +0,2% | -12% / +18% | 37% | -4% | 58 | 146,92 |
+| Roivant Sciences `ROIV` | — | 42,00 USD | +0,8% | -13% / +19% | 38% | -11% | 48 | 38,20 |
 | Solventum `SOLV` | — | 87,78 USD | -0,9% | -10% / +14% | 29% | -5% | 54 | 82,39 |
 | Steris `STE` | — | 248,71 USD | -0,0% | -8% / +11% | 23% | -6% | 47 | 235,29 |
 | Stryker Corporation `SYK` | — | 291,46 USD | +0,4% | -10% / +14% | 29% | -24% | 38 | 272,26 |
