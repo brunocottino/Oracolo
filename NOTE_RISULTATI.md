@@ -86,3 +86,12 @@ S&P 500 −3% in 5 sedute, 2000-2024 (holdout dal 2024-12-09), ingresso alla chi
 - B "paura di crescita" (WTI −5%): 57 eventi, eccesso +1,3% (t 1,41, non significativo con BH), 67% positivi, peggiore −14,9%; a 63 sedute +2,8% (t 2,07). FTSE MIB +0,9%. Holdout coerente (+1,1%, 4 eventi). Pista migliore, non dimostrata.
 - C tutte: 107 eventi, eccesso +0,35% (t 0,62).
 Stato al 2026-12-11: S&P −3,2% e WTI −7,2% in 5 sedute → evento di tipo B appena scattato.
+
+## 2026-12-23 · Moduli CFA (registro, attese di rendimento, certificati, stress, diario, ribilanciamento)
+- **Registro delle prove** (`REGISTRO_PROVE.md`, `python -m lab.registro`): 2.451 prove in tutto. Con BY globale servirebbe t ≈ 3,7.
+  Restano validati per un soffio RSI14<30 sugli indici (t 3,08) e RSI14>70 sull'S&P 500 (t −3,11); l'Indice di Panico (t 2,87)
+  diventa **candidato** (è lo stesso effetto dell'RSI, non una seconda prova).
+- **Attese di rendimento** (`python cme.py`): CAPE stimato 39,7 (Shiller fermo a set-2023: 30,8; mediana 30 anni 26,5), dividendi 1,2%.
+  Grinold-Kroner azioni USA 10 anni 3,5% nominale contro Treasury 10 anni al 5,0%: premio per il rischio azionario negativo.
+  Bond euro 2-10 anni 3,0-3,7% a un anno. Allocazione ricampionata (λ 3): circa 52% Stato euro, 22% Treasury coperti, 16% azioni USA, 7% oro, 2% liquidità.
+- **Ribilanciamento** (`PREREG_RIBILANCIAMENTO.md`): bande non migliori; resta l'annuale (60/40: 7,09% netto contro 6,73% mensile).

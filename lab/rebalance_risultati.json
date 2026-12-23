@@ -1,0 +1,272 @@
+{
+ "risultati": {
+  "P1 60/40|base|R0 mai": {
+   "cagr": 7.972,
+   "vol": 10.074,
+   "max_dd": -29.177,
+   "scostamento": 11.107,
+   "ribilanciamenti": 0,
+   "costi": 0.0,
+   "tasse": 184.747,
+   "finale": 650.777,
+   "cagr_holdout": 6.705
+  },
+  "P1 60/40|base|R1 mensile": {
+   "cagr": 6.775,
+   "vol": 8.811,
+   "max_dd": -30.176,
+   "scostamento": 0.871,
+   "ribilanciamenti": 293,
+   "costi": 1.92,
+   "tasse": 122.764,
+   "finale": 495.689,
+   "cagr_holdout": 6.693
+  },
+  "P1 60/40|base|R2 trimestrale": {
+   "cagr": 6.983,
+   "vol": 8.917,
+   "max_dd": -29.199,
+   "scostamento": 1.386,
+   "ribilanciamenti": 98,
+   "costi": 1.379,
+   "tasse": 130.077,
+   "finale": 519.844,
+   "cagr_holdout": 6.773
+  },
+  "P1 60/40|base|R3 annuale": {
+   "cagr": 7.115,
+   "vol": 8.784,
+   "max_dd": -27.32,
+   "scostamento": 2.117,
+   "ribilanciamenti": 25,
+   "costi": 0.739,
+   "tasse": 136.047,
+   "finale": 535.628,
+   "cagr_holdout": 6.619
+  },
+  "P1 60/40|base|R4 bande ±5 pt": {
+   "cagr": 7.039,
+   "vol": 8.879,
+   "max_dd": -29.316,
+   "scostamento": 2.348,
+   "ribilanciamenti": 13,
+   "costi": 0.698,
+   "tasse": 134.019,
+   "finale": 526.425,
+   "cagr_holdout": 6.796
+  },
+  "P1 60/40|base|R5 bande ±20% rel.": {
+   "cagr": 7.195,
+   "vol": 8.902,
+   "max_dd": -28.301,
+   "scostamento": 3.251,
+   "ribilanciamenti": 8,
+   "costi": 0.557,
+   "tasse": 141.279,
+   "finale": 545.57,
+   "cagr_holdout": 6.705
+  },
+  "P1 60/40|decisivo|R0 mai": {
+   "cagr": 7.957,
+   "vol": 10.074,
+   "max_dd": -29.177,
+   "scostamento": 11.107,
+   "ribilanciamenti": 0,
+   "costi": 0.0,
+   "tasse": 184.47,
+   "finale": 648.546,
+   "cagr_holdout": 6.542
+  },
+  "P1 60/40|decisivo|R1 mensile": {
+   "cagr": 6.727,
+   "vol": 8.811,
+   "max_dd": -30.231,
+   "scostamento": 0.871,
+   "ribilanciamenti": 293,
+   "costi": 3.815,
+   "tasse": 121.815,
+   "finale": 490.264,
+   "cagr_holdout": 6.502
+  },
+  "P1 60/40|decisivo|R2 trimestrale": {
+   "cagr": 6.946,
+   "vol": 8.919,
+   "max_dd": -29.237,
+   "scostamento": 1.386,
+   "ribilanciamenti": 98,
+   "costi": 2.745,
+   "tasse": 129.314,
+   "finale": 515.426,
+   "cagr_holdout": 6.588
+  },
+  "P1 60/40|decisivo|R3 annuale": {
+   "cagr": 7.089,
+   "vol": 8.784,
+   "max_dd": -27.356,
+   "scostamento": 2.117,
+   "ribilanciamenti": 25,
+   "costi": 1.474,
+   "tasse": 135.527,
+   "finale": 532.463,
+   "cagr_holdout": 6.449
+  },
+  "P1 60/40|decisivo|R4 bande ±5 pt": {
+   "cagr": 7.014,
+   "vol": 8.88,
+   "max_dd": -29.345,
+   "scostamento": 2.348,
+   "ribilanciamenti": 13,
+   "costi": 1.392,
+   "tasse": 133.555,
+   "finale": 523.489,
+   "cagr_holdout": 6.624
+  },
+  "P1 60/40|decisivo|R5 bande ±20% rel.": {
+   "cagr": 7.172,
+   "vol": 8.902,
+   "max_dd": -28.341,
+   "scostamento": 3.251,
+   "ribilanciamenti": 8,
+   "costi": 1.112,
+   "tasse": 140.803,
+   "finale": 542.632,
+   "cagr_holdout": 6.542
+  },
+  "P2 50/30/20|base|R0 mai": {
+   "cagr": 7.768,
+   "vol": 9.717,
+   "max_dd": -20.09,
+   "scostamento": 11.661,
+   "ribilanciamenti": 0,
+   "costi": 0.0,
+   "tasse": 143.335,
+   "finale": 521.827,
+   "cagr_holdout": 7.968
+  },
+  "P2 50/30/20|base|R1 mensile": {
+   "cagr": 6.944,
+   "vol": 8.713,
+   "max_dd": -24.045,
+   "scostamento": 1.108,
+   "ribilanciamenti": 265,
+   "costi": 2.041,
+   "tasse": 110.552,
+   "finale": 440.465,
+   "cagr_holdout": 8.227
+  },
+  "P2 50/30/20|base|R2 trimestrale": {
+   "cagr": 7.158,
+   "vol": 8.838,
+   "max_dd": -22.912,
+   "scostamento": 1.615,
+   "ribilanciamenti": 89,
+   "costi": 1.31,
+   "tasse": 116.106,
+   "finale": 460.295,
+   "cagr_holdout": 8.438
+  },
+  "P2 50/30/20|base|R3 annuale": {
+   "cagr": 7.358,
+   "vol": 8.699,
+   "max_dd": -21.13,
+   "scostamento": 2.666,
+   "ribilanciamenti": 23,
+   "costi": 0.755,
+   "tasse": 122.945,
+   "finale": 479.641,
+   "cagr_holdout": 8.479
+  },
+  "P2 50/30/20|base|R4 bande ±5 pt": {
+   "cagr": 7.28,
+   "vol": 8.817,
+   "max_dd": -22.443,
+   "scostamento": 2.599,
+   "ribilanciamenti": 15,
+   "costi": 0.651,
+   "tasse": 121.25,
+   "finale": 471.98,
+   "cagr_holdout": 8.22
+  },
+  "P2 50/30/20|base|R5 bande ±20% rel.": {
+   "cagr": 7.489,
+   "vol": 8.874,
+   "max_dd": -22.754,
+   "scostamento": 3.325,
+   "ribilanciamenti": 17,
+   "costi": 0.918,
+   "tasse": 126.914,
+   "finale": 492.719,
+   "cagr_holdout": 8.86
+  },
+  "P2 50/30/20|decisivo|R0 mai": {
+   "cagr": 7.752,
+   "vol": 9.717,
+   "max_dd": -20.09,
+   "scostamento": 11.661,
+   "ribilanciamenti": 0,
+   "costi": 0.0,
+   "tasse": 143.119,
+   "finale": 520.045,
+   "cagr_holdout": 7.802
+  },
+  "P2 50/30/20|decisivo|R1 mensile": {
+   "cagr": 6.885,
+   "vol": 8.714,
+   "max_dd": -24.12,
+   "scostamento": 1.108,
+   "ribilanciamenti": 265,
+   "costi": 4.053,
+   "tasse": 109.632,
+   "finale": 435.134,
+   "cagr_holdout": 8.017
+  },
+  "P2 50/30/20|decisivo|R2 trimestrale": {
+   "cagr": 7.116,
+   "vol": 8.841,
+   "max_dd": -22.947,
+   "scostamento": 1.615,
+   "ribilanciamenti": 89,
+   "costi": 2.607,
+   "tasse": 115.432,
+   "finale": 456.315,
+   "cagr_holdout": 8.241
+  },
+  "P2 50/30/20|decisivo|R3 annuale": {
+   "cagr": 7.328,
+   "vol": 8.699,
+   "max_dd": -21.172,
+   "scostamento": 2.666,
+   "ribilanciamenti": 23,
+   "costi": 1.505,
+   "tasse": 122.479,
+   "finale": 476.709,
+   "cagr_holdout": 8.295
+  },
+  "P2 50/30/20|decisivo|R4 bande ±5 pt": {
+   "cagr": 7.251,
+   "vol": 8.819,
+   "max_dd": -22.472,
+   "scostamento": 2.599,
+   "ribilanciamenti": 15,
+   "costi": 1.298,
+   "tasse": 120.804,
+   "finale": 469.195,
+   "cagr_holdout": 8.045
+  },
+  "P2 50/30/20|decisivo|R5 bande ±20% rel.": {
+   "cagr": 7.456,
+   "vol": 8.877,
+   "max_dd": -22.801,
+   "scostamento": 3.325,
+   "ribilanciamenti": 17,
+   "costi": 1.829,
+   "tasse": 126.393,
+   "finale": 489.47,
+   "cagr_holdout": 8.669
+  }
+ },
+ "esito": {
+  "R4 bande ±5 pt": "non migliore",
+  "R5 bande ±20% rel.": "non migliore"
+ }
+}

@@ -30,3 +30,21 @@ Una regola a bande (R4 o R5) è **migliore** se in **entrambi** i portafogli, ne
 3. stesso verso del punto 1 nelle ultime 504 sedute (holdout, solo come interruttore).
 Se nessuna regola a bande passa, la raccomandazione resta **annuale**. R0 serve solo come confronto
 (un rendimento più alto di R0 con drift del rischio non conta come vittoria).
+
+---
+## Esito (23/12/2026, parte sopra invariata, commit b5a05e8). `python -m lab.rebalance_test`, dettaglio in `lab/rebalance_risultati.json`
+Scenario decisivo (costi doppi, tasse italiane, liquidazione finale), luglio 2002 / dicembre 2004 → dicembre 2026:
+
+| Regola | P1 60/40 CAGR | scostamento | n | P2 50/30/20 CAGR | scostamento | n |
+|---|---|---|---|---|---|---|
+| R0 mai | 7,96% | 11,1 pt | 0 | 7,75% | 11,7 pt | 0 |
+| R1 mensile | 6,73% | 0,9 pt | 293 | 6,88% | 1,1 pt | 265 |
+| R2 trimestrale | 6,95% | 1,4 pt | 98 | 7,12% | 1,6 pt | 89 |
+| **R3 annuale** | **7,09%** | 2,1 pt | 25 | **7,33%** | 2,7 pt | 23 |
+| R4 bande ±5 pt | 7,01% | 2,3 pt | 13 | 7,25% | 2,6 pt | 15 |
+| R5 bande ±20% rel. | 7,17% | **3,3 pt** | 8 | 7,46% | 3,3 pt | 17 |
+
+**Nessuna regola a bande passa**: R4 rende meno dell'annuale; R5 rende +0,08/+0,13 punti ma lascia derivare
+il 60/40 oltre la soglia (3,25 contro 3,12 punti). **Raccomandazione: ribilanciamento annuale.**
+Il mensile costa circa 0,4 punti l'anno (tasse anticipate più che commissioni). R0 rende di più solo perché il peso
+azionario deriva verso l'alto (volatilità 10,1% contro 8,8%): più rischio, non più bravura.

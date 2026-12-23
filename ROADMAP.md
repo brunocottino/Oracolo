@@ -42,5 +42,14 @@ Si usano solo download pubblici senza login.
 - [ ] Schermata da 10 secondi: semaforo, 3 avvisi, risultato contro l'ETF. Fatti semaforo e 3 avvisi in cima a OGGI.md; manca il risultato contro l'ETF (serve il Diario).
 - [ ] Dati europei marcati "qualità bassa", esclusi dalla classifica.
 
+## Fase 4: moduli CFA (23/12/2026)
+- [x] Registro delle prove con BH/BY globali e regola t ≥ 3 + fuori campione (`lab/registro.py`, `REGISTRO_PROVE.md`).
+- [x] Attese di rendimento: roll-down sulle curve FRED e BCE, Grinold-Kroner con CAPE di Shiller, media-varianza ricampionata (`cme.py`).
+- [x] Certificati worst-of: Monte Carlo con memoria, barriera, strike, autocall (`certificates.py`); termini personali solo in `privato/`.
+- [x] Stress test storici e a fattori, VaR e CVaR (`stress.py`).
+- [x] Diario non modificabile con confronto ACWI e Brinson (`diario.py`); manca la scheda nell'app.
+- [x] Ribilanciamento calendario contro bande, pre-registrato: resta l'annuale (`lab/rebalance_test.py`).
+- [ ] Schede nell'app per attese di rendimento, stress test e diario.
+
 ## Da NON fare
 Fonti a pagamento o con registrazione; Qlib, Chronos/TimesFM, vectorbt, backtrader, PyPortfolioOpt, PyMC.
